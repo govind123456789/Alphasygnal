@@ -1,0 +1,27 @@
+{"ts": "2026-12-17T04:54:56", "agent": "orchestrator", "event": "run_start", "summary": "month=2024-01 source=yellow_tripdata_2024-01.parquet", "simulate": null, "fault": "builder-always", "budgets": {"max_steps": 12, "max_repairs": 2, "max_llm_calls": 10, "max_llm_usd": 1.0}, "llm": "off (deterministic path)"}
+{"ts": "2026-12-17T04:54:56", "agent": "orchestrator", "event": "start:profiler", "step": 1}
+{"ts": "2026-12-17T04:54:58", "agent": "orchestrator", "event": "start:drift", "step": 2}
+{"ts": "2026-12-17T04:54:59", "agent": "drift", "event": "finding:info", "id": "optional_column_absent", "summary": "cbd_congestion_fee absent; treated as 0 (pass-through, not revenue)"}
+{"ts": "2026-12-17T04:54:59", "agent": "drift", "event": "decision", "decision": "proceed", "counts": {"info": 1, "adapt": 0, "warn": 0, "block": 0}, "blocking": []}
+{"ts": "2026-12-17T04:54:59", "agent": "orchestrator", "event": "start:builder", "step": 3}
+{"ts": "2026-12-17T04:54:59", "agent": "builder", "event": "built", "attempt": 1, "summary": "1105 rows via contract template", "exclusions": {"included": 2964606, "outside_month": 18}}
+{"ts": "2026-12-17T04:54:59", "agent": "orchestrator", "event": "start:verifier", "step": 4}
+{"ts": "2026-12-17T04:55:00", "agent": "verifier", "event": "verdict", "decision": "reject", "attempt": 1, "passed": 12, "total": 18, "failed": ["row_conservation", "grand_total_revenue", "grand_total_amount_reconciles", "every_cell_matches", "payment_type_totals", "components_match_raw"]}
+{"ts": "2026-12-17T04:55:00", "agent": "orchestrator", "event": "repair_loop", "summary": "verifier rejected attempt 1; sending failures back to builder (2 retries left)"}
+{"ts": "2026-12-17T04:55:00", "agent": "orchestrator", "event": "start:builder", "step": 5}
+{"ts": "2026-12-17T04:55:00", "agent": "builder", "event": "repair_start", "attempt": 2, "summary": "verifier rejected: ['row_conservation', 'grand_total_revenue', 'grand_total_amount_reconciles', 'every_cell_matches', 'payment_type_totals', 'components_match_raw']"}
+{"ts": "2026-12-17T04:55:00", "agent": "builder", "event": "diagnostic_query", "result": {"in_scope_rows": 2964606, "negative_rows": 36966, "negative_revenue": -743276.11, "duplicate_zone_keys": 0}}
+{"ts": "2026-12-17T04:55:01", "agent": "builder", "event": "built", "attempt": 2, "summary": "1105 rows via regenerated from contract template (fault still active)", "exclusions": {"included": 2964606, "outside_month": 18}}
+{"ts": "2026-12-17T04:55:01", "agent": "orchestrator", "event": "start:verifier", "step": 6}
+{"ts": "2026-12-17T04:55:01", "agent": "verifier", "event": "verdict", "decision": "reject", "attempt": 2, "passed": 12, "total": 18, "failed": ["row_conservation", "grand_total_revenue", "grand_total_amount_reconciles", "every_cell_matches", "payment_type_totals", "components_match_raw"]}
+{"ts": "2026-12-17T04:55:01", "agent": "orchestrator", "event": "repair_loop", "summary": "verifier rejected attempt 2; sending failures back to builder (1 retries left)"}
+{"ts": "2026-12-17T04:55:01", "agent": "orchestrator", "event": "start:builder", "step": 7}
+{"ts": "2026-12-17T04:55:01", "agent": "builder", "event": "repair_start", "attempt": 3, "summary": "verifier rejected: ['row_conservation', 'grand_total_revenue', 'grand_total_amount_reconciles', 'every_cell_matches', 'payment_type_totals', 'components_match_raw']"}
+{"ts": "2026-12-17T04:55:01", "agent": "builder", "event": "diagnostic_query", "result": {"in_scope_rows": 2964606, "negative_rows": 36966, "negative_revenue": -743276.11, "duplicate_zone_keys": 0}}
+{"ts": "2026-12-17T04:55:02", "agent": "builder", "event": "built", "attempt": 3, "summary": "1105 rows via regenerated from contract template (fault still active)", "exclusions": {"included": 2964606, "outside_month": 18}}
+{"ts": "2026-12-17T04:55:02", "agent": "orchestrator", "event": "start:verifier", "step": 8}
+{"ts": "2026-12-17T04:55:02", "agent": "verifier", "event": "verdict", "decision": "reject", "attempt": 3, "passed": 12, "total": 18, "failed": ["row_conservation", "grand_total_revenue", "grand_total_amount_reconciles", "every_cell_matches", "payment_type_totals", "components_match_raw"]}
+{"ts": "2026-12-17T04:55:02", "agent": "orchestrator", "event": "repairs_exhausted", "summary": "escalating to a human"}
+{"ts": "2026-12-17T04:55:02", "agent": "orchestrator", "event": "start:refuse", "step": 9}
+{"ts": "2026-12-17T04:55:02", "agent": "orchestrator", "event": "escalated", "summary": "verifier rejected the output after bounded repair attempts"}
+{"ts": "2026-12-17T04:55:02", "agent": "orchestrator", "event": "run_end", "summary": "status=escalated", "steps": 9, "llm_calls": 0, "llm_usd": 0.0}

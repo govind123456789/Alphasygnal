@@ -1,0 +1,100 @@
+{
+  "mapping": {
+    "pickup_ts": {
+      "physical": "tpep_pickup_datetime",
+      "method": "alias_exact",
+      "scale": 1,
+      "cast": "native"
+    },
+    "pickup_zone_id": {
+      "physical": "PULocationID",
+      "method": "alias_exact",
+      "scale": 1,
+      "cast": "native"
+    },
+    "payment_type": {
+      "physical": "payment_type",
+      "method": "alias_exact",
+      "scale": 1,
+      "cast": "native"
+    },
+    "fare_amount": {
+      "physical": "fare_amount",
+      "method": "alias_exact",
+      "scale": 1,
+      "cast": "native"
+    },
+    "extra": {
+      "physical": "extra",
+      "method": "alias_exact",
+      "scale": 1,
+      "cast": "native"
+    },
+    "tip_amount": {
+      "physical": "tip_amount",
+      "method": "alias_exact",
+      "scale": 1,
+      "cast": "native"
+    },
+    "total_amount": {
+      "physical": "total_amount",
+      "method": "alias_exact",
+      "scale": 1,
+      "cast": "native"
+    },
+    "mta_tax": {
+      "physical": "mta_tax",
+      "method": "alias_exact",
+      "scale": 1,
+      "cast": "native"
+    },
+    "tolls_amount": {
+      "physical": "tolls_amount",
+      "method": "alias_exact",
+      "scale": 1,
+      "cast": "native"
+    },
+    "improvement_surcharge": {
+      "physical": "improvement_surcharge",
+      "method": "alias_exact",
+      "scale": 1,
+      "cast": "native"
+    },
+    "congestion_surcharge": {
+      "physical": "congestion_surcharge",
+      "method": "alias_exact",
+      "scale": 1,
+      "cast": "native"
+    },
+    "airport_fee": {
+      "physical": "Airport_fee",
+      "method": "alias_exact",
+      "scale": 1,
+      "cast": "native"
+    },
+    "cbd_congestion_fee": {
+      "physical": "cbd_congestion_fee",
+      "method": "alias_exact",
+      "scale": 1,
+      "cast": "native"
+    }
+  },
+  "findings": [
+    {
+      "id": "new_column",
+      "severity": "info",
+      "summary": "new column 'bridge_fee' (DECIMAL(12,2)) not in contract",
+      "column": "bridge_fee"
+    },
+    {
+      "id": "new_fee_component",
+      "severity": "warn",
+      "summary": "new column(s) ['bridge_fee'] are part of total_amount; revenue components unchanged vs baseline (shifts {'fare_amount': -0.031, 'extra': -0.048, 'tip_amount': -0.06}), so treated as a new pass-through charge. By the contract's A/B rule unitemized money never becomes revenue.",
+      "columns": [
+        "bridge_fee"
+      ]
+    }
+  ],
+  "decision": "proceed",
+  "contract_version": 1
+}

@@ -1,0 +1,45 @@
+{
+  "row_count": 3475226,
+  "in_month_share": 0.99999366947646,
+  "unknown_payment_share": 0.0,
+  "unknown_zone_share": 0.0,
+  "recon_mismatch_share": 0.9966871219310629,
+  "neg_revenue_share": 0.027102122279241695,
+  "revenue_per_row": 17.898932649556055,
+  "revenue_adjustment_share": 0.002455501118890088,
+  "means": {
+    "fare_amount": 13.6654422083524,
+    "extra": 1.317736691081386,
+    "tip_amount": 2.9598127862762067,
+    "total_amount": 25.611291697282397,
+    "mta_tax": 0.4780990502488183,
+    "tolls_amount": 0.44930810255228876,
+    "improvement_surcharge": 0.9547945658785998,
+    "congestion_surcharge": 2.225237191392253,
+    "airport_fee": 0.12391105923285829,
+    "cbd_congestion_fee": 0.48340928043240927
+  },
+  "null_rates": {
+    "fare_amount": 0.0,
+    "extra": 0.0,
+    "tip_amount": 0.0,
+    "total_amount": 0.0,
+    "mta_tax": 0.0,
+    "tolls_amount": 0.0,
+    "improvement_surcharge": 0.0,
+    "congestion_surcharge": 0.1554284527107014,
+    "airport_fee": 0.1554284527107014,
+    "cbd_congestion_fee": 0.0,
+    "pickup_ts": 0.0,
+    "pickup_zone_id": 0.0,
+    "payment_type": 0.0
+  },
+  "payment_counts": {
+    "0": 540149,
+    "1": 2444393,
+    "2": 390429,
+    "3": 23773,
+    "4": 76481,
+    "5": 1
+  }
+}

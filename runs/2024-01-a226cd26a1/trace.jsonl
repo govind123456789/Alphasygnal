@@ -1,0 +1,12 @@
+{"ts": "2026-12-17T04:54:23", "agent": "orchestrator", "event": "run_start", "summary": "month=2024-01 source=yellow_tripdata_2024-01.parquet", "simulate": null, "fault": null, "budgets": {"max_steps": 12, "max_repairs": 2, "max_llm_calls": 10, "max_llm_usd": 1.0}, "llm": "off (deterministic path)"}
+{"ts": "2026-12-17T04:54:23", "agent": "orchestrator", "event": "start:profiler", "step": 1}
+{"ts": "2026-12-17T04:54:26", "agent": "orchestrator", "event": "start:drift", "step": 2}
+{"ts": "2026-12-17T04:54:26", "agent": "drift", "event": "finding:info", "id": "optional_column_absent", "summary": "cbd_congestion_fee absent; treated as 0 (pass-through, not revenue)"}
+{"ts": "2026-12-17T04:54:26", "agent": "drift", "event": "decision", "decision": "proceed", "counts": {"info": 1, "adapt": 0, "warn": 0, "block": 0}, "blocking": []}
+{"ts": "2026-12-17T04:54:26", "agent": "orchestrator", "event": "start:builder", "step": 3}
+{"ts": "2026-12-17T04:54:26", "agent": "builder", "event": "built", "attempt": 1, "summary": "1105 rows via contract template", "exclusions": {"included": 2964606, "outside_month": 18}}
+{"ts": "2026-12-17T04:54:26", "agent": "orchestrator", "event": "start:verifier", "step": 4}
+{"ts": "2026-12-17T04:54:27", "agent": "verifier", "event": "verdict", "decision": "accept", "attempt": 1, "passed": 18, "total": 18, "failed": []}
+{"ts": "2026-12-17T04:54:27", "agent": "orchestrator", "event": "start:publish", "step": 5}
+{"ts": "2026-12-17T04:54:27", "agent": "publisher", "event": "published", "summary": "outputs/2024-01 trips=2,964,606 revenue=$66,472,637.42"}
+{"ts": "2026-12-17T04:54:27", "agent": "orchestrator", "event": "run_end", "summary": "status=published", "steps": 5, "llm_calls": 0, "llm_usd": 0.0}

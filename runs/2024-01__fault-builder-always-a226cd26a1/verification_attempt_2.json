@@ -1,0 +1,265 @@
+{
+  "verdict": "reject",
+  "attempt": 2,
+  "checks": [
+    {
+      "check": "output_columns_match_contract",
+      "pass": true,
+      "hard": true,
+      "expected": [
+        "pickup_zone_id",
+        "borough",
+        "zone",
+        "payment_type",
+        "payment_label",
+        "trips",
+        "revenue",
+        "fare_amount",
+        "extra",
+        "tip_amount",
+        "reconciliation_adj",
+        "total_amount"
+      ],
+      "actual": [
+        "pickup_zone_id",
+        "borough",
+        "zone",
+        "payment_type",
+        "payment_label",
+        "trips",
+        "revenue",
+        "fare_amount",
+        "extra",
+        "tip_amount",
+        "reconciliation_adj",
+        "total_amount"
+      ]
+    },
+    {
+      "check": "no_null_keys_or_measures",
+      "pass": true,
+      "hard": true,
+      "null_cells": 0
+    },
+    {
+      "check": "unique_grain",
+      "pass": true,
+      "hard": true,
+      "rows": 1105,
+      "distinct": 1105
+    },
+    {
+      "check": "declared_mapping_reproven",
+      "pass": true,
+      "hard": true,
+      "evidence": []
+    },
+    {
+      "check": "row_conservation",
+      "pass": false,
+      "hard": true,
+      "raw_rows": 2964624,
+      "output_trips": 2927640,
+      "independent_exclusions": {
+        "outside_month": 18,
+        "null_key": 0,
+        "null_revenue": 0
+      }
+    },
+    {
+      "check": "exclusions_match_builder_claim",
+      "pass": true,
+      "hard": true,
+      "builder_claim": {
+        "outside_month": 18
+      },
+      "independent": {
+        "outside_month": 18,
+        "null_key": 0,
+        "null_revenue": 0
+      }
+    },
+    {
+      "check": "grand_total_revenue",
+      "pass": false,
+      "hard": true,
+      "output": 67215913.53,
+      "independent": 66472637.42,
+      "delta": 743276.11,
+      "tolerance": 5.54
+    },
+    {
+      "check": "grand_total_amount_reconciles",
+      "pass": false,
+      "hard": true,
+      "output": 80344764.56,
+      "independent": 79455941.5,
+      "delta": 888823.06
+    },
+    {
+      "check": "every_cell_matches",
+      "pass": false,
+      "hard": true,
+      "mismatched": 568,
+      "missing": 0,
+      "unexpected": 0,
+      "examples": [
+        {
+          "cell": [
+            48,
+            1
+          ],
+          "trips": [
+            57969,
+            57970
+          ],
+          "revenue": [
+            1121301.89,
+            1121298.89
+          ]
+        },
+        {
+          "cell": [
+            230,
+            1
+          ],
+          "trips": [
+            80079,
+            80080
+          ],
+          "revenue": [
+            1886603.63,
+            1886581.63
+          ]
+        },
+        {
+          "cell": [
+            79,
+            1
+          ],
+          "trips": [
+            51984,
+            51985
+          ],
+          "revenue": [
+            969603.75,
+            969517.65
+          ]
+        },
+        {
+          "cell": [
+            141,
+            3
+          ],
+          "trips": [
+            302,
+            406
+          ],
+          "revenue": [
+            3808.4,
+            2348.7
+          ]
+        },
+        {
+          "cell": [
+            48,
+            4
+          ],
+          "trips": [
+            795,
+            1465
+          ],
+          "revenue": [
+            12953.43,
+            1654.04
+          ]
+        }
+      ]
+    },
+    {
+      "check": "payment_type_totals",
+      "pass": false,
+      "hard": true,
+      "output": {
+        "0": 3045345.57,
+        "1": 55011376.52,
+        "2": 8393567.82,
+        "3": 248349.49,
+        "4": 517274.13
+      },
+      "independent": {
+        "1": 55010204.76,
+        "3": 139522.92,
+        "4": 67774.9,
+        "2": 8211079.43,
+        "0": 3044055.41
+      }
+    },
+    {
+      "check": "revenue_decomposes_into_components",
+      "pass": true,
+      "hard": true,
+      "definition": "per trip: A if |A| <= |B| else B; A = fare_amount + extra + tip_amount; B = total_amount - sum(pass_through)",
+      "violating_rows": 0
+    },
+    {
+      "check": "reconciliation_adjustment_bounded",
+      "pass": true,
+      "hard": true,
+      "adj": -1603339.8,
+      "share": 0.0233,
+      "max": 0.06
+    },
+    {
+      "check": "components_match_raw",
+      "pass": false,
+      "hard": true,
+      "delta": 744358.61
+    },
+    {
+      "check": "zone_labels_match_lookup",
+      "pass": true,
+      "hard": true,
+      "mislabelled": 0
+    },
+    {
+      "check": "zones_in_lookup",
+      "pass": true,
+      "hard": false,
+      "unknown": []
+    },
+    {
+      "check": "payment_codes_known_or_declared",
+      "pass": true,
+      "hard": true,
+      "codes": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "unknown": []
+    },
+    {
+      "check": "revenue_per_trip_plausible",
+      "pass": true,
+      "hard": true,
+      "value": 22.96,
+      "band": [
+        8.0,
+        60.0
+      ]
+    },
+    {
+      "check": "trip_volume_vs_baseline",
+      "pass": true,
+      "hard": false,
+      "trips": 2927640,
+      "baseline": [
+        2964624,
+        3475226
+      ]
+    }
+  ]
+}

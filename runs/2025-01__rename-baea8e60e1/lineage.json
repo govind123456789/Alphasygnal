@@ -1,0 +1,114 @@
+{
+  "mapping": {
+    "pickup_ts": {
+      "physical": "tpep_pickup_datetime",
+      "method": "alias_exact",
+      "scale": 1,
+      "cast": "native"
+    },
+    "payment_type": {
+      "physical": "payment_type",
+      "method": "alias_exact",
+      "scale": 1,
+      "cast": "native"
+    },
+    "fare_amount": {
+      "physical": "fare_amount",
+      "method": "alias_exact",
+      "scale": 1,
+      "cast": "native"
+    },
+    "extra": {
+      "physical": "extra",
+      "method": "alias_exact",
+      "scale": 1,
+      "cast": "native"
+    },
+    "tip_amount": {
+      "physical": "tip_amount",
+      "method": "alias_exact",
+      "scale": 1,
+      "cast": "native"
+    },
+    "total_amount": {
+      "physical": "total_amount",
+      "method": "alias_exact",
+      "scale": 1,
+      "cast": "native"
+    },
+    "mta_tax": {
+      "physical": "mta_tax",
+      "method": "alias_exact",
+      "scale": 1,
+      "cast": "native"
+    },
+    "tolls_amount": {
+      "physical": "tolls_amount",
+      "method": "alias_exact",
+      "scale": 1,
+      "cast": "native"
+    },
+    "improvement_surcharge": {
+      "physical": "improvement_surcharge",
+      "method": "alias_exact",
+      "scale": 1,
+      "cast": "native"
+    },
+    "congestion_surcharge": {
+      "physical": "congestion_surcharge",
+      "method": "alias_exact",
+      "scale": 1,
+      "cast": "native"
+    },
+    "airport_fee": {
+      "physical": "AIRPORT_FEE",
+      "method": "alias_case_insensitive",
+      "scale": 1,
+      "cast": "native"
+    },
+    "cbd_congestion_fee": {
+      "physical": "cbd_congestion_fee",
+      "method": "alias_exact",
+      "scale": 1,
+      "cast": "native"
+    },
+    "pickup_zone_id": {
+      "physical": "pickup_location_id",
+      "scale": 1,
+      "method": "evidence_match",
+      "cast": "cast string->integer (100% numeric parse)"
+    }
+  },
+  "findings": [
+    {
+      "id": "column_renamed_case",
+      "severity": "adapt",
+      "summary": "airport_fee found as 'AIRPORT_FEE' (case differs)",
+      "column": "airport_fee"
+    },
+    {
+      "id": "column_renamed",
+      "severity": "adapt",
+      "summary": "pickup_zone_id mapped to 'pickup_location_id' (scale 1) via evidence_match",
+      "column": "pickup_zone_id",
+      "evidence": [
+        {
+          "candidate": "pickup_location_id",
+          "scale": 1,
+          "cast": "cast string->integer (100% numeric parse)",
+          "pass": true,
+          "in_lookup_share": 1.0,
+          "distinct": 261
+        }
+      ]
+    },
+    {
+      "id": "type_changed",
+      "severity": "adapt",
+      "summary": "pickup_zone_id ('pickup_location_id'): cast string->integer (100% numeric parse)",
+      "column": "pickup_zone_id"
+    }
+  ],
+  "decision": "proceed",
+  "contract_version": 1
+}

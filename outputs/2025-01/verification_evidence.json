@@ -1,0 +1,197 @@
+{
+  "verdict": "accept",
+  "attempt": 1,
+  "checks": [
+    {
+      "check": "output_columns_match_contract",
+      "pass": true,
+      "hard": true,
+      "expected": [
+        "pickup_zone_id",
+        "borough",
+        "zone",
+        "payment_type",
+        "payment_label",
+        "trips",
+        "revenue",
+        "fare_amount",
+        "extra",
+        "tip_amount",
+        "reconciliation_adj",
+        "total_amount"
+      ],
+      "actual": [
+        "pickup_zone_id",
+        "borough",
+        "zone",
+        "payment_type",
+        "payment_label",
+        "trips",
+        "revenue",
+        "fare_amount",
+        "extra",
+        "tip_amount",
+        "reconciliation_adj",
+        "total_amount"
+      ]
+    },
+    {
+      "check": "no_null_keys_or_measures",
+      "pass": true,
+      "hard": true,
+      "null_cells": 0
+    },
+    {
+      "check": "unique_grain",
+      "pass": true,
+      "hard": true,
+      "rows": 1154,
+      "distinct": 1154
+    },
+    {
+      "check": "declared_mapping_reproven",
+      "pass": true,
+      "hard": true,
+      "evidence": []
+    },
+    {
+      "check": "row_conservation",
+      "pass": true,
+      "hard": true,
+      "raw_rows": 3475226,
+      "output_trips": 3475204,
+      "independent_exclusions": {
+        "outside_month": 22,
+        "null_key": 0,
+        "null_revenue": 0
+      }
+    },
+    {
+      "check": "exclusions_match_builder_claim",
+      "pass": true,
+      "hard": true,
+      "builder_claim": {
+        "outside_month": 22
+      },
+      "independent": {
+        "outside_month": 22,
+        "null_key": 0,
+        "null_revenue": 0
+      }
+    },
+    {
+      "check": "grand_total_revenue",
+      "pass": true,
+      "hard": true,
+      "output": 72798197.76,
+      "independent": 72798197.76,
+      "delta": 0.0,
+      "tolerance": 5.78
+    },
+    {
+      "check": "grand_total_amount_reconciles",
+      "pass": true,
+      "hard": true,
+      "output": 89004415.5,
+      "independent": 89004415.5,
+      "delta": 0.0
+    },
+    {
+      "check": "every_cell_matches",
+      "pass": true,
+      "hard": true,
+      "mismatched": 0,
+      "missing": 0,
+      "unexpected": 0,
+      "examples": []
+    },
+    {
+      "check": "payment_type_totals",
+      "pass": true,
+      "hard": true,
+      "output": {
+        "1": 56472314.92,
+        "2": 6778159.58,
+        "3": 113882.93,
+        "4": 880694.74,
+        "0": 8553145.59,
+        "5": 0.0
+      },
+      "independent": {
+        "1": 56472314.92,
+        "2": 6778159.58,
+        "4": 880694.74,
+        "3": 113882.93,
+        "5": 0.0,
+        "0": 8553145.59
+      }
+    },
+    {
+      "check": "revenue_decomposes_into_components",
+      "pass": true,
+      "hard": true,
+      "definition": "per trip: A if |A| <= |B| else B; A = fare_amount + extra + tip_amount; B = total_amount - sum(pass_through)",
+      "violating_rows": 0
+    },
+    {
+      "check": "reconciliation_adjustment_bounded",
+      "pass": true,
+      "hard": true,
+      "adj": -1429849.43,
+      "share": 0.0193,
+      "max": 0.06
+    },
+    {
+      "check": "components_match_raw",
+      "pass": true,
+      "hard": true,
+      "delta": 0.0
+    },
+    {
+      "check": "zone_labels_match_lookup",
+      "pass": true,
+      "hard": true,
+      "mislabelled": 0
+    },
+    {
+      "check": "zones_in_lookup",
+      "pass": true,
+      "hard": false,
+      "unknown": []
+    },
+    {
+      "check": "payment_codes_known_or_declared",
+      "pass": true,
+      "hard": true,
+      "codes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "unknown": []
+    },
+    {
+      "check": "revenue_per_trip_plausible",
+      "pass": true,
+      "hard": true,
+      "value": 20.95,
+      "band": [
+        8.0,
+        60.0
+      ]
+    },
+    {
+      "check": "trip_volume_vs_baseline",
+      "pass": true,
+      "hard": false,
+      "trips": 3475204,
+      "baseline": [
+        2964624,
+        3475226
+      ]
+    }
+  ]
+}

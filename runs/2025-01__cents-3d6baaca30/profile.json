@@ -1,0 +1,336 @@
+{
+  "month": "2025-01",
+  "row_count": 3475226,
+  "columns": {
+    "VendorID": {
+      "type": "INTEGER",
+      "family": "integer",
+      "null_rate": 0.0,
+      "min": 1,
+      "max": 7,
+      "mean": 1.7854283433652949,
+      "p50": 2,
+      "p99": 2,
+      "neg_share": 0.0,
+      "distinct": 4,
+      "non_integral": 0,
+      "value_counts": {
+        "1": 753671,
+        "2": 2719860,
+        "6": 489,
+        "7": 1206
+      }
+    },
+    "tpep_pickup_datetime": {
+      "type": "TIMESTAMP",
+      "family": "timestamp",
+      "null_rate": 0.0,
+      "min": "2024-12-31 20:47:55",
+      "max": "2025-02-01 00:00:44",
+      "in_month_share": 0.99999366947646
+    },
+    "tpep_dropoff_datetime": {
+      "type": "TIMESTAMP",
+      "family": "timestamp",
+      "null_rate": 0.0,
+      "min": "2024-12-18 07:52:40",
+      "max": "2025-02-01 23:44:11",
+      "in_month_share": 0.9994788828122257
+    },
+    "passenger_count": {
+      "type": "BIGINT",
+      "family": "integer",
+      "null_rate": 0.1554284527107014,
+      "min": 0,
+      "max": 9,
+      "mean": 1.2978589658806226,
+      "p50": 1,
+      "p99": 4,
+      "neg_share": 0.0,
+      "distinct": 10,
+      "non_integral": 0,
+      "value_counts": {
+        "0": 24656,
+        "1": 2322434,
+        "2": 407761,
+        "3": 91409,
+        "4": 59009,
+        "5": 17786,
+        "6": 12004,
+        "7": 4,
+        "8": 11,
+        "9": 3,
+        "None": 540149
+      }
+    },
+    "trip_distance": {
+      "type": "DOUBLE",
+      "family": "float",
+      "null_rate": 0.0,
+      "min": 0.0,
+      "max": 276423.57,
+      "mean": 5.8551261788435935,
+      "p50": 1.666577703828355,
+      "p99": 19.52547660937649,
+      "neg_share": 0.0,
+      "distinct": 4471,
+      "non_integral": 3286291
+    },
+    "RatecodeID": {
+      "type": "BIGINT",
+      "family": "integer",
+      "null_rate": 0.1554284527107014,
+      "min": 1,
+      "max": 99,
+      "mean": 2.482534529758504,
+      "p50": 1,
+      "p99": 99,
+      "neg_share": 0.0,
+      "distinct": 7,
+      "non_integral": 0,
+      "value_counts": {
+        "1": 2756472,
+        "2": 94420,
+        "3": 8622,
+        "4": 7092,
+        "5": 26501,
+        "6": 7,
+        "99": 41963,
+        "None": 540149
+      }
+    },
+    "store_and_fwd_flag": {
+      "type": "VARCHAR",
+      "family": "string",
+      "null_rate": 0.1554284527107014,
+      "distinct": 2,
+      "numeric_parse_rate": 0.0,
+      "numeric_mean": null,
+      "timestamp_parse_rate": 0.0,
+      "sample": [
+        "N",
+        "Y",
+        null
+      ]
+    },
+    "PULocationID": {
+      "type": "INTEGER",
+      "family": "integer",
+      "null_rate": 0.0,
+      "min": 1,
+      "max": 265,
+      "mean": 165.1915757421244,
+      "p50": 162,
+      "p99": 263,
+      "neg_share": 0.0,
+      "distinct": 261,
+      "non_integral": 0
+    },
+    "DOLocationID": {
+      "type": "INTEGER",
+      "family": "integer",
+      "null_rate": 0.0,
+      "min": 1,
+      "max": 265,
+      "mean": 164.12517689497028,
+      "p50": 162,
+      "p99": 263,
+      "neg_share": 0.0,
+      "distinct": 259,
+      "non_integral": 0
+    },
+    "payment_type": {
+      "type": "BIGINT",
+      "family": "integer",
+      "null_rate": 0.0,
+      "min": 0,
+      "max": 5,
+      "mean": 1.0366229419324096,
+      "p50": 1,
+      "p99": 4,
+      "neg_share": 0.0,
+      "distinct": 6,
+      "non_integral": 0,
+      "value_counts": {
+        "0": 540149,
+        "1": 2444393,
+        "2": 390429,
+        "3": 23773,
+        "4": 76481,
+        "5": 1
+      }
+    },
+    "fare_amount": {
+      "type": "DOUBLE",
+      "family": "float",
+      "null_rate": 0.0,
+      "min": -90000.0,
+      "max": 86337212.0,
+      "mean": 1708.1802760453565,
+      "p50": 1237.4422745493944,
+      "p99": 7399.614892962752,
+      "neg_share": 0.04147010870659922,
+      "distinct": 11497,
+      "non_integral": 438078
+    },
+    "extra": {
+      "type": "DOUBLE",
+      "family": "float",
+      "null_rate": 0.0,
+      "min": -7.5,
+      "max": 15.0,
+      "mean": 1.317736691081386,
+      "p50": 0.007241329895763427,
+      "p99": 7.2110866299388015,
+      "neg_share": 0.008516280667789663,
+      "distinct": 75,
+      "non_integral": 1012886
+    },
+    "mta_tax": {
+      "type": "DOUBLE",
+      "family": "float",
+      "null_rate": 0.0,
+      "min": -0.5,
+      "max": 10.5,
+      "mean": 0.4780990502488183,
+      "p50": 0.5,
+      "p99": 0.5,
+      "neg_share": 0.016442096139934498,
+      "distinct": 9,
+      "non_integral": 3436990,
+      "value_counts": {
+        "-0.5": 57140,
+        "0.0": 38170,
+        "0.5": 3379839,
+        "1.0": 64,
+        "3.75": 2,
+        "4.0": 2,
+        "4.75": 3,
+        "6.5": 1,
+        "10.5": 5
+      }
+    },
+    "tip_amount": {
+      "type": "DOUBLE",
+      "family": "float",
+      "null_rate": 0.0,
+      "min": -86.0,
+      "max": 400.0,
+      "mean": 2.9598127862762476,
+      "p50": 2.4362940092191425,
+      "p99": 17.1511060931434,
+      "neg_share": 3.568113268029187e-05,
+      "distinct": 4145,
+      "non_integral": 1892921
+    },
+    "tolls_amount": {
+      "type": "DOUBLE",
+      "family": "float",
+      "null_rate": 0.0,
+      "min": -126.94,
+      "max": 170.94,
+      "mean": 0.44930810255228887,
+      "p50": 0.0,
+      "p99": 6.940022009325351,
+      "neg_share": 0.001311857128140731,
+      "distinct": 1219,
+      "non_integral": 212650
+    },
+    "improvement_surcharge": {
+      "type": "DOUBLE",
+      "family": "float",
+      "null_rate": 0.0,
+      "min": -1.0,
+      "max": 1.0,
+      "mean": 0.9547945658785998,
+      "p50": 1.0,
+      "p99": 1.0,
+      "neg_share": 0.017129821197240123,
+      "distinct": 4,
+      "non_integral": 493,
+      "value_counts": {
+        "-1.0": 59530,
+        "0.0": 37694,
+        "0.3": 493,
+        "1.0": 3377509
+      }
+    },
+    "total_amount": {
+      "type": "DOUBLE",
+      "family": "float",
+      "null_rate": 0.0,
+      "min": -901.0,
+      "max": 863380.37,
+      "mean": 25.611291697282486,
+      "p50": 19.919271059413074,
+      "p99": 102.80296226879966,
+      "neg_share": 0.018138964199738376,
+      "distinct": 22134,
+      "non_integral": 3312453
+    },
+    "congestion_surcharge": {
+      "type": "DOUBLE",
+      "family": "float",
+      "null_rate": 0.1554284527107014,
+      "min": -2.5,
+      "max": 2.5,
+      "mean": 2.225237191392253,
+      "p50": 2.5,
+      "p99": 2.5,
+      "neg_share": 0.013904419453583738,
+      "distinct": 3,
+      "non_integral": 2709139,
+      "value_counts": {
+        "-2.5": 48321,
+        "0.0": 225938,
+        "2.5": 2660818,
+        "None": 540149
+      }
+    },
+    "Airport_fee": {
+      "type": "DOUBLE",
+      "family": "float",
+      "null_rate": 0.1554284527107014,
+      "min": -1.75,
+      "max": 6.75,
+      "mean": 0.12391105923285829,
+      "p50": 0.0,
+      "p99": 1.75,
+      "neg_share": 0.0029957763897945056,
+      "distinct": 7,
+      "non_integral": 228624,
+      "value_counts": {
+        "-1.75": 10411,
+        "0.0": 2706446,
+        "0.75": 1,
+        "1.25": 8,
+        "1.75": 218203,
+        "5.0": 7,
+        "6.75": 1,
+        "None": 540149
+      }
+    },
+    "cbd_congestion_fee": {
+      "type": "DOUBLE",
+      "family": "float",
+      "null_rate": 0.0,
+      "min": -0.75,
+      "max": 0.75,
+      "mean": 0.48340928043240927,
+      "p50": 0.75,
+      "p99": 0.75,
+      "neg_share": 0.0018856327617254244,
+      "distinct": 3,
+      "non_integral": 2253048,
+      "value_counts": {
+        "-0.75": 6553,
+        "0.0": 1222178,
+        "0.75": 2246495
+      }
+    }
+  },
+  "zone_lookup": {
+    "rows": 265,
+    "distinct_ids": 265
+  }
+}

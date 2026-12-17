@@ -1,0 +1,194 @@
+{
+  "verdict": "accept",
+  "attempt": 2,
+  "checks": [
+    {
+      "check": "output_columns_match_contract",
+      "pass": true,
+      "hard": true,
+      "expected": [
+        "pickup_zone_id",
+        "borough",
+        "zone",
+        "payment_type",
+        "payment_label",
+        "trips",
+        "revenue",
+        "fare_amount",
+        "extra",
+        "tip_amount",
+        "reconciliation_adj",
+        "total_amount"
+      ],
+      "actual": [
+        "pickup_zone_id",
+        "borough",
+        "zone",
+        "payment_type",
+        "payment_label",
+        "trips",
+        "revenue",
+        "fare_amount",
+        "extra",
+        "tip_amount",
+        "reconciliation_adj",
+        "total_amount"
+      ]
+    },
+    {
+      "check": "no_null_keys_or_measures",
+      "pass": true,
+      "hard": true,
+      "null_cells": 0
+    },
+    {
+      "check": "unique_grain",
+      "pass": true,
+      "hard": true,
+      "rows": 1105,
+      "distinct": 1105
+    },
+    {
+      "check": "declared_mapping_reproven",
+      "pass": true,
+      "hard": true,
+      "evidence": []
+    },
+    {
+      "check": "row_conservation",
+      "pass": true,
+      "hard": true,
+      "raw_rows": 2964624,
+      "output_trips": 2964606,
+      "independent_exclusions": {
+        "outside_month": 18,
+        "null_key": 0,
+        "null_revenue": 0
+      }
+    },
+    {
+      "check": "exclusions_match_builder_claim",
+      "pass": true,
+      "hard": true,
+      "builder_claim": {
+        "outside_month": 18
+      },
+      "independent": {
+        "outside_month": 18,
+        "null_key": 0,
+        "null_revenue": 0
+      }
+    },
+    {
+      "check": "grand_total_revenue",
+      "pass": true,
+      "hard": true,
+      "output": 66472637.42,
+      "independent": 66472637.42,
+      "delta": 0.0,
+      "tolerance": 5.54
+    },
+    {
+      "check": "grand_total_amount_reconciles",
+      "pass": true,
+      "hard": true,
+      "output": 79455941.5,
+      "independent": 79455941.5,
+      "delta": 0.0
+    },
+    {
+      "check": "every_cell_matches",
+      "pass": true,
+      "hard": true,
+      "mismatched": 0,
+      "missing": 0,
+      "unexpected": 0,
+      "examples": []
+    },
+    {
+      "check": "payment_type_totals",
+      "pass": true,
+      "hard": true,
+      "output": {
+        "0": 3044055.41,
+        "1": 55010204.76,
+        "2": 8211079.43,
+        "3": 139522.92,
+        "4": 67774.9
+      },
+      "independent": {
+        "2": 8211079.43,
+        "1": 55010204.76,
+        "4": 67774.9,
+        "3": 139522.92,
+        "0": 3044055.41
+      }
+    },
+    {
+      "check": "revenue_decomposes_into_components",
+      "pass": true,
+      "hard": true,
+      "definition": "per trip: A if |A| <= |B| else B; A = fare_amount + extra + tip_amount; B = total_amount - sum(pass_through)",
+      "violating_rows": 0
+    },
+    {
+      "check": "reconciliation_adjustment_bounded",
+      "pass": true,
+      "hard": true,
+      "adj": -1602257.3,
+      "share": 0.0235,
+      "max": 0.06
+    },
+    {
+      "check": "components_match_raw",
+      "pass": true,
+      "hard": true,
+      "delta": 0.0
+    },
+    {
+      "check": "zone_labels_match_lookup",
+      "pass": true,
+      "hard": true,
+      "mislabelled": 0
+    },
+    {
+      "check": "zones_in_lookup",
+      "pass": true,
+      "hard": false,
+      "unknown": []
+    },
+    {
+      "check": "payment_codes_known_or_declared",
+      "pass": true,
+      "hard": true,
+      "codes": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "unknown": []
+    },
+    {
+      "check": "revenue_per_trip_plausible",
+      "pass": true,
+      "hard": true,
+      "value": 22.42,
+      "band": [
+        8.0,
+        60.0
+      ]
+    },
+    {
+      "check": "trip_volume_vs_baseline",
+      "pass": true,
+      "hard": false,
+      "trips": 2964606,
+      "baseline": [
+        2964624,
+        3475226
+      ]
+    }
+  ]
+}

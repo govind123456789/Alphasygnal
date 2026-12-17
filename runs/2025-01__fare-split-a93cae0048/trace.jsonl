@@ -1,0 +1,9 @@
+{"ts": "2026-12-17T04:54:46", "agent": "orchestrator", "event": "run_start", "summary": "month=2025-01 source=fare-split_2025-01.parquet", "simulate": "20% of fare_amount moved into a new 'base_surcharge' column", "fault": null, "budgets": {"max_steps": 12, "max_repairs": 2, "max_llm_calls": 10, "max_llm_usd": 1.0}, "llm": "off (deterministic path)"}
+{"ts": "2026-12-17T04:54:46", "agent": "orchestrator", "event": "start:profiler", "step": 1}
+{"ts": "2026-12-17T04:54:49", "agent": "orchestrator", "event": "start:drift", "step": 2}
+{"ts": "2026-12-17T04:54:49", "agent": "drift", "event": "finding:info", "id": "new_column", "summary": "new column 'base_surcharge' (DOUBLE) not in contract"}
+{"ts": "2026-12-17T04:54:49", "agent": "drift", "event": "finding:block", "id": "revenue_split_suspected", "summary": "new column(s) ['base_surcharge'] are part of total_amount AND revenue components moved {'fare_amount': -0.225} vs baseline: money may have moved out of revenue columns; a human must classify ['base_surcharge']"}
+{"ts": "2026-12-17T04:54:49", "agent": "drift", "event": "decision", "decision": "refuse", "counts": {"info": 1, "adapt": 0, "warn": 0, "block": 1}, "blocking": ["new column(s) ['base_surcharge'] are part of total_amount AND revenue components moved {'fare_amount': -0.225} vs baseline: money may have moved out of revenue columns; a human must classify ['base_surcharge']"]}
+{"ts": "2026-12-17T04:54:49", "agent": "orchestrator", "event": "start:refuse", "step": 3}
+{"ts": "2026-12-17T04:54:49", "agent": "orchestrator", "event": "refused", "summary": "new column(s) ['base_surcharge'] are part of total_amount AND revenue components moved {'fare_amount': -0.225} vs baseline: money may have moved out of revenue columns; a human must classify ['base_surcharge']"}
+{"ts": "2026-12-17T04:54:49", "agent": "orchestrator", "event": "run_end", "summary": "status=refused", "steps": 3, "llm_calls": 0, "llm_usd": 0.0}

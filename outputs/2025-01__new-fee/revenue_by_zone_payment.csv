@@ -1,0 +1,1155 @@
+pickup_zone_id,borough,zone,payment_type,payment_label,trips,revenue,fare_amount,extra,tip_amount,reconciliation_adj,total_amount
+1,EWR,Newark Airport,1,Credit card,341,33132.15,29438.53,23.5,3673.37,-3.25,34327.47
+1,EWR,Newark Airport,2,Cash,15,912.34,909.84,2.5,0.0,0.0,966.41
+1,EWR,Newark Airport,3,No charge,5,110.25,109.0,0.0,0.0,1.25,113.75
+1,EWR,Newark Airport,4,Dispute,16,292.75,260.55,0.0,27.2,5.0,297.75
+2,Queens,Jamaica Bay,0,Flex Fare,2,42.07,40.02,0.0,0.0,2.05,52.01
+2,Queens,Jamaica Bay,1,Credit card,2,146.52,119.9,0.0,26.62,0.0,159.71
+2,Queens,Jamaica Bay,2,Cash,2,101.5,100.5,1.0,0.0,0.0,105.75
+3,Bronx,Allerton/Pelham Gardens,0,Flex Fare,87,1868.09,1853.78,0.0,0.0,14.31,2184.18
+3,Bronx,Allerton/Pelham Gardens,1,Credit card,84,3703.54,3649.6,0.0,53.94,0.0,3992.02
+3,Bronx,Allerton/Pelham Gardens,2,Cash,2,52.6,50.1,2.5,0.0,0.0,56.85
+3,Bronx,Allerton/Pelham Gardens,3,No charge,2,0.0,0.0,0.0,0.0,0.0,0.0
+4,Manhattan,Alphabet City,0,Flex Fare,4205,63303.34,58639.53,11.5,1512.61,3139.7,83828.53
+4,Manhattan,Alphabet City,1,Credit card,2833,58305.39,45922.29,4234.25,9697.85,-1549.0,72022.47
+4,Manhattan,Alphabet City,2,Cash,321,4629.1,4335.6,516.0,0.0,-222.5,6128.3
+4,Manhattan,Alphabet City,3,No charge,30,142.71,119.21,65.0,0.0,-41.5,216.46
+4,Manhattan,Alphabet City,4,Dispute,93,67.24,43.11,24.5,9.38,-9.75,109.74
+5,Staten Island,Arden Heights,0,Flex Fare,2,97.14,97.14,0.0,0.0,0.0,133.51
+5,Staten Island,Arden Heights,1,Credit card,1,40.8,40.8,0.0,0.0,0.0,56.18
+6,Staten Island,Arrochar/Fort Wadsworth,0,Flex Fare,29,765.43,722.29,0.0,15.79,27.35,955.45
+6,Staten Island,Arrochar/Fort Wadsworth,1,Credit card,3,279.7,225.0,0.0,54.7,0.0,329.45
+6,Staten Island,Arrochar/Fort Wadsworth,2,Cash,51,113.08,109.58,3.5,0.0,-0.0,1037.13
+6,Staten Island,Arrochar/Fort Wadsworth,3,No charge,4,0.0,0.0,0.0,0.0,0.0,0.0
+7,Queens,Astoria,0,Flex Fare,1890,35605.22,34133.0,4.0,667.29,800.93,42793.6
+7,Queens,Astoria,1,Credit card,651,18150.35,15488.4,461.5,2310.95,-110.5,20213.53
+7,Queens,Astoria,2,Cash,481,8675.75,8352.5,369.0,0.0,-45.75,9978.43
+7,Queens,Astoria,3,No charge,89,152.26,123.41,8.5,-0.9,21.25,223.2
+7,Queens,Astoria,4,Dispute,81,10.3,-23.2,20.75,0.0,12.75,40.11
+8,Queens,Astoria Park,0,Flex Fare,6,72.75,72.75,0.0,0.0,0.0,94.94
+8,Queens,Astoria Park,1,Credit card,9,724.5,576.19,11.75,139.81,-3.25,822.9
+8,Queens,Astoria Park,2,Cash,3,123.15,120.9,4.25,0.0,-2.0,130.4
+8,Queens,Astoria Park,4,Dispute,4,1.25,0.0,0.0,0.0,1.25,2.5
+9,Queens,Auburndale,0,Flex Fare,59,1204.65,1176.25,0.0,26.15,2.25,1531.73
+9,Queens,Auburndale,1,Credit card,42,1841.98,1709.34,1.0,131.64,0.0,1989.7
+9,Queens,Auburndale,2,Cash,14,78.4,78.4,0.0,0.0,0.0,103.15
+9,Queens,Auburndale,4,Dispute,2,0.0,0.0,0.0,0.0,0.0,0.0
+10,Queens,Baisley Park,0,Flex Fare,471,10383.22,10292.85,0.0,30.53,59.84,11743.21
+10,Queens,Baisley Park,1,Credit card,640,48031.75,41387.04,487.0,6230.71,-73.0,52262.01
+10,Queens,Baisley Park,2,Cash,124,5271.44,5184.19,99.0,0.0,-11.75,5821.02
+10,Queens,Baisley Park,3,No charge,15,-88.4,-89.4,1.0,0.0,0.0,-105.09
+10,Queens,Baisley Park,4,Dispute,79,413.95,388.1,1.75,13.6,10.5,413.45
+11,Brooklyn,Bath Beach,0,Flex Fare,67,1204.64,1180.75,0.0,0.0,23.89,1403.48
+11,Brooklyn,Bath Beach,1,Credit card,71,2977.3,2964.1,0.0,13.2,0.0,3099.67
+11,Brooklyn,Bath Beach,2,Cash,19,179.1,179.1,0.0,0.0,0.0,211.85
+11,Brooklyn,Bath Beach,4,Dispute,2,0.0,0.0,0.0,0.0,0.0,0.0
+12,Manhattan,Battery Park,0,Flex Fare,147,2800.63,2534.86,2.5,87.0,176.27,3522.68
+12,Manhattan,Battery Park,1,Credit card,581,16961.52,13551.58,625.75,3063.19,-279.0,19864.13
+12,Manhattan,Battery Park,2,Cash,184,4258.4,4155.9,193.75,0.0,-91.25,5129.59
+12,Manhattan,Battery Park,3,No charge,14,57.35,52.6,13.0,0.0,-8.25,84.1
+12,Manhattan,Battery Park,4,Dispute,20,115.15,105.4,16.5,0.0,-6.75,133.65
+13,Manhattan,Battery Park City,0,Flex Fare,5450,97807.96,90698.75,113.0,2485.46,4510.75,125583.96
+13,Manhattan,Battery Park City,1,Credit card,13991,392575.52,307679.47,23888.75,69147.8,-8140.5,467654.61
+13,Manhattan,Battery Park City,2,Cash,1559,31646.54,30589.5,1820.25,8.54,-771.75,39164.72
+13,Manhattan,Battery Park City,3,No charge,105,577.74,529.6,118.75,12.39,-83.0,742.24
+13,Manhattan,Battery Park City,4,Dispute,241,-115.0,-163.2,67.25,2.95,-22.0,-53.31
+14,Brooklyn,Bay Ridge,0,Flex Fare,470,8723.73,8456.68,2.0,68.65,196.4,10521.0
+14,Brooklyn,Bay Ridge,1,Credit card,416,16277.2,15757.61,15.75,505.84,-2.0,17320.03
+14,Brooklyn,Bay Ridge,2,Cash,42,686.35,677.35,9.0,0.0,-0.0,1169.37
+14,Brooklyn,Bay Ridge,3,No charge,5,43.7,41.2,2.5,0.0,0.0,48.2
+14,Brooklyn,Bay Ridge,4,Dispute,7,6.5,3.0,1.0,0.0,2.5,10.5
+15,Queens,Bay Terrace/Fort Totten,0,Flex Fare,59,1468.34,1438.52,0.0,0.0,29.82,1738.51
+15,Queens,Bay Terrace/Fort Totten,1,Credit card,29,1251.49,1186.6,1.0,63.89,0.0,1370.08
+15,Queens,Bay Terrace/Fort Totten,2,Cash,3,21.3,18.8,2.5,0.0,0.0,27.05
+15,Queens,Bay Terrace/Fort Totten,3,No charge,4,2.5,0.0,0.0,0.0,2.5,5.0
+15,Queens,Bay Terrace/Fort Totten,4,Dispute,2,0.0,0.0,0.0,0.0,0.0,0.0
+16,Queens,Bayside,0,Flex Fare,70,1303.87,1282.69,0.0,3.77,17.41,1574.25
+16,Queens,Bayside,1,Credit card,32,1492.51,1464.2,3.5,24.81,-0.0,1603.91
+16,Queens,Bayside,2,Cash,13,218.0,215.0,3.0,0.0,-0.0,250.19
+16,Queens,Bayside,4,Dispute,5,37.85,36.6,0.0,0.0,1.25,40.6
+17,Brooklyn,Bedford,0,Flex Fare,999,21798.26,21131.61,1.0,374.29,291.36,25169.74
+17,Brooklyn,Bedford,1,Credit card,508,14155.24,13655.72,58.75,444.02,-3.25,15006.92
+17,Brooklyn,Bedford,2,Cash,27,285.75,266.0,18.5,0.0,1.25,328.0
+17,Brooklyn,Bedford,3,No charge,6,16.25,13.0,2.0,0.0,1.25,20.5
+17,Brooklyn,Bedford,4,Dispute,11,15.85,12.1,2.5,0.0,1.25,19.85
+18,Bronx,Bedford Park,0,Flex Fare,169,3235.91,3207.41,2.5,0.0,26.0,3718.28
+18,Bronx,Bedford Park,1,Credit card,156,6540.74,6521.99,1.0,17.75,-0.0,7036.57
+18,Bronx,Bedford Park,2,Cash,13,220.02,208.52,11.5,0.0,0.0,248.52
+18,Bronx,Bedford Park,4,Dispute,6,0.85,-1.4,1.0,0.0,1.25,3.35
+19,Queens,Bellerose,0,Flex Fare,155,3576.11,3558.04,0.0,6.32,11.75,4027.85
+19,Queens,Bellerose,1,Credit card,63,2925.94,2819.1,8.0,98.84,-0.0,3129.94
+19,Queens,Bellerose,2,Cash,6,64.9,57.9,7.0,0.0,-0.0,76.4
+19,Queens,Bellerose,3,No charge,5,-2.75,-3.0,-1.0,0.0,1.25,-3.0
+19,Queens,Bellerose,4,Dispute,5,3.0,3.0,0.0,0.0,0.0,5.75
+20,Bronx,Belmont,0,Flex Fare,88,1950.3,1901.44,2.5,41.11,5.25,2261.37
+20,Bronx,Belmont,1,Credit card,94,3813.47,3757.4,4.5,51.57,0.0,4186.99
+20,Bronx,Belmont,2,Cash,14,417.5,395.5,25.25,0.0,-3.25,472.57
+20,Bronx,Belmont,3,No charge,1,0.0,0.0,0.0,0.0,0.0,0.0
+20,Bronx,Belmont,4,Dispute,2,0.0,0.0,0.0,0.0,0.0,0.0
+21,Brooklyn,Bensonhurst East,0,Flex Fare,128,2314.73,2297.1,0.0,6.76,10.87,2692.84
+21,Brooklyn,Bensonhurst East,1,Credit card,169,6943.19,6790.89,0.0,152.3,-0.0,7331.58
+21,Brooklyn,Bensonhurst East,2,Cash,5,13.7,12.7,1.0,0.0,0.0,24.45
+21,Brooklyn,Bensonhurst East,4,Dispute,8,1.25,0.0,0.0,0.0,1.25,2.5
+22,Brooklyn,Bensonhurst West,0,Flex Fare,154,2534.96,2489.32,0.0,10.21,35.43,3043.22
+22,Brooklyn,Bensonhurst West,1,Credit card,174,6567.75,6384.96,2.0,180.79,-0.0,6951.4
+22,Brooklyn,Bensonhurst West,2,Cash,14,116.1,114.1,2.0,0.0,0.0,140.6
+22,Brooklyn,Bensonhurst West,4,Dispute,3,2.0,-0.5,2.5,0.0,0.0,3.5
+23,Staten Island,Bloomfield/Emerson Hill,0,Flex Fare,13,393.59,385.61,0.0,0.0,7.98,598.39
+23,Staten Island,Bloomfield/Emerson Hill,1,Credit card,1,79.0,3.0,0.0,76.0,0.0,80.5
+23,Staten Island,Bloomfield/Emerson Hill,2,Cash,1,5.8,5.8,0.0,0.0,0.0,7.3
+24,Manhattan,Bloomingdale,0,Flex Fare,1983,33160.21,30263.55,28.5,1439.14,1429.02,41111.18
+24,Manhattan,Bloomingdale,1,Credit card,5191,100110.99,78469.32,4971.25,18120.42,-1450.0,118939.86
+24,Manhattan,Bloomingdale,2,Cash,1213,15656.7,14925.45,969.25,0.0,-238.0,19107.18
+24,Manhattan,Bloomingdale,3,No charge,46,150.55,126.8,23.5,1.5,-1.25,195.05
+24,Manhattan,Bloomingdale,4,Dispute,143,60.5,27.5,21.5,0.0,11.5,86.75
+25,Brooklyn,Boerum Hill,0,Flex Fare,1436,30400.08,29143.8,5.0,644.16,607.12,35908.95
+25,Brooklyn,Boerum Hill,1,Credit card,736,20562.84,18154.43,435.25,2039.91,-66.75,22173.92
+25,Brooklyn,Boerum Hill,2,Cash,125,2424.85,2357.6,84.0,0.0,-16.75,2726.48
+25,Brooklyn,Boerum Hill,3,No charge,33,102.95,95.2,3.5,0.0,4.25,116.95
+25,Brooklyn,Boerum Hill,4,Dispute,24,10.5,3.0,2.5,0.0,5.0,18.25
+26,Brooklyn,Borough Park,0,Flex Fare,383,7177.97,7095.92,0.0,3.87,78.18,8413.4
+26,Brooklyn,Borough Park,1,Credit card,289,8545.03,8461.53,4.5,79.0,-0.0,9052.34
+26,Brooklyn,Borough Park,2,Cash,8,168.7,161.7,7.0,0.0,0.0,186.95
+26,Brooklyn,Borough Park,3,No charge,3,11.7,10.7,1.0,0.0,0.0,13.2
+26,Brooklyn,Borough Park,4,Dispute,2,1.25,0.0,0.0,0.0,1.25,2.5
+27,Queens,Breezy Point/Fort Tilden/Riis Beach,0,Flex Fare,3,169.94,169.94,0.0,0.0,0.0,192.57
+27,Queens,Breezy Point/Fort Tilden/Riis Beach,1,Credit card,1,78.2,65.0,0.0,13.2,0.0,79.2
+28,Queens,Briarwood/Jamaica Hills,0,Flex Fare,411,8124.86,7995.43,0.0,17.64,111.79,9435.24
+28,Queens,Briarwood/Jamaica Hills,1,Credit card,214,13943.18,12209.7,96.25,1653.98,-16.75,15226.8
+28,Queens,Briarwood/Jamaica Hills,2,Cash,31,1337.3,1317.3,20.0,0.0,0.0,1458.69
+28,Queens,Briarwood/Jamaica Hills,3,No charge,14,23.1,19.6,1.0,0.0,2.5,25.6
+28,Queens,Briarwood/Jamaica Hills,4,Dispute,27,80.75,69.0,5.0,0.0,6.75,90.0
+29,Brooklyn,Brighton Beach,0,Flex Fare,100,1961.27,1953.08,0.0,4.74,3.45,2214.05
+29,Brooklyn,Brighton Beach,1,Credit card,140,6057.55,5943.5,0.0,114.05,0.0,6485.06
+29,Brooklyn,Brighton Beach,2,Cash,9,104.9,99.4,9.5,0.0,-4.0,139.53
+29,Brooklyn,Brighton Beach,3,No charge,7,6.5,3.0,1.0,0.0,2.5,10.5
+29,Brooklyn,Brighton Beach,4,Dispute,14,11.25,6.0,3.5,0.0,1.75,17.5
+30,Queens,Broad Channel,0,Flex Fare,10,325.26,318.01,0.0,0.0,7.25,356.9
+30,Queens,Broad Channel,1,Credit card,2,98.1,95.1,1.0,2.0,0.0,110.4
+31,Bronx,Bronx Park,0,Flex Fare,25,430.14,422.35,0.0,0.0,7.79,527.36
+31,Bronx,Bronx Park,1,Credit card,7,412.77,333.6,1.0,78.17,0.0,448.77
+31,Bronx,Bronx Park,2,Cash,3,46.8,46.8,0.0,0.0,0.0,56.3
+31,Bronx,Bronx Park,4,Dispute,2,0.0,0.0,0.0,0.0,0.0,0.0
+32,Bronx,Bronxdale,0,Flex Fare,106,2486.85,2472.28,0.0,0.0,14.57,2878.68
+32,Bronx,Bronxdale,1,Credit card,112,4532.3,4532.3,0.0,0.0,-0.0,4974.42
+32,Bronx,Bronxdale,2,Cash,1,4.4,4.4,0.0,0.0,0.0,7.15
+32,Bronx,Bronxdale,3,No charge,1,3.0,3.0,0.0,0.0,0.0,4.5
+33,Brooklyn,Brooklyn Heights,0,Flex Fare,1745,39418.63,36721.65,4.0,1697.02,995.96,46919.93
+33,Brooklyn,Brooklyn Heights,1,Credit card,736,21829.21,18835.0,440.0,2638.71,-84.5,23906.35
+33,Brooklyn,Brooklyn Heights,2,Cash,148,2724.12,2640.87,106.5,0.0,-23.25,3241.41
+33,Brooklyn,Brooklyn Heights,3,No charge,9,14.5,9.5,5.0,0.0,0.0,15.0
+33,Brooklyn,Brooklyn Heights,4,Dispute,31,67.99,18.8,5.0,39.94,4.25,78.24
+34,Brooklyn,Brooklyn Navy Yard,0,Flex Fare,215,4549.43,4426.85,0.0,70.98,51.6,5365.82
+34,Brooklyn,Brooklyn Navy Yard,1,Credit card,33,973.19,822.09,27.25,127.1,-3.25,1073.88
+34,Brooklyn,Brooklyn Navy Yard,2,Cash,9,30.85,27.6,2.0,0.0,1.25,42.1
+35,Brooklyn,Brownsville,0,Flex Fare,671,14408.53,14342.2,1.0,4.51,60.82,16046.42
+35,Brooklyn,Brownsville,1,Credit card,760,22507.31,22476.16,0.0,31.15,-0.0,23895.02
+35,Brooklyn,Brownsville,2,Cash,8,80.7,77.7,3.0,0.0,0.0,92.95
+35,Brooklyn,Brownsville,4,Dispute,6,1.25,0.0,0.0,0.0,1.25,2.5
+36,Brooklyn,Bushwick North,0,Flex Fare,996,20200.58,19643.69,1.0,262.71,293.18,24055.21
+36,Brooklyn,Bushwick North,1,Credit card,194,5885.03,5413.65,75.0,404.88,-8.5,6369.1
+36,Brooklyn,Bushwick North,2,Cash,17,362.31,348.31,14.0,0.0,-0.0,404.25
+36,Brooklyn,Bushwick North,3,No charge,3,-24.7,-24.7,0.0,0.0,0.0,-28.7
+36,Brooklyn,Bushwick North,4,Dispute,8,66.0,61.0,5.0,0.0,0.0,69.75
+37,Brooklyn,Bushwick South,0,Flex Fare,1332,27195.87,26521.71,4.0,254.07,416.09,32310.64
+37,Brooklyn,Bushwick South,1,Credit card,445,13394.68,12818.8,36.0,539.88,-0.0,14312.9
+37,Brooklyn,Bushwick South,2,Cash,27,598.13,576.88,20.0,0.0,1.25,655.32
+37,Brooklyn,Bushwick South,3,No charge,4,46.46,46.46,0.0,0.0,0.0,52.21
+37,Brooklyn,Bushwick South,4,Dispute,14,60.4,57.9,0.0,0.0,2.5,62.9
+38,Queens,Cambria Heights,0,Flex Fare,98,2759.72,2745.19,0.0,4.0,10.53,3103.03
+38,Queens,Cambria Heights,1,Credit card,94,4992.8,4930.67,5.0,57.13,0.0,5285.34
+38,Queens,Cambria Heights,2,Cash,14,681.15,677.9,8.5,0.0,-5.25,779.65
+38,Queens,Cambria Heights,3,No charge,1,0.0,0.0,0.0,0.0,0.0,0.0
+38,Queens,Cambria Heights,4,Dispute,4,-207.4,-207.4,0.0,0.0,0.0,-210.4
+39,Brooklyn,Canarsie,0,Flex Fare,936,19502.57,19361.56,0.0,36.67,104.34,21712.73
+39,Brooklyn,Canarsie,1,Credit card,855,29590.67,29455.87,7.0,127.8,0.0,31269.67
+39,Brooklyn,Canarsie,2,Cash,26,427.45,413.2,15.5,0.0,-1.25,466.7
+39,Brooklyn,Canarsie,3,No charge,3,12.5,9.0,3.5,0.0,0.0,17.0
+39,Brooklyn,Canarsie,4,Dispute,7,94.8,92.3,0.0,0.0,2.5,98.3
+40,Brooklyn,Carroll Gardens,0,Flex Fare,583,12173.28,11396.32,0.0,331.84,445.12,15307.2
+40,Brooklyn,Carroll Gardens,1,Credit card,184,4796.45,4035.37,77.0,702.33,-18.25,5520.66
+40,Brooklyn,Carroll Gardens,2,Cash,36,553.3,540.3,18.0,0.0,-5.0,634.8
+40,Brooklyn,Carroll Gardens,3,No charge,3,52.0,47.5,7.75,0.0,-3.25,61.0
+40,Brooklyn,Carroll Gardens,4,Dispute,7,11.95,10.7,0.0,0.0,1.25,15.95
+41,Manhattan,Central Harlem,0,Flex Fare,5100,83517.29,78448.06,41.0,2416.8,2611.43,101885.21
+41,Manhattan,Central Harlem,1,Credit card,4054,83378.07,70325.53,2968.5,10771.04,-687.0,95811.82
+41,Manhattan,Central Harlem,2,Cash,1595,20230.11,19285.61,1101.0,0.0,-156.5,24118.28
+41,Manhattan,Central Harlem,3,No charge,94,387.4,348.4,40.5,0.0,-1.5,495.59
+41,Manhattan,Central Harlem,4,Dispute,195,52.75,5.5,20.0,0.0,27.25,91.5
+42,Manhattan,Central Harlem North,0,Flex Fare,3349,58431.72,56123.26,3.25,973.61,1331.6,70306.43
+42,Manhattan,Central Harlem North,1,Credit card,1718,44915.69,42704.48,498.25,1807.46,-94.5,48927.99
+42,Manhattan,Central Harlem North,2,Cash,740,9301.17,8814.67,512.0,0.0,-25.5,10885.0
+42,Manhattan,Central Harlem North,3,No charge,57,207.95,180.95,22.0,0.0,5.0,249.95
+42,Manhattan,Central Harlem North,4,Dispute,119,-70.9,-101.4,11.5,0.0,19.0,-31.9
+43,Manhattan,Central Park,0,Flex Fare,2991,43248.02,38156.37,299.5,2148.36,2643.79,56920.52
+43,Manhattan,Central Park,1,Credit card,38203,717641.39,552433.84,50983.53,136320.27,-22096.25,897329.59
+43,Manhattan,Central Park,2,Cash,6173,88935.92,84815.5,7535.75,26.67,-3442.0,116095.15
+43,Manhattan,Central Park,3,No charge,273,1334.73,1198.6,363.75,5.63,-233.25,1787.03
+43,Manhattan,Central Park,4,Dispute,903,334.02,114.7,198.0,32.32,-11.0,607.9
+44,Staten Island,Charleston/Tottenville,1,Credit card,2,193.5,166.0,0.0,27.5,0.0,197.25
+44,Staten Island,Charleston/Tottenville,4,Dispute,1,3.0,3.0,0.0,0.0,0.0,4.5
+45,Manhattan,Chinatown,0,Flex Fare,2063,33808.37,30999.84,4.5,767.38,2036.65,44083.21
+45,Manhattan,Chinatown,1,Credit card,3180,78778.3,63289.14,4440.75,12707.66,-1659.25,94519.88
+45,Manhattan,Chinatown,2,Cash,742,13527.4,13038.4,831.75,0.0,-342.75,16890.89
+45,Manhattan,Chinatown,3,No charge,51,284.4,263.4,61.5,0.0,-40.5,378.21
+45,Manhattan,Chinatown,4,Dispute,149,177.25,147.75,42.25,0.0,-12.75,263.44
+46,Bronx,City Island,0,Flex Fare,10,392.25,392.25,0.0,0.0,0.0,425.63
+46,Bronx,City Island,1,Credit card,12,606.08,573.5,2.5,30.08,0.0,668.41
+47,Bronx,Claremont/Bathgate,0,Flex Fare,154,3153.55,3129.37,0.0,0.0,24.18,3724.32
+47,Bronx,Claremont/Bathgate,1,Credit card,179,6922.46,6891.25,5.75,27.46,-2.0,7508.72
+47,Bronx,Claremont/Bathgate,2,Cash,14,113.5,110.5,2.5,0.0,0.5,133.0
+47,Bronx,Claremont/Bathgate,3,No charge,1,3.0,3.0,0.0,0.0,0.0,4.5
+48,Manhattan,Clinton East,0,Flex Fare,10876,165596.58,148674.45,391.75,5679.92,10850.46,219380.44
+48,Manhattan,Clinton East,1,Credit card,58948,1117211.64,854333.97,88772.04,209467.38,-35361.75,1420282.56
+48,Manhattan,Clinton East,2,Cash,11466,166737.32,158301.34,15206.0,38.23,-6808.25,221932.42
+48,Manhattan,Clinton East,3,No charge,598,3149.15,2887.0,797.5,14.65,-550.0,4181.04
+48,Manhattan,Clinton East,4,Dispute,2248,1726.88,1191.82,609.0,118.56,-192.5,2679.45
+49,Brooklyn,Clinton Hill,0,Flex Fare,922,19165.16,18295.33,0.0,513.96,355.87,22548.18
+49,Brooklyn,Clinton Hill,1,Credit card,480,14424.16,13824.76,84.0,521.9,-6.5,15299.7
+49,Brooklyn,Clinton Hill,2,Cash,32,506.43,479.2,18.25,10.98,-2.0,580.18
+49,Brooklyn,Clinton Hill,3,No charge,8,3.95,3.2,-0.5,0.0,1.25,4.45
+49,Brooklyn,Clinton Hill,4,Dispute,13,12.35,-3.2,2.0,12.3,1.25,15.6
+50,Manhattan,Clinton West,0,Flex Fare,4936,75130.86,68293.64,109.25,2532.04,4195.93,99118.4
+50,Manhattan,Clinton West,1,Credit card,10879,199961.76,154927.71,15367.75,36140.05,-6473.75,254471.1
+50,Manhattan,Clinton West,2,Cash,2073,29707.4,28292.15,2610.0,0.0,-1194.75,39496.75
+50,Manhattan,Clinton West,3,No charge,134,404.01,307.01,259.75,4.0,-166.75,714.51
+50,Manhattan,Clinton West,4,Dispute,355,246.67,149.7,136.25,29.22,-68.5,404.23
+51,Bronx,Co-Op City,0,Flex Fare,227,5076.44,5068.9,0.0,0.0,7.54,5756.69
+51,Bronx,Co-Op City,1,Credit card,350,15415.33,15393.6,3.5,18.23,-0.0,16830.66
+51,Bronx,Co-Op City,2,Cash,6,337.6,334.1,3.5,0.0,0.0,359.29
+51,Bronx,Co-Op City,3,No charge,2,0.0,0.0,0.0,0.0,0.0,0.0
+52,Brooklyn,Cobble Hill,0,Flex Fare,460,9676.16,9168.49,5.0,230.63,272.04,11773.41
+52,Brooklyn,Cobble Hill,1,Credit card,288,8048.57,6761.07,193.0,1149.5,-55.0,8943.0
+52,Brooklyn,Cobble Hill,2,Cash,64,1102.65,1085.4,22.5,0.0,-5.25,1251.59
+52,Brooklyn,Cobble Hill,3,No charge,6,1.25,0.0,0.0,0.0,1.25,2.5
+52,Brooklyn,Cobble Hill,4,Dispute,9,-21.6,-23.1,-1.0,0.0,2.5,-20.35
+53,Queens,College Point,0,Flex Fare,114,2768.91,2747.44,0.0,2.79,18.68,3138.79
+53,Queens,College Point,1,Credit card,77,3361.43,3062.75,29.0,281.18,-11.5,3860.09
+53,Queens,College Point,2,Cash,8,213.9,211.9,2.0,0.0,-0.0,239.53
+53,Queens,College Point,3,No charge,3,-28.05,-29.3,0.0,0.0,1.25,-27.8
+53,Queens,College Point,4,Dispute,3,3.7,3.7,0.0,0.0,0.0,5.2
+54,Brooklyn,Columbia Street,0,Flex Fare,198,3951.56,3695.12,0.0,64.61,191.83,4955.25
+54,Brooklyn,Columbia Street,1,Credit card,44,1725.51,1584.7,27.5,119.81,-6.5,1819.01
+54,Brooklyn,Columbia Street,2,Cash,11,123.57,118.82,6.75,0.0,-2.0,177.08
+54,Brooklyn,Columbia Street,3,No charge,2,0.0,0.0,0.0,0.0,0.0,0.0
+54,Brooklyn,Columbia Street,4,Dispute,3,435.0,435.0,0.0,0.0,0.0,465.37
+55,Brooklyn,Coney Island,0,Flex Fare,187,4359.41,4295.17,1.0,41.56,21.68,4893.36
+55,Brooklyn,Coney Island,1,Credit card,446,19069.21,19004.89,2.0,62.32,0.0,20164.33
+55,Brooklyn,Coney Island,2,Cash,17,344.5,332.0,12.5,0.0,0.0,390.88
+55,Brooklyn,Coney Island,3,No charge,7,1660.7,1659.7,1.0,0.0,0.0,1667.7
+56,Queens,Corona,0,Flex Fare,403,8214.21,8119.1,0.0,0.0,95.11,9939.84
+56,Queens,Corona,1,Credit card,209,10047.19,9313.06,28.5,714.13,-8.5,11174.92
+56,Queens,Corona,2,Cash,20,742.6,726.6,16.75,0.0,-0.75,853.05
+56,Queens,Corona,3,No charge,2,0.0,0.0,0.0,0.0,0.0,0.0
+56,Queens,Corona,4,Dispute,4,0.5,0.0,0.0,0.0,0.5,2.5
+57,Queens,Corona,0,Flex Fare,27,561.4,560.15,0.0,0.0,1.25,654.85
+57,Queens,Corona,1,Credit card,2,182.25,155.0,0.0,27.25,0.0,191.19
+57,Queens,Corona,2,Cash,3,74.0,72.0,2.0,0.0,0.0,79.75
+57,Queens,Corona,3,No charge,2,1.25,0.0,0.0,0.0,1.25,2.5
+58,Bronx,Country Club,0,Flex Fare,23,525.24,504.13,0.0,0.0,21.11,656.14
+58,Bronx,Country Club,1,Credit card,6,276.31,256.1,2.5,17.71,0.0,320.57
+59,Bronx,Crotona Park,0,Flex Fare,5,104.36,104.36,0.0,0.0,0.0,114.36
+59,Bronx,Crotona Park,1,Credit card,3,144.5,144.5,0.0,0.0,0.0,163.38
+60,Bronx,Crotona Park East,0,Flex Fare,162,3712.51,3699.01,0.0,0.0,13.5,4342.74
+60,Bronx,Crotona Park East,1,Credit card,104,3938.2,3928.0,1.0,9.2,-0.0,4386.68
+60,Bronx,Crotona Park East,2,Cash,6,116.7,114.2,2.5,0.0,0.0,131.64
+61,Brooklyn,Crown Heights North,0,Flex Fare,1712,38521.36,37532.2,2.5,635.55,351.11,43656.64
+61,Brooklyn,Crown Heights North,1,Credit card,1276,35365.02,34932.71,57.0,375.31,-0.0,37434.52
+61,Brooklyn,Crown Heights North,2,Cash,32,652.1,635.1,17.0,0.0,-0.0,719.1
+61,Brooklyn,Crown Heights North,3,No charge,5,50.4,49.4,1.0,0.0,0.0,53.4
+61,Brooklyn,Crown Heights North,4,Dispute,15,-2.95,-14.2,-2.5,7.5,6.25,0.55
+62,Brooklyn,Crown Heights South,0,Flex Fare,508,11306.59,11036.06,0.0,163.34,107.19,12799.53
+62,Brooklyn,Crown Heights South,1,Credit card,426,11607.15,11455.0,19.0,133.15,-0.0,12255.12
+62,Brooklyn,Crown Heights South,2,Cash,8,141.9,137.4,4.5,0.0,0.0,155.85
+62,Brooklyn,Crown Heights South,3,No charge,3,71.25,70.0,0.0,0.0,1.25,74.0
+62,Brooklyn,Crown Heights South,4,Dispute,4,7.25,6.0,0.0,0.0,1.25,11.5
+63,Brooklyn,Cypress Hills,0,Flex Fare,427,9645.76,9573.4,0.0,2.03,70.33,10950.44
+63,Brooklyn,Cypress Hills,1,Credit card,184,6137.68,6097.0,1.0,39.68,0.0,6576.48
+63,Brooklyn,Cypress Hills,2,Cash,5,231.2,225.7,5.5,0.0,0.0,257.08
+63,Brooklyn,Cypress Hills,4,Dispute,6,6.0,6.0,0.0,0.0,0.0,9.0
+64,Queens,Douglaston,0,Flex Fare,59,1150.8,1123.06,0.0,0.0,27.74,1483.51
+64,Queens,Douglaston,1,Credit card,31,1600.97,1482.92,3.0,115.05,0.0,1734.44
+64,Queens,Douglaston,2,Cash,10,206.35,202.1,3.0,0.0,1.25,219.1
+64,Queens,Douglaston,3,No charge,3,3.0,3.0,0.0,0.0,0.0,4.5
+64,Queens,Douglaston,4,Dispute,7,1.25,0.0,0.0,0.0,1.25,3.75
+65,Brooklyn,Downtown Brooklyn/MetroTech,0,Flex Fare,1511,32128.53,30995.31,14.0,462.74,656.48,37870.41
+65,Brooklyn,Downtown Brooklyn/MetroTech,1,Credit card,913,28829.81,24692.73,792.5,3587.83,-243.25,31687.11
+65,Brooklyn,Downtown Brooklyn/MetroTech,2,Cash,259,5505.18,5326.93,246.25,0.0,-68.0,6358.01
+65,Brooklyn,Downtown Brooklyn/MetroTech,3,No charge,19,90.35,82.6,9.75,0.0,-2.0,111.6
+65,Brooklyn,Downtown Brooklyn/MetroTech,4,Dispute,64,-116.4,-127.4,5.5,0.0,5.5,-115.65
+66,Brooklyn,DUMBO/Vinegar Hill,0,Flex Fare,1456,29504.3,28070.74,-4.0,628.14,809.42,35413.75
+66,Brooklyn,DUMBO/Vinegar Hill,1,Credit card,544,17521.98,14582.04,503.25,2552.69,-116.0,19443.19
+66,Brooklyn,DUMBO/Vinegar Hill,2,Cash,146,3438.87,3365.12,116.0,0.0,-42.25,4010.57
+66,Brooklyn,DUMBO/Vinegar Hill,3,No charge,9,18.65,17.4,3.25,0.0,-2.0,26.4
+66,Brooklyn,DUMBO/Vinegar Hill,4,Dispute,32,17.18,7.9,2.75,3.78,2.75,30.93
+67,Brooklyn,Dyker Heights,0,Flex Fare,116,2238.03,2185.7,0.0,24.01,28.32,2786.01
+67,Brooklyn,Dyker Heights,1,Credit card,90,3198.86,3096.13,10.5,92.23,-0.0,3499.3
+67,Brooklyn,Dyker Heights,2,Cash,16,392.67,382.92,11.75,0.0,-2.0,495.69
+67,Brooklyn,Dyker Heights,3,No charge,3,5.5,3.0,2.5,0.0,0.0,7.0
+68,Manhattan,East Chelsea,0,Flex Fare,13102,192525.33,173961.52,468.5,5462.68,12632.63,257539.81
+68,Manhattan,East Chelsea,1,Credit card,66331,1370773.4,1051944.46,103812.25,255494.69,-40478.0,1714530.22
+68,Manhattan,East Chelsea,2,Cash,9482,151246.31,144552.33,12550.0,21.48,-5877.5,197271.59
+68,Manhattan,East Chelsea,3,No charge,526,2654.53,2429.43,679.75,11.6,-466.25,3544.1
+68,Manhattan,East Chelsea,4,Dispute,1799,368.9,-2.99,420.0,77.14,-125.25,996.03
+69,Bronx,East Concourse/Concourse Village,0,Flex Fare,411,8846.59,8739.27,2.5,19.9,84.92,10353.06
+69,Bronx,East Concourse/Concourse Village,1,Credit card,361,12548.87,12474.1,14.0,60.77,-0.0,13674.1
+69,Bronx,East Concourse/Concourse Village,2,Cash,35,661.7,642.7,22.25,0.0,-3.25,743.33
+69,Bronx,East Concourse/Concourse Village,3,No charge,10,35.6,35.6,0.0,0.0,0.0,56.85
+70,Queens,East Elmhurst,0,Flex Fare,224,6264.79,5390.11,345.5,492.79,36.39,7329.77
+70,Queens,East Elmhurst,1,Credit card,7877,450988.99,334096.86,44019.25,78588.38,-5715.5,532141.46
+70,Queens,East Elmhurst,2,Cash,1206,44283.33,39509.08,5225.25,15.0,-466.0,52108.52
+70,Queens,East Elmhurst,3,No charge,158,845.52,697.02,173.25,0.0,-24.75,1004.03
+70,Queens,East Elmhurst,4,Dispute,434,597.3,427.4,157.5,13.4,-1.0,810.14
+71,Brooklyn,East Flatbush/Farragut,0,Flex Fare,564,12588.48,12529.24,0.0,18.06,41.18,14171.32
+71,Brooklyn,East Flatbush/Farragut,1,Credit card,573,16686.0,16588.05,10.25,90.95,-3.25,17741.87
+71,Brooklyn,East Flatbush/Farragut,2,Cash,12,490.7,487.7,3.0,0.0,-0.0,512.45
+71,Brooklyn,East Flatbush/Farragut,3,No charge,1,3.0,3.0,0.0,0.0,0.0,4.5
+71,Brooklyn,East Flatbush/Farragut,4,Dispute,4,1.25,0.0,0.0,0.0,1.25,2.5
+72,Brooklyn,East Flatbush/Remsen Village,0,Flex Fare,763,16892.72,16828.66,0.0,22.22,41.84,18831.0
+72,Brooklyn,East Flatbush/Remsen Village,1,Credit card,619,17462.68,17417.66,14.25,34.02,-3.25,18418.64
+72,Brooklyn,East Flatbush/Remsen Village,2,Cash,10,297.1,294.6,2.5,0.0,0.0,324.04
+72,Brooklyn,East Flatbush/Remsen Village,3,No charge,2,1.25,0.0,0.0,0.0,1.25,2.5
+72,Brooklyn,East Flatbush/Remsen Village,4,Dispute,2,1.25,0.0,0.0,0.0,1.25,2.5
+73,Queens,East Flushing,0,Flex Fare,57,721.86,707.17,0.0,0.0,14.69,913.05
+73,Queens,East Flushing,1,Credit card,27,1067.02,1058.0,0.0,9.02,0.0,1152.79
+74,Manhattan,East Harlem North,0,Flex Fare,3754,62113.97,59696.94,9.75,805.08,1602.2,75461.49
+74,Manhattan,East Harlem North,1,Credit card,3105,71524.06,60568.69,2617.0,9036.62,-698.25,81628.71
+74,Manhattan,East Harlem North,2,Cash,1734,24482.1,23508.1,1231.75,0.0,-257.75,29259.45
+74,Manhattan,East Harlem North,3,No charge,95,440.25,406.0,30.5,0.0,3.75,540.13
+74,Manhattan,East Harlem North,4,Dispute,237,103.81,40.2,19.25,3.36,41.0,185.94
+75,Manhattan,East Harlem South,0,Flex Fare,6016,93404.02,88107.49,79.0,1830.47,3387.06,116554.47
+75,Manhattan,East Harlem South,1,Credit card,12815,246397.89,198999.58,13333.75,38616.56,-4552.0,294228.55
+75,Manhattan,East Harlem South,2,Cash,3883,51589.86,49514.36,3004.75,2.0,-931.25,63738.38
+75,Manhattan,East Harlem South,3,No charge,184,991.95,908.7,143.0,0.0,-59.75,1270.53
+75,Manhattan,East Harlem South,4,Dispute,482,56.95,-45.3,57.25,1.0,44.0,172.45
+76,Brooklyn,East New York,0,Flex Fare,1286,27357.51,27219.47,8.5,31.77,97.77,30601.4
+76,Brooklyn,East New York,1,Credit card,1288,42752.14,42524.03,20.25,211.11,-3.25,45606.91
+76,Brooklyn,East New York,2,Cash,31,1093.2,1077.7,15.5,0.0,0.0,1183.46
+76,Brooklyn,East New York,3,No charge,9,46.5,44.0,0.0,0.0,2.5,50.0
+76,Brooklyn,East New York,4,Dispute,10,1.35,0.0,0.0,0.1,1.25,2.6
+77,Brooklyn,East New York/Pennsylvania Avenue,0,Flex Fare,346,6792.49,6727.98,0.0,12.48,52.03,7793.27
+77,Brooklyn,East New York/Pennsylvania Avenue,1,Credit card,327,10375.05,10373.05,2.0,0.0,0.0,11101.46
+77,Brooklyn,East New York/Pennsylvania Avenue,4,Dispute,4,0.0,0.0,0.0,0.0,0.0,0.0
+78,Bronx,East Tremont,0,Flex Fare,178,3645.54,3591.19,5.0,2.69,46.66,4332.18
+78,Bronx,East Tremont,1,Credit card,169,6498.5,6452.5,2.5,43.5,-0.0,7182.27
+78,Bronx,East Tremont,2,Cash,20,286.3,279.8,6.5,0.0,0.0,323.8
+79,Manhattan,East Village,0,Flex Fare,19782,280052.38,258080.59,206.0,6138.93,15626.86,376613.71
+79,Manhattan,East Village,1,Credit card,53284,976167.5,744884.84,82244.76,180223.9,-31186.0,1243293.63
+79,Manhattan,East Village,2,Cash,6460,86964.37,81809.68,8739.83,39.61,-3624.75,116718.06
+79,Manhattan,East Village,3,No charge,462,1819.97,1568.07,610.25,27.9,-386.25,2568.91
+79,Manhattan,East Village,4,Dispute,1588,724.07,429.0,298.25,54.82,-58.0,1261.01
+80,Brooklyn,East Williamsburg,0,Flex Fare,1324,26313.91,25385.55,0.0,405.85,522.51,31974.32
+80,Brooklyn,East Williamsburg,1,Credit card,377,13482.39,11870.68,215.75,1430.21,-34.25,14557.73
+80,Brooklyn,East Williamsburg,2,Cash,66,1649.1,1600.1,52.25,0.0,-3.25,1807.98
+80,Brooklyn,East Williamsburg,3,No charge,9,13.9,10.4,3.5,0.0,0.0,19.65
+80,Brooklyn,East Williamsburg,4,Dispute,33,-23.7,-28.7,0.0,0.0,5.0,-18.95
+81,Bronx,Eastchester,0,Flex Fare,120,2883.83,2876.58,0.0,0.0,7.25,3277.18
+81,Bronx,Eastchester,1,Credit card,108,4675.62,4637.4,1.0,37.22,0.0,5146.15
+81,Bronx,Eastchester,2,Cash,7,207.3,202.3,5.0,0.0,0.0,225.99
+81,Bronx,Eastchester,3,No charge,2,0.0,0.0,0.0,0.0,0.0,0.0
+82,Queens,Elmhurst,0,Flex Fare,1099,20479.42,20239.64,5.0,33.61,201.17,24139.13
+82,Queens,Elmhurst,1,Credit card,294,15064.63,13336.62,137.0,1621.51,-30.5,16502.4
+82,Queens,Elmhurst,2,Cash,85,1921.3,1869.55,57.5,0.0,-5.75,2157.27
+82,Queens,Elmhurst,3,No charge,16,18.45,13.7,1.0,0.0,3.75,25.2
+82,Queens,Elmhurst,4,Dispute,26,-30.05,-32.3,1.0,0.0,1.25,-30.8
+83,Queens,Elmhurst/Maspeth,0,Flex Fare,365,6609.1,6476.18,0.0,26.37,106.55,8059.21
+83,Queens,Elmhurst/Maspeth,1,Credit card,120,6785.19,5792.67,210.5,782.02,-0.0,7267.21
+83,Queens,Elmhurst/Maspeth,2,Cash,36,768.75,714.75,54.0,0.0,-0.0,856.13
+83,Queens,Elmhurst/Maspeth,3,No charge,2,28.2,20.7,7.5,0.0,0.0,33.7
+83,Queens,Elmhurst/Maspeth,4,Dispute,15,13.7,10.2,1.0,0.0,2.5,21.45
+84,Staten Island,Eltingville/Annadale/Prince's Bay,1,Credit card,1,130.0,130.0,0.0,0.0,0.0,131.0
+85,Brooklyn,Erasmus,0,Flex Fare,412,9546.09,9428.98,0.0,21.6,95.51,10750.52
+85,Brooklyn,Erasmus,1,Credit card,274,7893.75,7794.25,1.0,98.5,0.0,8411.02
+85,Brooklyn,Erasmus,2,Cash,8,102.0,94.0,8.0,0.0,0.0,123.44
+85,Brooklyn,Erasmus,3,No charge,6,73.0,73.0,0.0,0.0,0.0,76.0
+85,Brooklyn,Erasmus,4,Dispute,2,0.0,0.0,0.0,0.0,0.0,0.0
+86,Queens,Far Rockaway,0,Flex Fare,149,4578.67,4572.29,1.0,3.13,2.25,4923.61
+86,Queens,Far Rockaway,1,Credit card,236,12888.78,12871.9,4.25,14.63,-2.0,13686.6
+86,Queens,Far Rockaway,2,Cash,4,318.0,309.5,11.75,0.0,-3.25,345.63
+86,Queens,Far Rockaway,4,Dispute,2,1.25,0.0,0.0,0.0,1.25,2.5
+87,Manhattan,Financial District North,0,Flex Fare,6016,104284.53,96652.39,38.25,2061.29,5532.6,134676.23
+87,Manhattan,Financial District North,1,Credit card,10196,284979.86,225540.28,15829.0,48593.58,-4983.0,338612.91
+87,Manhattan,Financial District North,2,Cash,1471,30560.86,29423.36,1777.25,0.0,-639.75,37678.33
+87,Manhattan,Financial District North,3,No charge,92,504.55,463.55,100.0,0.0,-59.0,622.8
+87,Manhattan,Financial District North,4,Dispute,278,67.0,21.5,48.0,6.25,-8.75,164.0
+88,Manhattan,Financial District South,0,Flex Fare,2789,50825.68,47152.43,39.0,1038.53,2595.72,65103.48
+88,Manhattan,Financial District South,1,Credit card,5506,162288.63,129923.15,8742.0,26328.23,-2704.75,190573.05
+88,Manhattan,Financial District South,2,Cash,1165,26436.45,25552.0,1435.5,22.45,-573.5,32008.55
+88,Manhattan,Financial District South,3,No charge,54,429.85,401.1,88.25,0.0,-59.5,537.6
+88,Manhattan,Financial District South,4,Dispute,207,176.81,126.31,64.75,2.0,-16.25,260.25
+89,Brooklyn,Flatbush/Ditmas Park,0,Flex Fare,1026,21858.15,21374.6,0.0,172.47,311.08,25647.92
+89,Brooklyn,Flatbush/Ditmas Park,1,Credit card,811,23641.69,23449.05,20.75,171.89,-0.0,25362.26
+89,Brooklyn,Flatbush/Ditmas Park,2,Cash,22,564.51,550.01,14.5,0.0,0.0,614.76
+89,Brooklyn,Flatbush/Ditmas Park,3,No charge,15,15.7,9.7,1.0,0.0,5.0,27.7
+89,Brooklyn,Flatbush/Ditmas Park,4,Dispute,17,-29.05,-35.3,5.0,0.0,1.25,-26.05
+90,Manhattan,Flatiron,0,Flex Fare,8641,119637.16,109071.85,242.0,3358.2,6965.11,162004.26
+90,Manhattan,Flatiron,1,Credit card,37954,666597.53,505741.09,56408.25,126762.44,-22314.25,861246.9
+90,Manhattan,Flatiron,2,Cash,5078,65684.78,61895.6,6594.75,4.93,-2810.5,89755.88
+90,Manhattan,Flatiron,3,No charge,304,1529.85,1366.6,430.75,0.0,-267.5,2055.66
+90,Manhattan,Flatiron,4,Dispute,982,530.07,349.65,207.5,27.17,-54.25,863.32
+91,Brooklyn,Flatlands,0,Flex Fare,499,10727.48,10669.48,0.0,24.0,34.0,12012.52
+91,Brooklyn,Flatlands,1,Credit card,658,19633.27,19514.59,3.0,115.68,-0.0,20808.46
+91,Brooklyn,Flatlands,2,Cash,23,407.45,397.2,9.0,0.0,1.25,445.7
+91,Brooklyn,Flatlands,3,No charge,4,0.0,0.0,0.0,0.0,0.0,0.0
+91,Brooklyn,Flatlands,4,Dispute,2,0.0,0.0,0.0,0.0,0.0,0.0
+92,Queens,Flushing,0,Flex Fare,395,8483.98,8326.78,0.0,55.46,101.74,10023.18
+92,Queens,Flushing,1,Credit card,153,5895.03,5742.73,9.25,146.3,-3.25,6472.23
+92,Queens,Flushing,2,Cash,27,553.9,528.2,14.0,11.7,0.0,606.03
+92,Queens,Flushing,3,No charge,3,5.4,4.4,1.0,0.0,0.0,8.15
+92,Queens,Flushing,4,Dispute,8,153.97,152.72,0.0,0.0,1.25,165.41
+93,Queens,Flushing Meadows-Corona Park,0,Flex Fare,66,1810.44,1768.16,0.0,21.38,20.9,2102.15
+93,Queens,Flushing Meadows-Corona Park,1,Credit card,344,29713.51,25019.71,222.0,4518.3,-46.5,32523.32
+93,Queens,Flushing Meadows-Corona Park,2,Cash,91,3644.9,3607.15,31.5,0.0,6.25,4062.89
+93,Queens,Flushing Meadows-Corona Park,3,No charge,23,111.85,108.6,4.5,0.0,-1.25,132.54
+93,Queens,Flushing Meadows-Corona Park,4,Dispute,36,-158.05,-161.3,-4.0,0.0,7.25,-171.87
+94,Bronx,Fordham South,0,Flex Fare,66,1464.04,1464.04,0.0,0.0,0.0,1722.74
+94,Bronx,Fordham South,1,Credit card,87,3177.08,3176.08,1.0,0.0,-0.0,3462.77
+94,Bronx,Fordham South,2,Cash,5,241.95,232.2,11.0,0.0,-1.25,262.14
+94,Bronx,Fordham South,3,No charge,1,87.96,87.96,0.0,0.0,0.0,89.21
+94,Bronx,Fordham South,4,Dispute,1,4.0,3.0,1.0,0.0,0.0,5.5
+95,Queens,Forest Hills,0,Flex Fare,1037,19029.51,18672.24,1.0,53.28,302.99,22855.38
+95,Queens,Forest Hills,1,Credit card,301,11247.18,10599.65,74.0,580.03,-6.5,12367.9
+95,Queens,Forest Hills,2,Cash,66,1198.55,1156.3,41.0,0.0,1.25,1341.81
+95,Queens,Forest Hills,3,No charge,11,67.72,64.47,4.5,0.0,-1.25,77.97
+95,Queens,Forest Hills,4,Dispute,13,44.4,38.4,3.5,0.0,2.5,66.71
+96,Queens,Forest Park/Highland Park,0,Flex Fare,13,244.65,242.65,0.0,0.0,2.0,277.6
+96,Queens,Forest Park/Highland Park,1,Credit card,7,214.52,174.8,8.5,31.22,0.0,248.15
+96,Queens,Forest Park/Highland Park,2,Cash,2,17.2,13.7,3.5,0.0,0.0,21.45
+96,Queens,Forest Park/Highland Park,3,No charge,1,9.6,8.6,1.0,0.0,0.0,12.35
+96,Queens,Forest Park/Highland Park,4,Dispute,6,75.9,73.9,4.5,0.0,-2.5,81.4
+97,Brooklyn,Fort Greene,0,Flex Fare,1460,30212.84,29229.58,0.0,485.89,497.37,35567.36
+97,Brooklyn,Fort Greene,1,Credit card,851,22852.31,20567.09,505.25,1872.97,-93.0,24788.68
+97,Brooklyn,Fort Greene,2,Cash,167,2945.25,2831.5,116.0,0.0,-2.25,3345.63
+97,Brooklyn,Fort Greene,3,No charge,16,14.5,13.0,2.25,0.0,-0.75,23.25
+97,Brooklyn,Fort Greene,4,Dispute,42,8.0,0.0,0.0,0.0,8.0,17.5
+98,Queens,Fresh Meadows,0,Flex Fare,97,1776.13,1747.57,0.0,0.0,28.56,2035.6
+98,Queens,Fresh Meadows,1,Credit card,56,2225.5,2185.0,0.0,40.5,-0.0,2403.04
+98,Queens,Fresh Meadows,2,Cash,11,558.6,558.6,0.0,0.0,0.0,581.1
+98,Queens,Fresh Meadows,3,No charge,1,4.0,3.0,1.0,0.0,0.0,5.5
+98,Queens,Fresh Meadows,4,Dispute,4,0.0,0.0,0.0,0.0,0.0,0.0
+99,Staten Island,Freshkills Park,3,No charge,1,13.8,12.8,1.0,0.0,0.0,15.3
+100,Manhattan,Garment District,0,Flex Fare,5211,78844.34,70846.01,181.25,2552.09,5264.99,104926.13
+100,Manhattan,Garment District,1,Credit card,35666,706246.18,544015.42,52529.53,129276.48,-19575.25,895122.84
+100,Manhattan,Garment District,2,Cash,7674,115073.09,109776.73,9657.5,15.11,-4376.25,152276.81
+100,Manhattan,Garment District,3,No charge,487,2141.55,1934.2,635.75,8.85,-437.25,2974.42
+100,Manhattan,Garment District,4,Dispute,1692,-487.57,-779.79,261.5,40.72,-10.0,-177.2
+101,Queens,Glen Oaks,0,Flex Fare,131,3132.1,3090.43,0.0,17.79,23.88,3604.39
+101,Queens,Glen Oaks,1,Credit card,45,2196.25,2150.4,15.0,30.85,0.0,2362.39
+101,Queens,Glen Oaks,2,Cash,1,773.0,773.0,0.0,0.0,0.0,794.82
+101,Queens,Glen Oaks,3,No charge,4,7.0,6.0,1.0,0.0,0.0,12.5
+101,Queens,Glen Oaks,4,Dispute,4,0.0,0.0,0.0,0.0,0.0,0.0
+102,Queens,Glendale,0,Flex Fare,260,4598.21,4534.69,0.0,15.89,47.63,5413.19
+102,Queens,Glendale,1,Credit card,61,2154.25,2072.6,9.25,74.4,-2.0,2310.59
+102,Queens,Glendale,2,Cash,6,97.7,93.2,4.5,0.0,0.0,114.39
+102,Queens,Glendale,3,No charge,2,0.0,0.0,0.0,0.0,0.0,0.0
+102,Queens,Glendale,4,Dispute,2,0.0,0.0,0.0,0.0,0.0,0.0
+106,Brooklyn,Gowanus,0,Flex Fare,399,8212.53,7807.23,0.0,164.46,240.84,9890.77
+106,Brooklyn,Gowanus,1,Credit card,109,3203.78,2979.38,43.5,182.9,-2.0,3380.85
+106,Brooklyn,Gowanus,2,Cash,14,148.81,141.31,7.5,0.0,0.0,172.06
+106,Brooklyn,Gowanus,3,No charge,1,6.8,5.8,1.0,0.0,0.0,8.3
+107,Manhattan,Gramercy,0,Flex Fare,11335,156561.56,142514.55,278.75,4739.74,9028.52,212473.52
+107,Manhattan,Gramercy,1,Credit card,48820,859754.06,654584.68,73784.3,161699.83,-30314.75,1108871.72
+107,Manhattan,Gramercy,2,Cash,6736,87224.14,82573.03,8790.75,10.36,-4150.0,118902.37
+107,Manhattan,Gramercy,3,No charge,336,1562.59,1396.42,489.5,8.42,-331.75,2152.59
+107,Manhattan,Gramercy,4,Dispute,1100,820.75,556.21,313.5,66.29,-115.25,1271.25
+108,Brooklyn,Gravesend,0,Flex Fare,79,1547.37,1533.37,0.0,0.0,14.0,1798.27
+108,Brooklyn,Gravesend,1,Credit card,149,5833.0,5833.0,0.0,0.0,0.0,6203.22
+108,Brooklyn,Gravesend,2,Cash,9,71.9,67.9,4.0,0.0,-0.0,90.59
+108,Brooklyn,Gravesend,3,No charge,1,0.0,0.0,0.0,0.0,0.0,1.0
+108,Brooklyn,Gravesend,4,Dispute,2,0.0,0.0,0.0,0.0,0.0,0.0
+109,Staten Island,Great Kills,0,Flex Fare,3,139.98,139.98,0.0,0.0,0.0,235.08
+109,Staten Island,Great Kills,3,No charge,1,12.4,11.4,1.0,0.0,0.0,13.9
+111,Brooklyn,Green-Wood Cemetery,0,Flex Fare,2,20.2,20.2,0.0,0.0,0.0,46.68
+111,Brooklyn,Green-Wood Cemetery,1,Credit card,1,75.0,75.0,0.0,0.0,0.0,76.0
+112,Brooklyn,Greenpoint,0,Flex Fare,1445,26747.45,25449.82,0.0,619.12,678.51,32925.84
+112,Brooklyn,Greenpoint,1,Credit card,250,7124.01,6079.96,177.25,894.8,-28.0,7886.32
+112,Brooklyn,Greenpoint,2,Cash,69,1583.1,1543.1,46.5,0.0,-6.5,1789.11
+112,Brooklyn,Greenpoint,3,No charge,31,431.5,426.0,3.0,0.0,2.5,480.31
+112,Brooklyn,Greenpoint,4,Dispute,15,46.7,42.7,7.25,0.0,-3.25,60.45
+113,Manhattan,Greenwich Village North,0,Flex Fare,8661,118122.56,107134.49,201.0,3665.98,7121.09,160671.15
+113,Manhattan,Greenwich Village North,1,Credit card,35111,618787.05,467749.36,53262.04,119364.4,-21588.75,795693.75
+113,Manhattan,Greenwich Village North,2,Cash,4535,59707.13,56348.1,6163.0,4.78,-2808.75,80940.29
+113,Manhattan,Greenwich Village North,3,No charge,263,1156.85,1019.5,379.0,3.85,-245.5,1625.6
+113,Manhattan,Greenwich Village North,4,Dispute,856,213.8,46.25,173.25,29.05,-34.75,426.8
+114,Manhattan,Greenwich Village South,0,Flex Fare,10971,152615.52,140879.53,164.5,3157.54,8413.95,206275.87
+114,Manhattan,Greenwich Village South,1,Credit card,37307,690066.03,524152.21,59429.2,128792.62,-22308.0,877165.82
+114,Manhattan,Greenwich Village South,2,Cash,3926,54951.99,51599.7,5533.75,35.29,-2216.75,72962.76
+114,Manhattan,Greenwich Village South,3,No charge,244,1317.45,1174.2,396.5,1.0,-254.25,1804.95
+114,Manhattan,Greenwich Village South,4,Dispute,1042,324.27,175.0,184.25,9.02,-44.0,646.71
+115,Staten Island,Grymes Hill/Clifton,0,Flex Fare,11,223.12,215.62,0.0,0.0,7.5,358.49
+115,Staten Island,Grymes Hill/Clifton,1,Credit card,4,162.33,153.4,0.0,8.93,-0.0,176.83
+116,Manhattan,Hamilton Heights,0,Flex Fare,2034,37438.65,35926.78,1.5,633.61,876.76,45095.97
+116,Manhattan,Hamilton Heights,1,Credit card,1081,28394.66,25041.96,593.0,2911.7,-152.0,31487.38
+116,Manhattan,Hamilton Heights,2,Cash,452,6613.7,6386.2,275.75,0.0,-48.25,7707.02
+116,Manhattan,Hamilton Heights,3,No charge,22,44.55,38.3,5.0,0.0,1.25,56.05
+116,Manhattan,Hamilton Heights,4,Dispute,75,41.96,-15.2,1.0,43.66,12.5,52.21
+117,Queens,Hammels/Arverne,0,Flex Fare,117,3361.37,3336.38,0.0,0.0,24.99,3753.05
+117,Queens,Hammels/Arverne,1,Credit card,234,12201.3,12180.1,0.0,21.2,-0.0,13110.35
+117,Queens,Hammels/Arverne,2,Cash,3,87.9,87.9,0.0,0.0,0.0,94.9
+117,Queens,Hammels/Arverne,4,Dispute,2,-63.25,-67.0,2.5,0.0,1.25,-63.25
+118,Staten Island,Heartland Village/Todt Hill,0,Flex Fare,7,209.95,208.7,0.0,0.0,1.25,318.94
+118,Staten Island,Heartland Village/Todt Hill,1,Credit card,1,80.0,80.0,0.0,0.0,0.0,81.0
+118,Staten Island,Heartland Village/Todt Hill,4,Dispute,2,0.0,0.0,0.0,0.0,0.0,0.0
+119,Bronx,Highbridge,0,Flex Fare,225,5202.39,5163.45,0.0,14.05,24.89,6046.83
+119,Bronx,Highbridge,1,Credit card,208,7316.97,7224.44,22.0,70.53,-0.0,8027.88
+119,Bronx,Highbridge,2,Cash,28,411.0,383.0,25.5,0.0,2.5,462.19
+119,Bronx,Highbridge,3,No charge,3,3.5,3.0,0.0,0.0,0.5,8.25
+119,Bronx,Highbridge,4,Dispute,3,14.9,14.9,0.0,0.0,-0.0,16.4
+120,Manhattan,Highbridge Park,0,Flex Fare,6,118.69,118.69,0.0,0.0,0.0,130.94
+120,Manhattan,Highbridge Park,1,Credit card,10,919.71,777.5,2.5,139.71,-0.0,984.03
+120,Manhattan,Highbridge Park,2,Cash,3,108.8,106.3,2.5,0.0,0.0,117.05
+120,Manhattan,Highbridge Park,4,Dispute,2,1.25,0.0,0.0,0.0,1.25,2.5
+121,Queens,Hillcrest/Pomonok,0,Flex Fare,198,4372.0,4338.64,0.0,7.86,25.5,5113.03
+121,Queens,Hillcrest/Pomonok,1,Credit card,156,5690.16,5520.52,9.5,160.14,0.0,6087.49
+121,Queens,Hillcrest/Pomonok,2,Cash,4,95.8,95.8,0.0,0.0,-0.0,107.05
+122,Queens,Hollis,0,Flex Fare,140,3389.31,3366.32,1.0,0.0,21.99,3797.5
+122,Queens,Hollis,1,Credit card,57,2408.22,2402.22,1.0,5.0,0.0,2628.9
+122,Queens,Hollis,2,Cash,4,102.6,97.1,5.5,0.0,0.0,110.6
+123,Brooklyn,Homecrest,0,Flex Fare,138,2231.84,2215.3,0.0,5.6,10.94,2608.37
+123,Brooklyn,Homecrest,1,Credit card,237,7773.57,7702.84,2.0,68.73,-0.0,8360.03
+123,Brooklyn,Homecrest,2,Cash,10,287.1,280.6,9.0,0.0,-2.5,314.04
+123,Brooklyn,Homecrest,3,No charge,2,1.25,0.0,0.0,0.0,1.25,2.5
+123,Brooklyn,Homecrest,4,Dispute,1,-98.9,-98.9,0.0,0.0,0.0,-100.4
+124,Queens,Howard Beach,0,Flex Fare,250,5756.49,5702.86,0.0,0.0,53.63,6583.27
+124,Queens,Howard Beach,1,Credit card,89,4486.47,4173.28,9.5,306.19,-2.5,4781.75
+124,Queens,Howard Beach,2,Cash,16,366.1,352.1,14.0,0.0,0.0,399.1
+124,Queens,Howard Beach,3,No charge,4,1.25,0.0,0.0,0.0,1.25,2.5
+124,Queens,Howard Beach,4,Dispute,4,62.55,60.3,1.0,0.0,1.25,67.55
+125,Manhattan,Hudson Sq,0,Flex Fare,3771,55260.08,50379.32,46.25,1394.74,3439.77,73458.85
+125,Manhattan,Hudson Sq,1,Credit card,11616,232165.49,178272.39,17628.77,43047.33,-6783.0,291357.25
+125,Manhattan,Hudson Sq,2,Cash,1415,22080.35,21098.6,1776.75,0.0,-795.0,28830.88
+125,Manhattan,Hudson Sq,3,No charge,83,459.25,418.0,142.0,0.0,-100.75,636.94
+125,Manhattan,Hudson Sq,4,Dispute,309,216.1,133.2,53.75,27.4,1.75,324.1
+126,Bronx,Hunts Point,0,Flex Fare,221,4733.07,4682.44,2.5,17.87,30.26,5534.04
+126,Bronx,Hunts Point,1,Credit card,83,3078.95,3023.0,6.75,52.45,-3.25,3450.11
+126,Bronx,Hunts Point,2,Cash,6,115.6,112.1,6.75,0.0,-3.25,136.29
+126,Bronx,Hunts Point,3,No charge,1,3.0,3.0,0.0,0.0,0.0,4.5
+126,Bronx,Hunts Point,4,Dispute,2,6.0,6.0,0.0,0.0,0.0,9.0
+127,Manhattan,Inwood,0,Flex Fare,265,5342.58,5157.81,2.0,79.54,103.23,6268.68
+127,Manhattan,Inwood,1,Credit card,142,5847.07,5689.31,27.5,136.01,-5.75,6294.87
+127,Manhattan,Inwood,2,Cash,28,515.85,498.1,16.5,0.0,1.25,592.54
+127,Manhattan,Inwood,3,No charge,4,110.3,105.8,4.5,0.0,0.0,119.55
+127,Manhattan,Inwood,4,Dispute,10,35.5,30.5,4.5,0.0,0.5,46.75
+128,Manhattan,Inwood Hill Park,0,Flex Fare,17,472.76,430.38,0.0,28.21,14.17,542.12
+128,Manhattan,Inwood Hill Park,1,Credit card,13,625.84,568.0,2.5,55.34,0.0,671.08
+128,Manhattan,Inwood Hill Park,2,Cash,4,48.8,46.3,2.5,0.0,-0.0,54.8
+128,Manhattan,Inwood Hill Park,3,No charge,2,0.0,0.0,0.0,0.0,0.0,0.0
+129,Queens,Jackson Heights,0,Flex Fare,1386,25577.71,25120.59,2.0,161.59,293.53,30530.98
+129,Queens,Jackson Heights,1,Credit card,535,30027.88,24915.59,934.0,4209.79,-31.5,32398.04
+129,Queens,Jackson Heights,2,Cash,208,3606.08,3410.83,206.75,0.0,-11.5,4112.54
+129,Queens,Jackson Heights,3,No charge,33,168.1,154.1,8.5,0.0,5.5,184.85
+129,Queens,Jackson Heights,4,Dispute,64,65.23,49.8,2.0,4.18,9.25,84.98
+130,Queens,Jamaica,0,Flex Fare,1674,33098.64,32715.46,2.25,92.12,288.81,38132.39
+130,Queens,Jamaica,1,Credit card,497,25141.29,22828.96,192.5,2147.08,-27.25,27371.83
+130,Queens,Jamaica,2,Cash,90,2744.45,2695.45,59.5,0.0,-10.5,3028.29
+130,Queens,Jamaica,3,No charge,13,157.75,156.5,0.0,0.0,1.25,162.5
+130,Queens,Jamaica,4,Dispute,38,-19.57,-45.7,0.0,19.63,6.5,-9.07
+131,Queens,Jamaica Estates,0,Flex Fare,224,4741.79,4642.45,0.0,12.45,86.89,5548.97
+131,Queens,Jamaica Estates,1,Credit card,124,5000.9,4924.1,7.5,69.3,0.0,5422.69
+131,Queens,Jamaica Estates,2,Cash,11,297.5,289.0,8.5,0.0,0.0,316.5
+131,Queens,Jamaica Estates,3,No charge,3,6.75,3.0,2.5,0.0,1.25,9.5
+131,Queens,Jamaica Estates,4,Dispute,13,-15.8,-18.3,0.0,0.0,2.5,-13.55
+132,Queens,JFK Airport,0,Flex Fare,699,36385.22,31341.87,840.0,4191.3,12.05,39981.99
+132,Queens,JFK Airport,1,Credit card,101312,8113207.81,6743357.24,140513.47,1267713.35,-38376.25,9013724.48
+132,Queens,JFK Airport,2,Cash,30494,1375432.0,1348123.33,34567.59,233.58,-7492.5,1547198.32
+132,Queens,JFK Airport,3,No charge,2794,17057.96,15997.31,1316.5,81.15,-337.0,19480.02
+132,Queens,JFK Airport,4,Dispute,10836,5279.74,2324.75,1085.5,757.49,1112.0,7321.76
+133,Brooklyn,Kensington,0,Flex Fare,302,6304.55,6043.93,0.0,28.83,231.79,7729.58
+133,Brooklyn,Kensington,1,Credit card,152,5391.16,5239.02,18.0,134.14,-0.0,5727.1
+133,Brooklyn,Kensington,2,Cash,30,707.2,684.7,22.5,0.0,-0.0,757.95
+133,Brooklyn,Kensington,3,No charge,18,9.25,3.0,0.0,0.0,6.25,18.25
+133,Brooklyn,Kensington,4,Dispute,5,-7.05,-5.8,-2.5,0.0,1.25,-7.3
+134,Queens,Kew Gardens,0,Flex Fare,382,7156.03,7027.85,0.0,37.08,91.1,8262.88
+134,Queens,Kew Gardens,1,Credit card,273,18607.07,16540.22,65.0,2001.85,-0.0,19460.32
+134,Queens,Kew Gardens,2,Cash,51,1179.59,1143.34,35.0,0.0,1.25,1320.42
+134,Queens,Kew Gardens,3,No charge,11,148.2,143.7,4.5,0.0,0.0,170.64
+134,Queens,Kew Gardens,4,Dispute,30,97.4,84.9,7.5,0.0,5.0,107.65
+135,Queens,Kew Gardens Hills,0,Flex Fare,193,4193.77,4111.65,0.0,31.64,50.48,4832.46
+135,Queens,Kew Gardens Hills,1,Credit card,136,5373.65,5236.35,11.75,128.8,-3.25,5907.52
+135,Queens,Kew Gardens Hills,2,Cash,6,56.8,56.8,0.0,0.0,-0.0,62.8
+135,Queens,Kew Gardens Hills,3,No charge,4,7.7,6.7,1.0,0.0,0.0,10.7
+135,Queens,Kew Gardens Hills,4,Dispute,2,0.0,0.0,0.0,0.0,0.0,0.0
+136,Bronx,Kingsbridge Heights,0,Flex Fare,119,2498.66,2454.03,0.0,35.88,8.75,2860.26
+136,Bronx,Kingsbridge Heights,1,Credit card,150,5612.9,5596.3,2.0,14.6,-0.0,6093.83
+136,Bronx,Kingsbridge Heights,2,Cash,19,446.4,440.4,8.5,0.0,-2.5,485.65
+136,Bronx,Kingsbridge Heights,4,Dispute,2,0.0,0.0,0.0,0.0,0.0,0.0
+137,Manhattan,Kips Bay,0,Flex Fare,7984,112009.69,102714.61,185.5,2760.76,6348.82,151354.49
+137,Manhattan,Kips Bay,1,Credit card,25461,455954.54,350883.38,38195.25,82032.16,-15156.25,584552.01
+137,Manhattan,Kips Bay,2,Cash,4764,67911.6,64339.85,6492.5,0.0,-2920.75,91074.8
+137,Manhattan,Kips Bay,3,No charge,227,1406.45,1278.2,402.5,0.0,-274.25,1906.89
+137,Manhattan,Kips Bay,4,Dispute,765,-147.71,-267.55,139.5,21.59,-41.25,-16.65
+138,Queens,LaGuardia Airport,0,Flex Fare,619,35084.54,25145.02,4523.5,5410.55,5.47,40943.69
+138,Queens,LaGuardia Airport,1,Credit card,75751,4437192.95,3219767.42,489402.31,780714.22,-52691.0,5231082.91
+138,Queens,LaGuardia Airport,2,Cash,9631,393003.78,344185.76,53282.25,70.52,-4534.75,462760.16
+138,Queens,LaGuardia Airport,3,No charge,865,7463.51,6117.02,1709.75,20.49,-383.75,8806.58
+138,Queens,LaGuardia Airport,4,Dispute,2791,863966.48,862802.5,783.25,325.48,55.25,864442.8
+139,Queens,Laurelton,0,Flex Fare,124,2657.75,2645.32,0.0,0.0,12.43,3023.45
+139,Queens,Laurelton,1,Credit card,109,5306.23,5303.03,0.0,3.2,0.0,5694.24
+139,Queens,Laurelton,2,Cash,6,309.5,308.5,1.0,0.0,0.0,354.44
+140,Manhattan,Lenox Hill East,0,Flex Fare,9813,152282.12,137629.69,511.25,5585.04,8556.14,198090.98
+140,Manhattan,Lenox Hill East,1,Credit card,54434,1014688.21,785620.99,77292.05,184395.17,-32620.0,1267911.38
+140,Manhattan,Lenox Hill East,2,Cash,9298,131789.03,125358.1,12055.75,9.43,-5634.25,172651.7
+140,Manhattan,Lenox Hill East,3,No charge,368,2728.41,2472.31,649.75,1.1,-394.75,3585.8
+140,Manhattan,Lenox Hill East,4,Dispute,1180,234.5,-61.77,281.0,38.52,-23.25,515.44
+141,Manhattan,Lenox Hill West,0,Flex Fare,9351,141677.72,128546.44,530.75,5039.32,7561.21,185439.82
+141,Manhattan,Lenox Hill West,1,Credit card,60682,967340.82,735810.87,83541.87,182844.33,-34856.25,1249569.8
+141,Manhattan,Lenox Hill West,2,Cash,9812,116170.56,109682.71,12289.25,8.6,-5810.0,158942.2
+141,Manhattan,Lenox Hill West,3,No charge,435,1517.8,1302.7,523.5,2.35,-310.75,2165.55
+141,Manhattan,Lenox Hill West,4,Dispute,1380,399.09,107.1,232.75,24.24,35.0,719.65
+142,Manhattan,Lincoln Square East,0,Flex Fare,9680,144364.66,128270.48,670.25,6576.78,8847.15,190016.76
+142,Manhattan,Lincoln Square East,1,Credit card,85379,1518511.02,1152111.78,121760.28,292256.21,-47617.25,1925273.36
+142,Manhattan,Lincoln Square East,2,Cash,12946,177641.75,168136.16,16959.04,19.05,-7472.5,235935.15
+142,Manhattan,Lincoln Square East,3,No charge,590,2338.06,2087.12,679.0,5.19,-433.25,3223.0
+142,Manhattan,Lincoln Square East,4,Dispute,1989,551.1,111.21,395.0,88.39,-43.5,1078.35
+143,Manhattan,Lincoln Square West,0,Flex Fare,7896,123614.12,111414.7,230.75,5476.47,6492.2,160789.57
+143,Manhattan,Lincoln Square West,1,Credit card,26219,445099.31,343646.76,33563.0,82434.8,-14545.25,567756.92
+143,Manhattan,Lincoln Square West,2,Cash,3935,49151.14,46756.63,4507.25,0.01,-2112.75,66508.05
+143,Manhattan,Lincoln Square West,3,No charge,170,796.09,719.59,209.25,0.0,-132.75,1074.02
+143,Manhattan,Lincoln Square West,4,Dispute,519,-113.9,-251.88,105.0,21.48,11.5,-21.9
+144,Manhattan,Little Italy/NoLiTa,0,Flex Fare,9326,136614.89,126987.94,64.75,2678.65,6883.55,182642.36
+144,Manhattan,Little Italy/NoLiTa,1,Credit card,23424,461535.73,355103.52,36281.82,83304.39,-13154.0,578284.73
+144,Manhattan,Little Italy/NoLiTa,2,Cash,3378,53426.82,50677.45,4636.5,4.62,-1891.75,68982.29
+144,Manhattan,Little Italy/NoLiTa,3,No charge,177,864.02,784.7,228.75,7.82,-157.25,1156.08
+144,Manhattan,Little Italy/NoLiTa,4,Dispute,673,-79.77,-188.6,107.5,14.83,-13.5,96.48
+145,Queens,Long Island City/Hunters Point,0,Flex Fare,1833,34676.63,33453.89,7.5,430.02,785.22,42747.14
+145,Queens,Long Island City/Hunters Point,1,Credit card,784,43788.61,36555.11,1040.0,6302.25,-108.75,47425.61
+145,Queens,Long Island City/Hunters Point,2,Cash,1501,12641.67,11948.92,705.25,12.0,-24.5,15673.91
+145,Queens,Long Island City/Hunters Point,3,No charge,155,1409.55,1359.55,47.75,0.0,2.25,1645.49
+145,Queens,Long Island City/Hunters Point,4,Dispute,166,109.01,57.51,43.75,0.0,7.75,202.39
+146,Queens,Long Island City/Queens Plaza,0,Flex Fare,813,16124.15,15523.22,6.25,226.14,368.54,19080.37
+146,Queens,Long Island City/Queens Plaza,1,Credit card,582,16288.49,13357.23,736.25,2434.26,-239.25,18355.56
+146,Queens,Long Island City/Queens Plaza,2,Cash,344,5306.41,5060.41,319.75,0.0,-73.75,6292.74
+146,Queens,Long Island City/Queens Plaza,3,No charge,97,352.9,312.4,45.25,0.0,-4.75,507.78
+146,Queens,Long Island City/Queens Plaza,4,Dispute,86,597.61,554.61,41.5,0.0,1.5,672.11
+147,Bronx,Longwood,0,Flex Fare,148,3206.16,3152.15,0.0,0.0,54.01,3727.66
+147,Bronx,Longwood,1,Credit card,79,2898.73,2879.5,2.0,17.23,-0.0,3245.82
+147,Bronx,Longwood,2,Cash,6,119.9,117.9,2.0,0.0,0.0,135.84
+147,Bronx,Longwood,3,No charge,3,3.0,3.0,0.0,0.0,0.0,5.75
+147,Bronx,Longwood,4,Dispute,3,4.25,3.0,0.0,0.0,1.25,7.0
+148,Manhattan,Lower East Side,0,Flex Fare,10173,164457.43,153221.22,65.25,3565.94,7605.02,214484.9
+148,Manhattan,Lower East Side,1,Credit card,22806,471664.53,366638.16,35083.5,82460.62,-12517.75,585870.37
+148,Manhattan,Lower East Side,2,Cash,2848,46183.74,43896.41,3683.0,12.58,-1408.25,59101.28
+148,Manhattan,Lower East Side,3,No charge,209,880.45,781.2,287.0,3.5,-191.25,1225.33
+148,Manhattan,Lower East Side,4,Dispute,882,813.98,624.1,243.25,24.63,-78.0,1232.48
+149,Brooklyn,Madison,0,Flex Fare,111,1847.18,1814.99,1.0,23.43,7.76,2178.25
+149,Brooklyn,Madison,1,Credit card,165,5451.95,5433.15,0.0,18.8,0.0,5881.74
+149,Brooklyn,Madison,2,Cash,9,125.5,122.5,3.0,0.0,0.0,141.75
+149,Brooklyn,Madison,3,No charge,1,3.7,3.7,0.0,0.0,0.0,5.2
+149,Brooklyn,Madison,4,Dispute,2,1.25,0.0,0.0,0.0,1.25,2.5
+150,Brooklyn,Manhattan Beach,0,Flex Fare,74,1478.98,1472.93,0.0,0.0,6.05,1629.47
+150,Brooklyn,Manhattan Beach,1,Credit card,59,2324.19,2263.5,4.5,56.19,0.0,2472.57
+150,Brooklyn,Manhattan Beach,2,Cash,4,86.2,83.7,2.5,0.0,0.0,99.39
+150,Brooklyn,Manhattan Beach,4,Dispute,2,0.0,0.0,0.0,0.0,0.0,0.0
+151,Manhattan,Manhattan Valley,0,Flex Fare,4962,80399.4,73395.71,104.75,3625.32,3273.62,99999.93
+151,Manhattan,Manhattan Valley,1,Credit card,17796,314931.44,245777.33,17761.83,57792.53,-6400.25,382062.01
+151,Manhattan,Manhattan Valley,2,Cash,3783,49509.1,47389.35,3074.5,0.0,-954.75,61377.49
+151,Manhattan,Manhattan Valley,3,No charge,105,610.2,570.7,76.0,0.0,-36.5,756.95
+151,Manhattan,Manhattan Valley,4,Dispute,425,160.57,64.8,41.5,5.27,49.0,279.57
+152,Manhattan,Manhattanville,0,Flex Fare,1379,23171.24,21995.64,9.5,399.75,766.35,28130.99
+152,Manhattan,Manhattanville,1,Credit card,875,19848.26,17132.89,666.0,2178.87,-129.5,22395.0
+152,Manhattan,Manhattanville,2,Cash,365,5199.23,4989.68,240.5,2.3,-33.25,6068.8
+152,Manhattan,Manhattanville,3,No charge,21,94.95,91.2,2.5,0.0,1.25,114.45
+152,Manhattan,Manhattanville,4,Dispute,52,29.45,17.2,1.0,0.0,11.25,43.7
+153,Manhattan,Marble Hill,0,Flex Fare,27,502.78,502.78,0.0,0.0,-0.0,589.69
+153,Manhattan,Marble Hill,1,Credit card,31,1108.07,1097.77,0.0,10.3,0.0,1178.01
+153,Manhattan,Marble Hill,2,Cash,5,51.1,51.1,0.0,0.0,0.0,59.85
+154,Brooklyn,Marine Park/Floyd Bennett Field,0,Flex Fare,15,396.39,394.39,0.0,2.0,0.0,423.89
+154,Brooklyn,Marine Park/Floyd Bennett Field,1,Credit card,9,856.91,789.5,7.5,59.91,0.0,925.84
+154,Brooklyn,Marine Park/Floyd Bennett Field,2,Cash,20,398.7,388.95,8.5,0.0,1.25,430.65
+154,Brooklyn,Marine Park/Floyd Bennett Field,3,No charge,2,23.5,20.0,3.5,0.0,0.0,29.0
+154,Brooklyn,Marine Park/Floyd Bennett Field,4,Dispute,9,4.0,3.0,1.0,0.0,0.0,5.5
+155,Brooklyn,Marine Park/Mill Basin,0,Flex Fare,262,5641.88,5545.4,0.0,42.15,54.33,6319.39
+155,Brooklyn,Marine Park/Mill Basin,1,Credit card,300,10425.02,10269.51,18.0,137.51,-0.0,11023.08
+155,Brooklyn,Marine Park/Mill Basin,2,Cash,14,369.75,361.0,7.5,0.0,1.25,398.5
+155,Brooklyn,Marine Park/Mill Basin,3,No charge,5,44.7,44.7,0.0,0.0,0.0,50.45
+155,Brooklyn,Marine Park/Mill Basin,4,Dispute,7,24.25,23.0,0.0,0.0,1.25,26.5
+156,Staten Island,Mariners Harbor,0,Flex Fare,7,94.46,89.41,0.0,0.0,5.05,230.33
+157,Queens,Maspeth,0,Flex Fare,461,8778.01,8600.53,-2.5,70.97,109.01,10609.72
+157,Queens,Maspeth,1,Credit card,259,14506.08,12397.5,115.5,2025.83,-32.75,15814.85
+157,Queens,Maspeth,2,Cash,50,1412.8,1391.05,21.25,0.0,0.5,1534.05
+157,Queens,Maspeth,3,No charge,8,32.5,31.5,1.0,0.0,0.0,33.75
+157,Queens,Maspeth,4,Dispute,16,3.75,0.0,0.0,0.0,3.75,7.5
+158,Manhattan,Meatpacking/West Village West,0,Flex Fare,9227,131177.52,121587.55,58.25,2538.12,6993.6,176035.35
+158,Manhattan,Meatpacking/West Village West,1,Credit card,21218,438108.24,336871.19,32636.5,81005.05,-12404.5,547767.15
+158,Manhattan,Meatpacking/West Village West,2,Cash,2273,34667.73,32928.19,2781.5,3.29,-1045.25,45248.03
+158,Manhattan,Meatpacking/West Village West,3,No charge,115,552.47,464.51,178.0,22.96,-113.0,785.47
+158,Manhattan,Meatpacking/West Village West,4,Dispute,447,206.92,111.51,107.75,16.66,-29.0,400.98
+159,Bronx,Melrose South,0,Flex Fare,368,7300.17,7238.96,0.0,13.36,47.85,8490.3
+159,Bronx,Melrose South,1,Credit card,247,8394.13,8278.6,7.5,108.03,-0.0,9146.47
+159,Bronx,Melrose South,2,Cash,42,654.9,625.9,29.0,0.0,-0.0,744.22
+159,Bronx,Melrose South,3,No charge,8,22.5,21.5,1.0,0.0,0.0,36.5
+159,Bronx,Melrose South,4,Dispute,14,185.54,182.29,2.0,0.0,1.25,196.04
+160,Queens,Middle Village,0,Flex Fare,323,5825.98,5607.62,0.0,19.45,198.91,7002.6
+160,Queens,Middle Village,1,Credit card,74,4107.75,3684.55,12.5,410.7,-0.0,4390.36
+160,Queens,Middle Village,2,Cash,19,278.6,259.35,18.0,0.0,1.25,314.85
+160,Queens,Middle Village,3,No charge,5,4.25,3.0,0.0,0.0,1.25,8.25
+160,Queens,Middle Village,4,Dispute,8,1.25,0.0,0.0,0.0,1.25,2.5
+160,Queens,Middle Village,5,Unknown,1,0.0,0.0,0.0,0.0,0.0,1.25
+161,Manhattan,Midtown Center,0,Flex Fare,18010,250903.86,225488.86,1181.5,7064.13,17169.37,339003.6
+161,Manhattan,Midtown Center,1,Credit card,128084,2567711.29,1936697.16,221482.27,484824.61,-75292.75,3239721.75
+161,Manhattan,Midtown Center,2,Cash,19268,277693.77,262493.82,26500.26,22.69,-11323.0,369750.82
+161,Manhattan,Midtown Center,3,No charge,1032,4262.99,3730.69,1386.25,2.3,-856.25,5834.18
+161,Manhattan,Midtown Center,4,Dispute,3583,1242.9,489.16,846.25,118.74,-211.25,2437.22
+162,Manhattan,Midtown East,0,Flex Fare,9221,130881.66,116457.4,847.0,4656.97,8920.29,175738.51
+162,Manhattan,Midtown East,1,Credit card,92714,1810790.24,1367623.03,158113.5,342092.46,-57038.75,2294731.23
+162,Manhattan,Midtown East,2,Cash,12765,180489.62,170907.21,17388.75,25.66,-7832.0,241926.31
+162,Manhattan,Midtown East,3,No charge,695,3558.96,3229.21,1051.5,0.0,-721.75,4835.58
+162,Manhattan,Midtown East,4,Dispute,2535,-54.2,-457.71,424.5,37.76,-58.75,513.16
+163,Manhattan,Midtown North,0,Flex Fare,8064,121815.04,109363.81,628.25,4533.5,7289.48,161515.69
+163,Manhattan,Midtown North,1,Credit card,73276,1476624.6,1120612.65,119918.29,279223.16,-43129.5,1859749.57
+163,Manhattan,Midtown North,2,Cash,11721,175508.26,166404.44,15850.75,54.32,-6801.25,231653.14
+163,Manhattan,Midtown North,3,No charge,648,3705.49,3421.24,891.75,0.0,-607.5,4915.7
+163,Manhattan,Midtown North,4,Dispute,2196,938.99,502.71,554.5,34.03,-152.25,1681.12
+164,Manhattan,Midtown South,0,Flex Fare,12236,169526.34,153138.41,357.5,4646.68,11383.75,229860.57
+164,Manhattan,Midtown South,1,Credit card,53553,1047630.03,797803.18,86636.04,194303.56,-31112.75,1332402.1
+164,Manhattan,Midtown South,2,Cash,8063,121227.59,114940.4,10645.5,11.69,-4370.0,160844.29
+164,Manhattan,Midtown South,3,No charge,485,2459.4,2230.65,647.75,0.0,-419.0,3261.22
+164,Manhattan,Midtown South,4,Dispute,1729,512.27,143.25,420.75,62.77,-114.5,1067.77
+165,Brooklyn,Midwood,0,Flex Fare,210,4138.42,4052.19,0.0,45.03,41.2,4704.5
+165,Brooklyn,Midwood,1,Credit card,348,10057.03,10012.53,1.0,43.5,0.0,10695.36
+165,Brooklyn,Midwood,2,Cash,5,98.6,94.1,4.5,0.0,-0.0,108.6
+165,Brooklyn,Midwood,3,No charge,2,0.0,0.0,0.0,0.0,0.0,0.0
+165,Brooklyn,Midwood,4,Dispute,7,4.25,3.0,0.0,0.0,1.25,7.0
+166,Manhattan,Morningside Heights,0,Flex Fare,4390,76867.3,71651.78,76.75,2533.46,2605.31,94172.44
+166,Manhattan,Morningside Heights,1,Credit card,9225,191198.53,150745.99,9905.0,33099.29,-2551.75,222760.97
+166,Manhattan,Morningside Heights,2,Cash,2175,30409.87,28989.62,1779.75,6.0,-365.5,36349.7
+166,Manhattan,Morningside Heights,3,No charge,82,399.35,358.18,39.5,2.92,-1.25,472.85
+166,Manhattan,Morningside Heights,4,Dispute,252,-58.1,-111.8,15.25,2.7,35.75,-18.35
+167,Bronx,Morrisania/Melrose,0,Flex Fare,271,6111.47,6061.75,0.0,24.25,25.47,6993.24
+167,Bronx,Morrisania/Melrose,1,Credit card,178,6003.97,5945.4,3.0,55.57,-0.0,6492.86
+167,Bronx,Morrisania/Melrose,2,Cash,19,358.0,352.0,6.0,0.0,0.0,398.69
+167,Bronx,Morrisania/Melrose,3,No charge,7,24.1,20.6,3.5,0.0,0.0,34.1
+167,Bronx,Morrisania/Melrose,4,Dispute,4,1.25,0.0,0.0,0.0,1.25,2.5
+168,Bronx,Mott Haven/Port Morris,0,Flex Fare,952,19755.59,19402.53,13.0,128.57,211.49,23322.11
+168,Bronx,Mott Haven/Port Morris,1,Credit card,297,9613.84,9287.43,40.75,293.16,-7.5,10616.41
+168,Bronx,Mott Haven/Port Morris,2,Cash,95,2059.6,2011.1,51.0,0.0,-2.5,2347.94
+168,Bronx,Mott Haven/Port Morris,3,No charge,13,49.25,30.8,8.0,9.2,1.25,66.0
+168,Bronx,Mott Haven/Port Morris,4,Dispute,18,-42.0,-45.5,1.0,0.0,2.5,-40.75
+169,Bronx,Mount Hope,0,Flex Fare,221,4290.26,4248.6,0.0,0.0,41.66,5026.29
+169,Bronx,Mount Hope,1,Credit card,180,6569.52,6549.4,4.5,15.62,-0.0,7149.16
+169,Bronx,Mount Hope,2,Cash,25,702.3,689.05,12.0,0.0,1.25,787.56
+169,Bronx,Mount Hope,3,No charge,3,31.4,31.4,0.0,0.0,0.0,37.15
+169,Bronx,Mount Hope,4,Dispute,9,23.7,21.2,0.0,0.0,2.5,28.95
+170,Manhattan,Murray Hill,0,Flex Fare,12976,177025.05,159860.92,431.0,5143.98,11589.15,240953.19
+170,Manhattan,Murray Hill,1,Credit card,69404,1322654.26,1009894.94,104927.88,247237.44,-39406.0,1685824.92
+170,Manhattan,Murray Hill,2,Cash,10588,150606.55,143397.09,13052.25,20.96,-5863.75,201866.64
+170,Manhattan,Murray Hill,3,No charge,588,2261.95,2022.7,716.25,0.0,-477.0,3166.71
+170,Manhattan,Murray Hill,4,Dispute,2079,79.67,-217.4,332.75,15.82,-51.5,497.36
+171,Queens,Murray Hill-Queens,0,Flex Fare,98,1799.73,1783.4,0.0,9.89,6.44,2202.49
+171,Queens,Murray Hill-Queens,1,Credit card,65,2524.47,2486.1,4.5,33.87,0.0,2779.47
+171,Queens,Murray Hill-Queens,2,Cash,8,155.1,145.6,9.5,0.0,0.0,188.23
+171,Queens,Murray Hill-Queens,3,No charge,2,1.25,0.0,0.0,0.0,1.25,2.5
+171,Queens,Murray Hill-Queens,4,Dispute,2,8.5,6.0,2.5,0.0,0.0,12.75
+172,Staten Island,New Dorp/Midland Beach,0,Flex Fare,11,271.31,271.31,0.0,0.0,0.0,363.89
+172,Staten Island,New Dorp/Midland Beach,2,Cash,1,0.01,0.01,0.0,0.0,0.0,23.08
+173,Queens,North Corona,0,Flex Fare,251,5267.23,5223.36,0.0,14.88,28.99,6035.75
+173,Queens,North Corona,1,Credit card,58,2100.65,1992.1,11.25,100.55,-3.25,2385.73
+173,Queens,North Corona,2,Cash,7,113.6,107.1,6.5,0.0,0.0,125.35
+173,Queens,North Corona,3,No charge,3,3.0,3.0,0.0,0.0,0.0,4.5
+173,Queens,North Corona,4,Dispute,4,1.25,0.0,0.0,0.0,1.25,2.5
+174,Bronx,Norwood,0,Flex Fare,144,2863.16,2824.87,2.5,0.0,35.79,3372.81
+174,Bronx,Norwood,1,Credit card,131,5693.5,5690.5,0.0,3.0,-0.0,6218.13
+174,Bronx,Norwood,2,Cash,9,201.6,197.1,4.5,0.0,0.0,218.85
+174,Bronx,Norwood,3,No charge,3,128.85,127.6,3.25,0.0,-2.0,133.6
+174,Bronx,Norwood,4,Dispute,4,8.0,6.0,2.0,0.0,0.0,11.0
+175,Queens,Oakland Gardens,0,Flex Fare,77,1603.85,1580.08,0.0,8.21,15.56,1940.31
+175,Queens,Oakland Gardens,1,Credit card,50,2319.86,2228.1,7.0,84.76,0.0,2464.95
+175,Queens,Oakland Gardens,2,Cash,7,185.25,184.0,0.0,0.0,1.25,206.94
+175,Queens,Oakland Gardens,4,Dispute,2,1.25,0.0,0.0,0.0,1.25,2.5
+176,Staten Island,Oakwood,0,Flex Fare,1,47.54,47.54,0.0,0.0,0.0,49.04
+176,Staten Island,Oakwood,1,Credit card,1,58.04,40.1,1.0,16.94,-0.0,73.42
+177,Brooklyn,Ocean Hill,0,Flex Fare,661,15352.2,15198.13,1.0,38.91,114.16,17293.93
+177,Brooklyn,Ocean Hill,1,Credit card,462,14261.21,14085.4,16.0,159.81,-0.0,15301.6
+177,Brooklyn,Ocean Hill,2,Cash,16,391.1,380.6,10.5,0.0,0.0,426.79
+177,Brooklyn,Ocean Hill,3,No charge,3,6.75,3.0,2.5,0.0,1.25,9.5
+177,Brooklyn,Ocean Hill,4,Dispute,3,3.0,3.0,0.0,0.0,0.0,4.5
+178,Brooklyn,Ocean Parkway South,0,Flex Fare,78,1444.25,1442.0,0.0,0.0,2.25,1680.57
+178,Brooklyn,Ocean Parkway South,1,Credit card,58,1725.0,1715.0,1.0,9.0,0.0,1868.59
+178,Brooklyn,Ocean Parkway South,2,Cash,1,6.2,3.7,2.5,0.0,0.0,7.7
+179,Queens,Old Astoria,0,Flex Fare,972,19930.32,19242.62,-2.5,251.83,438.37,23941.56
+179,Queens,Old Astoria,1,Credit card,247,7472.25,6764.41,123.0,626.59,-41.75,8247.37
+179,Queens,Old Astoria,2,Cash,122,1838.7,1767.2,87.0,0.0,-15.5,2173.59
+179,Queens,Old Astoria,3,No charge,13,42.0,37.0,3.25,0.0,1.75,57.25
+179,Queens,Old Astoria,4,Dispute,12,79.7,76.2,7.5,0.0,-4.0,91.95
+180,Queens,Ozone Park,0,Flex Fare,241,4908.28,4866.24,0.0,4.93,37.11,5560.07
+180,Queens,Ozone Park,1,Credit card,40,1871.97,1738.21,9.5,126.76,-2.5,1991.12
+180,Queens,Ozone Park,2,Cash,11,280.64,271.14,9.5,0.0,-0.0,305.59
+180,Queens,Ozone Park,3,No charge,1,4.0,3.0,1.0,0.0,0.0,6.75
+180,Queens,Ozone Park,4,Dispute,1,78.0,78.0,0.0,0.0,0.0,79.0
+181,Brooklyn,Park Slope,0,Flex Fare,1384,28766.45,27466.8,2.0,725.56,572.09,33822.98
+181,Brooklyn,Park Slope,1,Credit card,710,19918.21,18093.75,370.0,1515.21,-60.75,21466.98
+181,Brooklyn,Park Slope,2,Cash,121,2621.9,2528.65,102.75,0.0,-9.5,2910.4
+181,Brooklyn,Park Slope,3,No charge,18,122.8,117.8,0.0,0.0,5.0,135.55
+181,Brooklyn,Park Slope,4,Dispute,30,-5.6,-16.6,5.25,0.0,5.75,5.15
+182,Bronx,Parkchester,0,Flex Fare,348,8762.85,8678.59,0.0,15.3,68.96,10287.52
+182,Bronx,Parkchester,1,Credit card,224,8291.43,8248.35,9.5,33.58,-0.0,9173.91
+182,Bronx,Parkchester,2,Cash,11,112.9,109.9,3.0,0.0,0.0,124.65
+182,Bronx,Parkchester,3,No charge,4,1.25,0.0,0.0,0.0,1.25,2.5
+182,Bronx,Parkchester,4,Dispute,3,30.3,30.3,0.0,0.0,0.0,39.99
+183,Bronx,Pelham Bay,0,Flex Fare,49,978.86,933.97,0.0,0.0,44.89,1171.2
+183,Bronx,Pelham Bay,1,Credit card,57,2412.21,2404.56,1.0,6.65,-0.0,2607.01
+183,Bronx,Pelham Bay,3,No charge,4,0.0,0.0,0.0,0.0,0.0,0.0
+183,Bronx,Pelham Bay,4,Dispute,2,0.0,0.0,0.0,0.0,0.0,0.0
+184,Bronx,Pelham Bay Park,0,Flex Fare,10,221.49,221.49,0.0,0.0,0.0,256.62
+184,Bronx,Pelham Bay Park,1,Credit card,6,155.9,155.9,0.0,0.0,0.0,178.53
+185,Bronx,Pelham Parkway,0,Flex Fare,120,2483.01,2450.64,0.0,0.0,32.37,2916.39
+185,Bronx,Pelham Parkway,1,Credit card,87,3263.97,3246.6,4.25,16.37,-3.25,3563.73
+185,Bronx,Pelham Parkway,2,Cash,5,61.9,58.4,3.5,0.0,-0.0,74.4
+186,Manhattan,Penn Station/Madison Sq West,0,Flex Fare,6417,96754.06,86967.01,327.25,3537.59,5922.21,128562.5
+186,Manhattan,Penn Station/Madison Sq West,1,Credit card,92991,1848157.57,1430137.5,128493.0,346769.82,-57242.75,2325989.65
+186,Manhattan,Penn Station/Madison Sq West,2,Cash,15182,229132.25,220037.15,18843.5,18.1,-9766.5,301887.86
+186,Manhattan,Penn Station/Madison Sq West,3,No charge,1062,5338.06,4880.29,1397.75,7.77,-947.75,7157.56
+186,Manhattan,Penn Station/Madison Sq West,4,Dispute,3478,549.94,-187.34,720.25,173.78,-156.75,1611.17
+187,Staten Island,Port Richmond,0,Flex Fare,2,96.73,96.73,0.0,0.0,0.0,114.86
+188,Brooklyn,Prospect-Lefferts Gardens,0,Flex Fare,1173,25632.01,25071.78,7.5,274.25,278.48,29286.18
+188,Brooklyn,Prospect-Lefferts Gardens,1,Credit card,874,24705.6,24342.58,28.5,334.52,-0.0,26283.13
+188,Brooklyn,Prospect-Lefferts Gardens,2,Cash,28,492.2,467.2,25.0,0.0,0.0,548.7
+188,Brooklyn,Prospect-Lefferts Gardens,3,No charge,7,34.6,33.6,4.25,0.0,-3.25,41.85
+188,Brooklyn,Prospect-Lefferts Gardens,4,Dispute,7,101.15,98.9,1.0,0.0,1.25,104.9
+189,Brooklyn,Prospect Heights,0,Flex Fare,548,11458.1,10905.77,4.5,351.09,196.74,13358.22
+189,Brooklyn,Prospect Heights,1,Credit card,244,6811.11,6123.7,126.0,572.41,-11.0,7300.37
+189,Brooklyn,Prospect Heights,2,Cash,34,499.45,476.7,24.0,0.0,-1.25,569.2
+189,Brooklyn,Prospect Heights,3,No charge,9,102.2,98.7,6.75,0.0,-3.25,114.95
+189,Brooklyn,Prospect Heights,4,Dispute,9,5.5,3.0,2.5,0.0,0.0,7.0
+190,Brooklyn,Prospect Park,0,Flex Fare,70,1318.56,1286.91,0.0,16.64,15.01,1591.08
+190,Brooklyn,Prospect Park,1,Credit card,23,664.64,599.1,5.5,60.04,0.0,722.71
+190,Brooklyn,Prospect Park,2,Cash,2,23.5,20.0,3.5,0.0,0.0,27.75
+190,Brooklyn,Prospect Park,3,No charge,2,0.0,0.0,0.0,0.0,0.0,0.0
+191,Queens,Queens Village,0,Flex Fare,296,6956.55,6912.89,0.0,18.65,25.01,7927.4
+191,Queens,Queens Village,1,Credit card,143,6358.1,6333.0,3.0,22.1,0.0,6796.36
+191,Queens,Queens Village,2,Cash,12,99.0,86.0,13.0,0.0,0.0,121.5
+191,Queens,Queens Village,3,No charge,3,71.25,70.0,0.0,0.0,1.25,88.06
+191,Queens,Queens Village,4,Dispute,6,242.3,239.3,5.5,0.0,-2.5,258.99
+192,Queens,Queensboro Hill,0,Flex Fare,94,2129.22,2070.33,2.0,25.64,31.25,2458.27
+192,Queens,Queensboro Hill,1,Credit card,35,1223.78,1217.9,1.0,4.88,0.0,1316.11
+192,Queens,Queensboro Hill,2,Cash,12,98.1,84.6,13.5,0.0,0.0,116.85
+192,Queens,Queensboro Hill,3,No charge,2,11.0,6.0,5.0,0.0,0.0,14.0
+192,Queens,Queensboro Hill,4,Dispute,3,-15.2,-17.7,0.0,0.0,2.5,-15.45
+193,Queens,Queensbridge/Ravenswood,0,Flex Fare,483,9319.84,9027.57,0.0,148.59,143.68,11105.1
+193,Queens,Queensbridge/Ravenswood,1,Credit card,357,6185.0,5298.25,187.5,728.0,-28.75,7038.59
+193,Queens,Queensbridge/Ravenswood,2,Cash,345,6188.93,6051.18,170.0,0.0,-32.25,6856.44
+193,Queens,Queensbridge/Ravenswood,3,No charge,607,492.24,377.38,7.75,-6.39,113.5,644.49
+193,Queens,Queensbridge/Ravenswood,4,Dispute,119,122.3,84.8,15.0,0.0,22.5,193.8
+194,Manhattan,Randalls Island,0,Flex Fare,43,1322.94,1218.44,2.0,47.67,54.83,1783.91
+194,Manhattan,Randalls Island,1,Credit card,44,2816.52,2303.04,49.25,469.98,-5.75,3126.97
+194,Manhattan,Randalls Island,2,Cash,13,623.15,612.9,9.0,0.0,1.25,681.91
+194,Manhattan,Randalls Island,3,No charge,9,30.85,26.1,1.0,0.0,3.75,37.35
+194,Manhattan,Randalls Island,4,Dispute,11,0.0,0.0,0.0,0.0,0.0,0.0
+195,Brooklyn,Red Hook,0,Flex Fare,348,7681.27,7331.26,0.0,135.42,214.59,9480.54
+195,Brooklyn,Red Hook,1,Credit card,299,19623.15,17267.64,120.5,2244.01,-9.0,21148.68
+195,Brooklyn,Red Hook,2,Cash,124,5133.31,5086.81,55.75,0.0,-9.25,5754.86
+195,Brooklyn,Red Hook,3,No charge,5,95.0,95.0,0.0,0.0,0.0,96.0
+195,Brooklyn,Red Hook,4,Dispute,28,39.6,0.0,0.0,35.85,3.75,43.35
+196,Queens,Rego Park,0,Flex Fare,388,7401.32,7238.67,0.0,20.44,142.21,8880.86
+196,Queens,Rego Park,1,Credit card,154,7896.06,7237.98,35.0,632.08,-9.0,8572.95
+196,Queens,Rego Park,2,Cash,35,908.77,882.27,26.5,0.0,-0.0,978.21
+196,Queens,Rego Park,3,No charge,18,46.85,45.85,1.0,0.0,0.0,48.35
+196,Queens,Rego Park,4,Dispute,9,-21.4,-22.4,1.0,0.0,0.0,-17.9
+197,Queens,Richmond Hill,0,Flex Fare,1217,22697.03,22525.77,10.0,14.39,146.87,26080.72
+197,Queens,Richmond Hill,1,Credit card,519,29214.77,27103.37,34.5,2076.9,-0.0,31097.91
+197,Queens,Richmond Hill,2,Cash,100,3179.45,3100.45,79.0,0.0,-0.0,3445.66
+197,Queens,Richmond Hill,3,No charge,21,28.45,27.2,0.0,0.0,1.25,36.7
+197,Queens,Richmond Hill,4,Dispute,68,-132.4,-149.4,4.0,0.0,13.0,-113.45
+198,Queens,Ridgewood,0,Flex Fare,600,11406.12,11144.44,2.0,79.16,180.52,13862.92
+198,Queens,Ridgewood,1,Credit card,118,4613.54,4389.93,21.5,208.61,-6.5,4986.12
+198,Queens,Ridgewood,2,Cash,13,215.05,210.8,6.25,0.0,-2.0,254.18
+198,Queens,Ridgewood,3,No charge,5,76.25,70.0,5.0,0.0,1.25,79.0
+198,Queens,Ridgewood,4,Dispute,4,1.25,0.0,0.0,0.0,1.25,2.5
+199,Bronx,Rikers Island,1,Credit card,1,72.78,56.2,2.5,14.08,0.0,84.47
+200,Bronx,Riverdale/North Riverdale/Fieldston,0,Flex Fare,76,1956.82,1844.2,0.0,30.08,82.54,2338.2
+200,Bronx,Riverdale/North Riverdale/Fieldston,1,Credit card,77,3251.36,3143.69,2.5,107.67,-2.5,3520.67
+200,Bronx,Riverdale/North Riverdale/Fieldston,2,Cash,4,89.6,88.6,1.0,0.0,0.0,108.46
+200,Bronx,Riverdale/North Riverdale/Fieldston,3,No charge,1,4.0,3.0,1.0,0.0,0.0,6.75
+200,Bronx,Riverdale/North Riverdale/Fieldston,4,Dispute,2,1.25,0.0,0.0,0.0,1.25,2.5
+201,Queens,Rockaway Park,0,Flex Fare,64,1990.76,1963.46,0.0,23.97,3.33,2278.01
+201,Queens,Rockaway Park,1,Credit card,68,3630.55,3569.2,0.0,61.35,0.0,3941.26
+201,Queens,Rockaway Park,2,Cash,2,102.0,101.0,1.0,0.0,0.0,107.5
+202,Manhattan,Roosevelt Island,0,Flex Fare,96,2353.93,2209.62,0.0,75.1,69.21,2790.65
+202,Manhattan,Roosevelt Island,1,Credit card,105,3752.82,3486.4,33.75,240.92,-8.25,4021.8
+202,Manhattan,Roosevelt Island,2,Cash,19,504.74,489.99,13.5,0.0,1.25,561.18
+202,Manhattan,Roosevelt Island,3,No charge,5,0.0,0.0,0.0,0.0,0.0,1.0
+202,Manhattan,Roosevelt Island,4,Dispute,7,16.7,3.0,0.0,11.2,2.5,20.7
+203,Queens,Rosedale,0,Flex Fare,130,3356.39,3327.16,0.0,0.0,29.23,3807.14
+203,Queens,Rosedale,1,Credit card,113,5694.35,5502.3,3.0,189.05,-0.0,6153.85
+203,Queens,Rosedale,2,Cash,11,857.7,851.2,6.5,0.0,0.0,898.27
+203,Queens,Rosedale,3,No charge,10,127.55,123.3,3.0,0.0,1.25,137.3
+203,Queens,Rosedale,4,Dispute,6,1.25,0.0,0.0,0.0,1.25,2.5
+204,Staten Island,Rossville/Woodrow,0,Flex Fare,3,193.91,193.91,0.0,0.0,0.0,246.91
+205,Queens,Saint Albans,0,Flex Fare,353,8067.89,8047.6,0.0,8.65,11.64,9067.56
+205,Queens,Saint Albans,1,Credit card,279,12147.75,12100.1,5.25,45.65,-3.25,13050.53
+205,Queens,Saint Albans,2,Cash,2,15.4,14.4,1.0,0.0,0.0,19.65
+206,Staten Island,Saint George/New Brighton,0,Flex Fare,7,320.2,320.2,0.0,0.0,0.0,380.19
+207,Queens,Saint Michaels Cemetery/Woodside,0,Flex Fare,4,63.04,63.04,0.0,0.0,0.0,74.54
+207,Queens,Saint Michaels Cemetery/Woodside,1,Credit card,56,3635.29,3053.3,35.0,557.24,-10.25,3985.22
+207,Queens,Saint Michaels Cemetery/Woodside,2,Cash,89,667.2,661.2,6.75,0.0,-0.75,844.83
+207,Queens,Saint Michaels Cemetery/Woodside,3,No charge,14,29.3,16.5,2.5,7.8,2.5,34.8
+207,Queens,Saint Michaels Cemetery/Woodside,4,Dispute,9,3.0,3.0,0.0,0.0,0.0,5.75
+208,Bronx,Schuylerville/Edgewater Park,0,Flex Fare,194,4261.83,4179.37,0.0,0.0,82.46,5120.55
+208,Bronx,Schuylerville/Edgewater Park,1,Credit card,93,4055.09,3844.52,16.75,199.57,-5.75,4538.1
+208,Bronx,Schuylerville/Edgewater Park,2,Cash,7,212.3,206.3,6.0,0.0,-0.0,256.74
+208,Bronx,Schuylerville/Edgewater Park,3,No charge,3,41.1,40.1,1.0,0.0,0.0,43.85
+208,Bronx,Schuylerville/Edgewater Park,4,Dispute,6,1.25,0.0,0.0,0.0,1.25,2.5
+209,Manhattan,Seaport,0,Flex Fare,2044,35939.41,33737.33,6.0,712.06,1484.02,45969.97
+209,Manhattan,Seaport,1,Credit card,3333,86908.58,69278.85,4937.33,14423.4,-1731.0,103854.17
+209,Manhattan,Seaport,2,Cash,567,10739.85,10315.1,720.5,0.0,-295.75,13396.38
+209,Manhattan,Seaport,3,No charge,29,158.55,144.3,39.25,0.0,-25.0,201.3
+209,Manhattan,Seaport,4,Dispute,102,118.05,90.9,30.5,5.4,-8.75,171.42
+210,Brooklyn,Sheepshead Bay,0,Flex Fare,178,2980.78,2964.54,1.0,0.0,15.24,3462.43
+210,Brooklyn,Sheepshead Bay,1,Credit card,282,10920.82,10870.53,4.25,49.29,-3.25,11681.6
+210,Brooklyn,Sheepshead Bay,2,Cash,5,123.8,122.8,1.0,0.0,0.0,132.55
+210,Brooklyn,Sheepshead Bay,3,No charge,3,3.0,3.0,0.0,0.0,0.0,4.5
+210,Brooklyn,Sheepshead Bay,4,Dispute,1,4.0,3.0,1.0,0.0,0.0,6.75
+211,Manhattan,SoHo,0,Flex Fare,6826,100377.72,93170.75,84.0,2191.14,4931.83,134170.39
+211,Manhattan,SoHo,1,Credit card,19175,373551.23,286525.06,29441.0,68876.92,-11291.75,469518.85
+211,Manhattan,SoHo,2,Cash,2403,36454.05,34578.45,3171.5,5.6,-1301.5,47279.25
+211,Manhattan,SoHo,3,No charge,142,572.18,492.43,188.5,0.0,-108.75,814.31
+211,Manhattan,SoHo,4,Dispute,457,1.92,-80.0,70.25,10.67,1.0,135.67
+212,Bronx,Soundview/Bruckner,0,Flex Fare,298,6815.73,6779.95,0.0,8.28,27.5,8185.66
+212,Bronx,Soundview/Bruckner,1,Credit card,102,3648.35,3580.35,1.0,67.0,-0.0,4003.04
+212,Bronx,Soundview/Bruckner,2,Cash,28,119.3,114.8,4.5,0.0,0.0,171.3
+212,Bronx,Soundview/Bruckner,3,No charge,1,6.8,5.8,1.0,0.0,0.0,8.3
+213,Bronx,Soundview/Castle Hill,0,Flex Fare,384,9106.81,9023.74,0.0,4.67,78.4,10779.28
+213,Bronx,Soundview/Castle Hill,1,Credit card,275,10488.39,10278.9,13.0,196.49,-0.0,11616.5
+213,Bronx,Soundview/Castle Hill,2,Cash,11,253.0,241.5,11.5,0.0,-0.0,298.57
+213,Bronx,Soundview/Castle Hill,3,No charge,7,4.25,3.0,0.0,0.0,1.25,8.25
+213,Bronx,Soundview/Castle Hill,4,Dispute,4,48.15,45.9,4.25,0.0,-2.0,62.59
+214,Staten Island,South Beach/Dongan Hills,0,Flex Fare,23,445.1,418.54,0.0,0.0,26.56,698.69
+214,Staten Island,South Beach/Dongan Hills,1,Credit card,2,61.0,53.0,0.0,8.0,0.0,78.63
+214,Staten Island,South Beach/Dongan Hills,2,Cash,7,228.84,227.84,1.0,0.0,-0.0,334.56
+214,Staten Island,South Beach/Dongan Hills,4,Dispute,2,1.25,0.0,0.0,0.0,1.25,2.5
+215,Queens,South Jamaica,0,Flex Fare,488,10957.29,10868.82,0.0,21.53,66.94,12344.21
+215,Queens,South Jamaica,1,Credit card,390,23219.09,20911.6,156.25,2192.49,-41.25,25326.71
+215,Queens,South Jamaica,2,Cash,39,1839.35,1816.1,22.0,0.0,1.25,1976.24
+215,Queens,South Jamaica,3,No charge,10,3.0,0.0,0.0,0.0,3.0,7.5
+215,Queens,South Jamaica,4,Dispute,27,6.25,0.0,0.0,0.0,6.25,12.25
+216,Queens,South Ozone Park,0,Flex Fare,1209,23941.68,23769.45,0.0,32.46,139.77,27157.22
+216,Queens,South Ozone Park,1,Credit card,837,70200.85,61569.23,133.0,8506.62,-8.0,72858.02
+216,Queens,South Ozone Park,2,Cash,125,5181.99,5090.49,82.25,10.0,-0.75,5560.52
+216,Queens,South Ozone Park,3,No charge,40,17.3,-4.2,12.75,5.0,3.75,39.3
+216,Queens,South Ozone Park,4,Dispute,80,352.5,336.0,5.0,0.0,11.5,394.19
+217,Brooklyn,South Williamsburg,0,Flex Fare,232,5331.64,5237.27,0.0,39.65,54.72,6103.95
+217,Brooklyn,South Williamsburg,1,Credit card,107,3256.69,2973.7,26.0,256.99,-0.0,3458.9
+217,Brooklyn,South Williamsburg,2,Cash,15,271.9,256.4,15.5,0.0,-0.0,306.4
+217,Brooklyn,South Williamsburg,3,No charge,7,50.1,37.4,4.5,8.2,0.0,55.35
+217,Brooklyn,South Williamsburg,4,Dispute,9,-6.8,-9.3,0.0,0.0,2.5,-7.05
+218,Queens,Springfield Gardens North,0,Flex Fare,228,5298.19,5263.07,0.0,0.0,35.12,5980.82
+218,Queens,Springfield Gardens North,1,Credit card,280,11641.25,11486.7,4.0,150.55,0.0,12404.67
+218,Queens,Springfield Gardens North,2,Cash,16,621.05,610.3,9.5,0.0,1.25,649.99
+218,Queens,Springfield Gardens North,3,No charge,4,-0.7,-0.7,0.0,0.0,0.0,-0.7
+218,Queens,Springfield Gardens North,4,Dispute,8,8.25,6.0,1.0,0.0,1.25,13.75
+219,Queens,Springfield Gardens South,0,Flex Fare,238,6108.14,6061.39,5.0,9.16,32.59,6737.18
+219,Queens,Springfield Gardens South,1,Credit card,352,27579.17,24138.63,190.0,3273.79,-23.25,29604.54
+219,Queens,Springfield Gardens South,2,Cash,95,4684.75,4630.25,55.25,0.0,-0.75,5066.1
+219,Queens,Springfield Gardens South,3,No charge,13,237.4,233.9,1.0,0.0,2.5,248.9
+219,Queens,Springfield Gardens South,4,Dispute,39,158.2,139.2,11.0,0.0,8.0,166.51
+220,Bronx,Spuyten Duyvil/Kingsbridge,0,Flex Fare,158,3131.13,2938.85,1.0,36.8,154.48,3936.95
+220,Bronx,Spuyten Duyvil/Kingsbridge,1,Credit card,120,4486.0,4327.2,9.5,149.3,0.0,4848.21
+220,Bronx,Spuyten Duyvil/Kingsbridge,2,Cash,16,267.4,262.9,4.5,0.0,0.0,309.02
+220,Bronx,Spuyten Duyvil/Kingsbridge,3,No charge,2,0.0,0.0,0.0,0.0,0.0,0.0
+220,Bronx,Spuyten Duyvil/Kingsbridge,4,Dispute,3,23.0,23.0,0.0,0.0,0.0,24.0
+221,Staten Island,Stapleton,0,Flex Fare,31,1050.02,1050.02,0.0,0.0,-0.0,1294.59
+221,Staten Island,Stapleton,1,Credit card,1,107.0,89.0,0.0,18.0,0.0,108.0
+221,Staten Island,Stapleton,2,Cash,1,0.01,0.01,0.0,0.0,-0.0,14.89
+222,Brooklyn,Starrett City,0,Flex Fare,151,3184.82,3158.98,0.0,0.0,25.84,3553.69
+222,Brooklyn,Starrett City,1,Credit card,403,13309.81,13287.8,0.0,22.01,0.0,14109.71
+222,Brooklyn,Starrett City,4,Dispute,1,3.0,3.0,0.0,0.0,0.0,4.5
+223,Queens,Steinway,0,Flex Fare,519,10166.13,9699.89,0.0,218.75,247.49,12346.31
+223,Queens,Steinway,1,Credit card,376,21362.83,18042.18,341.75,3011.9,-33.0,23505.16
+223,Queens,Steinway,2,Cash,119,2858.45,2763.45,103.0,0.0,-8.0,3284.14
+223,Queens,Steinway,3,No charge,15,-5.85,-14.1,7.0,0.0,1.25,1.46
+223,Queens,Steinway,4,Dispute,43,26.86,23.11,-5.0,0.0,8.75,44.8
+224,Manhattan,Stuy Town/Peter Cooper Village,0,Flex Fare,3001,42935.35,39329.54,23.5,881.34,2700.97,57557.25
+224,Manhattan,Stuy Town/Peter Cooper Village,1,Credit card,2229,42520.78,33154.14,3247.5,7713.64,-1594.5,53528.41
+224,Manhattan,Stuy Town/Peter Cooper Village,2,Cash,437,6168.85,5850.1,612.25,0.0,-293.5,8274.0
+224,Manhattan,Stuy Town/Peter Cooper Village,3,No charge,23,327.0,305.5,57.0,0.0,-35.5,396.44
+224,Manhattan,Stuy Town/Peter Cooper Village,4,Dispute,92,247.3,229.3,36.5,0.0,-18.5,289.8
+225,Brooklyn,Stuyvesant Heights,0,Flex Fare,858,18760.49,18371.86,-0.75,205.31,184.07,21714.03
+225,Brooklyn,Stuyvesant Heights,1,Credit card,662,19061.43,18827.7,22.25,214.73,-3.25,20346.22
+225,Brooklyn,Stuyvesant Heights,2,Cash,25,309.0,294.0,15.0,0.0,-0.0,347.5
+225,Brooklyn,Stuyvesant Heights,3,No charge,6,10.75,6.0,3.5,0.0,1.25,17.5
+225,Brooklyn,Stuyvesant Heights,4,Dispute,2,4.01,3.01,1.0,0.0,0.0,6.51
+226,Queens,Sunnyside,0,Flex Fare,2056,37106.62,35679.23,2.0,439.49,985.9,45334.11
+226,Queens,Sunnyside,1,Credit card,1201,62877.17,53567.31,1139.75,8322.61,-152.5,67257.3
+226,Queens,Sunnyside,2,Cash,538,12863.31,12547.81,358.25,0.0,-42.75,14268.42
+226,Queens,Sunnyside,3,No charge,132,136.95,110.7,7.5,0.0,18.75,175.95
+226,Queens,Sunnyside,4,Dispute,152,-164.46,-182.81,-0.5,1.1,17.75,-155.15
+227,Brooklyn,Sunset Park East,0,Flex Fare,173,3691.81,3590.89,0.0,32.82,68.1,4382.06
+227,Brooklyn,Sunset Park East,1,Credit card,129,4160.76,4147.76,0.0,13.0,-0.0,4409.12
+227,Brooklyn,Sunset Park East,2,Cash,4,35.72,33.72,2.0,0.0,-0.0,69.23
+227,Brooklyn,Sunset Park East,3,No charge,5,4.0,3.0,1.0,0.0,0.0,5.5
+228,Brooklyn,Sunset Park West,0,Flex Fare,654,14918.14,14411.88,0.0,309.73,196.53,17594.32
+228,Brooklyn,Sunset Park West,1,Credit card,235,8548.17,8324.41,27.75,198.01,-2.0,9137.07
+228,Brooklyn,Sunset Park West,2,Cash,15,238.84,235.34,3.5,0.0,-0.0,325.05
+228,Brooklyn,Sunset Park West,3,No charge,3,4.0,3.0,1.0,0.0,0.0,5.5
+228,Brooklyn,Sunset Park West,4,Dispute,6,0.0,0.0,0.0,0.0,0.0,0.0
+229,Manhattan,Sutton Place/Turtle Bay North,0,Flex Fare,6445,95566.26,85471.72,322.0,4215.73,5556.81,127115.2
+229,Manhattan,Sutton Place/Turtle Bay North,1,Credit card,42749,749164.82,569832.79,64318.5,142848.78,-27835.25,965504.24
+229,Manhattan,Sutton Place/Turtle Bay North,2,Cash,7062,91149.15,86257.65,9558.75,0.0,-4667.25,124537.81
+229,Manhattan,Sutton Place/Turtle Bay North,3,No charge,307,1401.19,1262.44,517.5,0.0,-378.75,2034.38
+229,Manhattan,Sutton Place/Turtle Bay North,4,Dispute,1117,368.12,162.44,262.75,11.93,-69.0,650.81
+230,Manhattan,Times Sq/Theatre District,0,Flex Fare,13179,197780.17,174505.63,684.0,7654.5,14936.04,263438.45
+230,Manhattan,Times Sq/Theatre District,1,Credit card,89569,2057459.97,1574899.53,148640.75,382184.94,-48265.25,2552626.01
+230,Manhattan,Times Sq/Theatre District,2,Cash,17924,304698.83,289856.03,24417.0,42.55,-9616.75,394492.3
+230,Manhattan,Times Sq/Theatre District,3,No charge,1153,6305.2,5714.66,1485.5,55.54,-950.5,8319.75
+230,Manhattan,Times Sq/Theatre District,4,Dispute,4004,826.61,44.43,713.5,206.43,-137.75,1864.43
+231,Manhattan,TriBeCa/Civic Center,0,Flex Fare,10116,163664.8,151246.65,241.0,4153.93,8023.22,213782.61
+231,Manhattan,TriBeCa/Civic Center,1,Credit card,30756,677785.67,525483.61,48409.06,121414.75,-17521.75,833604.88
+231,Manhattan,TriBeCa/Civic Center,2,Cash,3930,67497.99,64620.57,5022.0,13.42,-2158.0,86240.53
+231,Manhattan,TriBeCa/Civic Center,3,No charge,261,1145.25,999.5,407.75,0.0,-262.0,1587.5
+231,Manhattan,TriBeCa/Civic Center,4,Dispute,826,-27.3,-230.1,184.5,55.55,-37.25,166.01
+232,Manhattan,Two Bridges/Seward Park,0,Flex Fare,3453,58048.64,54189.97,2.0,1178.94,2677.73,75233.18
+232,Manhattan,Two Bridges/Seward Park,1,Credit card,2097,50778.72,41724.2,2521.0,7436.27,-902.75,60266.86
+232,Manhattan,Two Bridges/Seward Park,2,Cash,322,5239.25,5021.0,355.75,0.0,-137.5,6672.44
+232,Manhattan,Two Bridges/Seward Park,3,No charge,32,78.85,65.6,27.5,0.0,-14.25,115.1
+232,Manhattan,Two Bridges/Seward Park,4,Dispute,92,253.86,224.11,57.5,0.0,-27.75,327.61
+233,Manhattan,UN/Turtle Bay South,0,Flex Fare,6700,92950.19,83969.4,133.75,2792.08,6054.96,125927.94
+233,Manhattan,UN/Turtle Bay South,1,Credit card,24662,500108.59,384232.21,39799.75,91670.88,-15594.25,633122.88
+233,Manhattan,UN/Turtle Bay South,2,Cash,4323,66001.85,62987.71,5825.25,11.64,-2822.75,87677.08
+233,Manhattan,UN/Turtle Bay South,3,No charge,248,1308.85,1173.86,409.25,4.99,-279.25,1818.04
+233,Manhattan,UN/Turtle Bay South,4,Dispute,768,370.95,195.3,184.0,47.9,-56.25,596.52
+234,Manhattan,Union Sq,0,Flex Fare,15489,208581.02,189598.62,501.75,4986.36,13494.29,283707.25
+234,Manhattan,Union Sq,1,Credit card,70304,1245587.75,937525.92,113651.55,237212.78,-42802.5,1603864.15
+234,Manhattan,Union Sq,2,Cash,8177,107017.82,100649.84,11144.0,36.73,-4812.75,145758.65
+234,Manhattan,Union Sq,3,No charge,468,2166.89,1890.11,741.5,13.78,-478.5,3034.15
+234,Manhattan,Union Sq,4,Dispute,1458,406.13,81.11,310.75,65.27,-51.0,807.57
+235,Bronx,University Heights/Morris Heights,0,Flex Fare,237,5024.42,4988.27,0.0,23.78,12.37,5812.71
+235,Bronx,University Heights/Morris Heights,1,Credit card,226,7998.53,7913.19,12.25,76.34,-3.25,8613.71
+235,Bronx,University Heights/Morris Heights,2,Cash,9,157.35,152.6,3.5,0.0,1.25,173.6
+235,Bronx,University Heights/Morris Heights,3,No charge,2,32.2,31.2,1.0,0.0,0.0,35.2
+235,Bronx,University Heights/Morris Heights,4,Dispute,7,7.8,3.0,2.5,2.3,0.0,9.3
+236,Manhattan,Upper East Side North,0,Flex Fare,13973,207827.29,185072.35,1255.25,10035.39,11464.3,272381.58
+236,Manhattan,Upper East Side North,1,Credit card,122228,2014654.03,1539515.19,161888.53,382473.56,-69223.25,2572276.38
+236,Manhattan,Upper East Side North,2,Cash,16799,204938.54,193645.45,20776.55,26.54,-9510.0,276632.83
+236,Manhattan,Upper East Side North,3,No charge,639,3104.86,2750.39,862.5,7.22,-515.25,4222.62
+236,Manhattan,Upper East Side North,4,Dispute,2008,570.16,111.5,421.75,26.66,10.25,1006.67
+237,Manhattan,Upper East Side South,0,Flex Fare,11054,156484.73,138932.28,1181.5,7765.56,8605.39,207976.7
+237,Manhattan,Upper East Side South,1,Credit card,129767,2077856.55,1565037.99,183223.16,402520.65,-72925.25,2686789.53
+237,Manhattan,Upper East Side South,2,Cash,19376,228755.35,214872.62,25193.25,11.48,-11322.0,314009.53
+237,Manhattan,Upper East Side South,3,No charge,818,3574.1,3159.78,1090.75,8.57,-685.0,4935.61
+237,Manhattan,Upper East Side South,4,Dispute,2688,235.61,-378.05,554.0,61.16,-1.5,745.61
+238,Manhattan,Upper West Side North,0,Flex Fare,9735,158680.91,142267.28,404.5,8291.75,7717.38,202902.88
+238,Manhattan,Upper West Side North,1,Credit card,50119,857628.0,662810.68,59774.78,159542.29,-24499.75,1076959.57
+238,Manhattan,Upper West Side North,2,Cash,7607,96867.58,92257.78,8060.0,7.05,-3457.25,127224.46
+238,Manhattan,Upper West Side North,3,No charge,288,1328.02,1181.2,321.25,4.07,-178.5,1789.14
+238,Manhattan,Upper West Side North,4,Dispute,869,717.29,484.4,207.5,18.39,7.0,996.23
+239,Manhattan,Upper West Side South,0,Flex Fare,12359,193543.71,171037.42,587.5,10482.52,11436.27,251108.23
+239,Manhattan,Upper West Side South,1,Credit card,72343,1245828.6,949224.67,94739.85,240466.08,-38602.0,1579528.36
+239,Manhattan,Upper West Side South,2,Cash,10163,130925.56,124243.65,12281.75,6.16,-5606.0,175172.84
+239,Manhattan,Upper West Side South,3,No charge,401,1880.33,1672.51,556.0,6.82,-355.0,2612.58
+239,Manhattan,Upper West Side South,4,Dispute,1348,520.4,217.2,241.5,56.95,4.75,780.15
+240,Bronx,Van Cortlandt Park,0,Flex Fare,26,703.75,703.75,0.0,0.0,0.0,798.42
+240,Bronx,Van Cortlandt Park,1,Credit card,9,530.57,507.9,1.0,21.67,0.0,581.62
+240,Bronx,Van Cortlandt Park,2,Cash,1,60.4,60.4,3.25,0.0,-3.25,65.15
+241,Bronx,Van Cortlandt Village,0,Flex Fare,148,3320.75,3274.02,0.0,20.26,26.47,3856.15
+241,Bronx,Van Cortlandt Village,1,Credit card,200,7616.38,7592.9,3.5,19.98,-0.0,8207.08
+241,Bronx,Van Cortlandt Village,2,Cash,12,181.2,176.7,4.5,0.0,0.0,201.7
+241,Bronx,Van Cortlandt Village,3,No charge,1,3.0,3.0,0.0,0.0,0.0,4.5
+241,Bronx,Van Cortlandt Village,4,Dispute,7,25.55,23.3,1.0,0.0,1.25,28.3
+242,Bronx,Van Nest/Morris Park,0,Flex Fare,185,3921.87,3894.06,0.0,0.0,27.81,4682.42
+242,Bronx,Van Nest/Morris Park,1,Credit card,174,6379.27,6323.3,15.0,40.97,-0.0,7103.02
+242,Bronx,Van Nest/Morris Park,2,Cash,16,522.5,510.5,12.0,0.0,0.0,575.07
+242,Bronx,Van Nest/Morris Park,3,No charge,5,5.25,3.0,1.0,0.0,1.25,8.0
+242,Bronx,Van Nest/Morris Park,4,Dispute,3,15.0,9.0,6.0,0.0,0.0,23.25
+243,Manhattan,Washington Heights North,0,Flex Fare,765,15573.86,14775.07,1.75,418.91,378.13,18662.54
+243,Manhattan,Washington Heights North,1,Credit card,275,9538.01,8846.15,92.0,623.86,-24.0,10235.01
+243,Manhattan,Washington Heights North,2,Cash,93,1964.43,1918.18,63.0,0.0,-16.75,2194.23
+243,Manhattan,Washington Heights North,3,No charge,8,12.01,9.51,0.0,0.0,2.5,20.76
+243,Manhattan,Washington Heights North,4,Dispute,22,27.5,20.0,2.0,0.0,5.5,38.75
+244,Manhattan,Washington Heights South,0,Flex Fare,1742,34113.6,32484.68,16.5,688.88,923.54,40789.13
+244,Manhattan,Washington Heights South,1,Credit card,1054,33379.62,29764.78,581.0,3180.34,-146.5,36634.55
+244,Manhattan,Washington Heights South,2,Cash,414,6281.7,6044.7,250.75,0.0,-13.75,7255.48
+244,Manhattan,Washington Heights South,3,No charge,32,183.35,171.6,10.0,0.0,1.75,212.78
+244,Manhattan,Washington Heights South,4,Dispute,69,51.7,32.2,7.0,0.0,12.5,71.2
+245,Staten Island,West Brighton,0,Flex Fare,3,124.36,124.36,0.0,0.0,0.0,143.3
+245,Staten Island,West Brighton,1,Credit card,1,110.46,91.88,0.0,18.58,0.0,111.46
+245,Staten Island,West Brighton,3,No charge,2,0.0,0.0,0.0,0.0,0.0,0.0
+246,Manhattan,West Chelsea/Hudson Yards,0,Flex Fare,12993,185106.25,168384.35,282.25,3971.08,12468.57,248055.55
+246,Manhattan,West Chelsea/Hudson Yards,1,Credit card,44711,888778.17,679142.52,71137.84,165114.06,-26616.25,1119531.92
+246,Manhattan,West Chelsea/Hudson Yards,2,Cash,5873,83592.51,79127.14,7830.0,3.62,-3368.25,110815.05
+246,Manhattan,West Chelsea/Hudson Yards,3,No charge,318,1313.75,1165.43,418.25,4.07,-274.0,1865.5
+246,Manhattan,West Chelsea/Hudson Yards,4,Dispute,1232,960.66,694.0,274.0,75.66,-83.0,1394.04
+247,Bronx,West Concourse,0,Flex Fare,457,9241.57,9109.61,0.0,20.24,111.72,10780.71
+247,Bronx,West Concourse,1,Credit card,208,7062.44,6900.53,27.25,137.91,-3.25,7790.47
+247,Bronx,West Concourse,2,Cash,33,1956.55,1946.3,11.5,0.0,-1.25,2048.43
+247,Bronx,West Concourse,3,No charge,8,20.5,18.0,2.5,0.0,0.0,32.0
+247,Bronx,West Concourse,4,Dispute,12,-11.65,-2.4,-0.5,-10.0,1.25,-7.4
+248,Bronx,West Farms/Bronx River,0,Flex Fare,221,5257.1,5210.39,0.0,0.0,46.71,6284.45
+248,Bronx,West Farms/Bronx River,1,Credit card,116,4267.09,4260.09,2.0,5.0,-0.0,4755.22
+248,Bronx,West Farms/Bronx River,2,Cash,9,98.7,94.2,4.5,0.0,0.0,114.7
+248,Bronx,West Farms/Bronx River,4,Dispute,2,0.0,0.0,0.0,0.0,0.0,0.0
+249,Manhattan,West Village,0,Flex Fare,15937,217809.64,200277.46,240.5,4797.55,12494.13,295427.2
+249,Manhattan,West Village,1,Credit card,54278,979616.73,743468.21,84444.5,185970.02,-34266.0,1252810.65
+249,Manhattan,West Village,2,Cash,5542,78811.14,74261.33,8012.25,16.81,-3479.25,104770.75
+249,Manhattan,West Village,3,No charge,358,1970.82,1773.3,580.0,6.02,-388.5,2720.07
+249,Manhattan,West Village,4,Dispute,1239,956.03,690.21,334.25,40.32,-108.75,1538.28
+250,Bronx,Westchester Village/Unionport,0,Flex Fare,232,5374.33,5340.57,0.0,0.0,33.76,6265.93
+250,Bronx,Westchester Village/Unionport,1,Credit card,102,3691.95,3651.1,6.0,34.85,-0.0,4101.12
+250,Bronx,Westchester Village/Unionport,2,Cash,16,225.65,218.4,6.0,0.0,1.25,254.15
+250,Bronx,Westchester Village/Unionport,3,No charge,2,1.25,0.0,0.0,0.0,1.25,2.5
+251,Staten Island,Westerleigh,0,Flex Fare,11,309.69,299.75,0.0,0.0,9.94,374.83
+252,Queens,Whitestone,0,Flex Fare,122,2449.13,2432.57,0.0,0.0,16.56,2921.22
+252,Queens,Whitestone,1,Credit card,39,1797.66,1727.65,4.5,68.01,-2.5,2000.15
+252,Queens,Whitestone,2,Cash,13,272.94,268.44,2.0,0.0,2.5,310.72
+252,Queens,Whitestone,4,Dispute,6,2.5,0.0,0.0,0.0,2.5,5.0
+253,Queens,Willets Point,0,Flex Fare,11,365.19,365.19,0.0,0.0,0.0,411.07
+253,Queens,Willets Point,1,Credit card,1,47.6,43.6,1.0,3.0,0.0,49.1
+253,Queens,Willets Point,2,Cash,1,3.0,3.0,0.0,0.0,0.0,4.5
+253,Queens,Willets Point,4,Dispute,2,0.0,0.0,0.0,0.0,0.0,0.0
+254,Bronx,Williamsbridge/Olinville,0,Flex Fare,261,5965.96,5906.55,0.0,15.45,43.96,6733.34
+254,Bronx,Williamsbridge/Olinville,1,Credit card,293,12504.47,12460.7,3.5,40.27,-0.0,13673.29
+254,Bronx,Williamsbridge/Olinville,2,Cash,6,110.0,110.0,0.0,0.0,0.0,117.25
+254,Bronx,Williamsbridge/Olinville,4,Dispute,2,0.0,0.0,0.0,0.0,0.0,0.0
+255,Brooklyn,Williamsburg (North Side),0,Flex Fare,2512,49579.04,47543.4,2.0,1120.36,913.28,60216.52
+255,Brooklyn,Williamsburg (North Side),1,Credit card,537,15094.39,12455.27,534.0,2198.12,-93.0,16864.88
+255,Brooklyn,Williamsburg (North Side),2,Cash,67,1256.02,1194.8,52.75,14.47,-6.0,1455.59
+255,Brooklyn,Williamsburg (North Side),3,No charge,6,8.25,6.0,1.0,0.0,1.25,13.75
+255,Brooklyn,Williamsburg (North Side),4,Dispute,21,79.62,71.0,0.0,3.62,5.0,88.37
+256,Brooklyn,Williamsburg (South Side),0,Flex Fare,1796,35122.87,33765.92,2.0,620.79,734.16,41925.54
+256,Brooklyn,Williamsburg (South Side),1,Credit card,432,13781.26,11406.38,407.0,2071.38,-103.5,15114.9
+256,Brooklyn,Williamsburg (South Side),2,Cash,88,1848.14,1778.39,74.25,0.0,-4.5,2098.89
+256,Brooklyn,Williamsburg (South Side),3,No charge,13,36.25,26.5,9.5,0.0,0.25,53.0
+256,Brooklyn,Williamsburg (South Side),4,Dispute,24,-3.95,-8.2,5.25,0.0,-1.0,4.8
+257,Brooklyn,Windsor Terrace,0,Flex Fare,195,3752.34,3499.23,0.0,36.12,216.99,4789.55
+257,Brooklyn,Windsor Terrace,1,Credit card,75,2786.87,2597.5,20.25,171.12,-2.0,3016.69
+257,Brooklyn,Windsor Terrace,2,Cash,6,147.3,147.3,0.0,0.0,-0.0,170.24
+257,Brooklyn,Windsor Terrace,3,No charge,3,5.5,3.0,2.5,0.0,0.0,8.25
+257,Brooklyn,Windsor Terrace,4,Dispute,6,42.0,41.0,1.0,0.0,0.0,45.0
+258,Queens,Woodhaven,0,Flex Fare,571,12765.63,12663.03,0.0,13.73,88.87,14537.31
+258,Queens,Woodhaven,1,Credit card,117,4770.59,4613.7,14.25,144.64,-2.0,5237.26
+258,Queens,Woodhaven,2,Cash,12,324.3,313.8,10.5,0.0,0.0,343.8
+258,Queens,Woodhaven,3,No charge,4,23.05,15.8,1.0,5.0,1.25,28.55
+258,Queens,Woodhaven,4,Dispute,4,40.95,40.95,0.0,0.0,0.0,43.7
+259,Bronx,Woodlawn/Wakefield,0,Flex Fare,161,4334.23,4329.23,2.5,0.0,2.5,4818.37
+259,Bronx,Woodlawn/Wakefield,1,Credit card,133,6058.98,6012.1,0.0,46.88,-0.0,6659.28
+259,Bronx,Woodlawn/Wakefield,2,Cash,3,122.9,122.9,0.0,0.0,0.0,128.65
+259,Bronx,Woodlawn/Wakefield,4,Dispute,2,0.0,0.0,0.0,0.0,0.0,0.0
+260,Queens,Woodside,0,Flex Fare,799,12700.67,12311.05,0.0,68.66,320.96,15538.92
+260,Queens,Woodside,1,Credit card,342,18513.35,15782.99,259.0,2489.11,-17.75,20208.72
+260,Queens,Woodside,2,Cash,227,6455.27,6315.52,149.5,0.0,-9.75,6980.29
+260,Queens,Woodside,3,No charge,59,-1343.75,-1359.5,11.5,0.0,4.25,-1299.0
+260,Queens,Woodside,4,Dispute,49,5.06,-4.19,0.5,0.0,8.75,13.56
+261,Manhattan,World Trade Center,0,Flex Fare,3429,60364.69,55761.54,46.25,1397.31,3159.59,77741.4
+261,Manhattan,World Trade Center,1,Credit card,10451,288745.82,228423.89,15666.0,49927.68,-5271.75,343659.88
+261,Manhattan,World Trade Center,2,Cash,2110,43184.34,41629.04,2430.25,22.55,-897.5,53138.28
+261,Manhattan,World Trade Center,3,No charge,108,582.65,537.9,149.25,0.0,-104.5,778.65
+261,Manhattan,World Trade Center,4,Dispute,553,-19.72,-220.7,76.5,116.98,7.5,105.29
+262,Manhattan,Yorkville East,0,Flex Fare,9978,154504.6,137740.69,317.5,7604.21,8842.2,200856.15
+262,Manhattan,Yorkville East,1,Credit card,33614,589902.8,457560.45,42389.55,109324.05,-19371.25,746235.77
+262,Manhattan,Yorkville East,2,Cash,5203,65313.73,62230.49,6138.5,10.99,-3066.25,87730.67
+262,Manhattan,Yorkville East,3,No charge,195,850.12,770.91,245.75,1.96,-168.5,1185.56
+262,Manhattan,Yorkville East,4,Dispute,619,679.7,500.73,243.25,6.72,-71.0,1006.89
+263,Manhattan,Yorkville West,0,Flex Fare,9581,149318.13,135160.18,349.25,5348.64,8460.06,193742.1
+263,Manhattan,Yorkville West,1,Credit card,48499,790830.12,602764.74,66165.81,148645.57,-26746.0,1012609.58
+263,Manhattan,Yorkville West,2,Cash,7810,93851.62,88481.05,9775.5,14.32,-4419.25,126863.58
+263,Manhattan,Yorkville West,3,No charge,368,1597.86,1398.2,469.25,2.66,-272.25,2260.8
+263,Manhattan,Yorkville West,4,Dispute,1151,388.76,116.7,236.75,17.81,17.5,691.01
+264,Unknown,N/A,0,Flex Fare,243,4982.08,4300.06,146.25,518.77,17.0,6128.87
+264,Unknown,N/A,1,Credit card,6390,159925.65,124219.72,16611.05,28490.63,-9395.75,191837.05
+264,Unknown,N/A,2,Cash,1268,23449.33,22343.06,2537.0,3.02,-1433.75,28919.69
+264,Unknown,N/A,3,No charge,138,916.26,828.01,134.0,0.0,-45.75,1118.89
+264,Unknown,N/A,4,Dispute,102,320.75,294.5,62.5,-10.0,-26.25,407.06
+265,N/A,Outside of NYC,0,Flex Fare,21,1091.26,966.44,7.0,117.82,-0.0,1208.83
+265,N/A,Outside of NYC,1,Credit card,953,103213.85,92365.61,136.5,10719.74,-8.0,107144.69
+265,N/A,Outside of NYC,2,Cash,219,14575.19,14500.44,75.5,0.0,-0.75,15174.39
+265,N/A,Outside of NYC,3,No charge,62,564.18,537.43,28.25,0.0,-1.5,669.11
+265,N/A,Outside of NYC,4,Dispute,125,-228.84,-279.09,44.75,0.0,5.5,-103.71

@@ -1,0 +1,88 @@
+# Data contract for the monthly revenue summary.
+# The verifier checks the output against THIS file, never against the builder's reasoning.
+version: 1
+dataset: nyc_tlc_yellow_taxi_trips
+grain: one row per trip record
+
+output:
+  grain: [pickup_zone_id, payment_type]
+  columns: [pickup_zone_id, borough, zone, payment_type, payment_label,
+            trips, revenue, fare_amount, extra, tip_amount, reconciliation_adj, total_amount]
+
+revenue:
+  # Operator revenue: what the trip earned for the driver / medallion owner, net of refunds.
+  # Per trip: the SMALLER-MAGNITUDE of two readings of the same trip:
+  #   A = fare_amount + extra + tip_amount                       (components)
+  #   B = total_amount - itemized pass-through charges           (charged total)
+  # When A and B agree (most trips) they are the revenue. When they disagree, money is either
+  # double-reported (VendorID 1 puts congestion/airport/CBD fees inside `extra` AND in their own
+  # columns -> A too high) or unitemized (flex-fare trips carry a congestion charge in total_amount
+  # with a null congestion column -> B too high). Taking the smaller magnitude means money is only
+  # counted as revenue when both readings agree it is revenue.
+  definition: "per trip: A if |A| <= |B| else B; A = fare_amount + extra + tip_amount; B = total_amount - sum(pass_through)"
+  components: [fare_amount, extra, tip_amount]
+  excluded_pass_through: [mta_tax, tolls_amount, improvement_surcharge,
+                          congestion_surcharge, airport_fee, cbd_congestion_fee]
+  rationale: >
+    Taxes, tolls and congestion/airport/CBD surcharges are collected for the state, MTA or Port
+    Authority and remitted; they are not the operator's revenue. Excluding them keeps 2024 and 2025
+    comparable (the 2025 CBD fee would otherwise inflate 2025). Refunds/voids (negative amounts) are
+    netted, as finance would. Cash tips are not recorded by TLC, so tips are understated for cash trips.
+    Any new, unknown charge folded into total_amount is never counted as revenue (it only raises B).
+
+# Logical columns -> accepted physical names. Anything else is drift.
+columns:
+  pickup_ts:            {type: timestamp, required: true,  role: key,     aliases: [tpep_pickup_datetime]}
+  pickup_zone_id:       {type: integer,   required: true,  role: key,     aliases: [PULocationID]}
+  payment_type:         {type: integer,   required: true,  role: key,     aliases: [payment_type]}
+  fare_amount:          {type: money,     required: true,  role: revenue, aliases: [fare_amount]}
+  extra:                {type: money,     required: true,  role: revenue, aliases: [extra]}
+  tip_amount:           {type: money,     required: true,  role: revenue, aliases: [tip_amount]}
+  total_amount:         {type: money,     required: true,  role: total,   aliases: [total_amount]}
+  mta_tax:              {type: money,     required: false, role: pass_through, aliases: [mta_tax]}
+  tolls_amount:         {type: money,     required: false, role: pass_through, aliases: [tolls_amount]}
+  improvement_surcharge: {type: money,    required: false, role: pass_through, aliases: [improvement_surcharge]}
+  congestion_surcharge: {type: money,     required: false, role: pass_through, aliases: [congestion_surcharge]}
+  airport_fee:          {type: money,     required: false, role: pass_through, aliases: [airport_fee, Airport_fee]}
+  cbd_congestion_fee:   {type: money,     required: false, role: pass_through, aliases: [cbd_congestion_fee], expected_from: "2025-01"}
+
+# Physical columns we know about and deliberately do not use.
+known_ignored: [VendorID, tpep_dropoff_datetime, passenger_count, trip_distance,
+                RatecodeID, store_and_fwd_flag, DOLocationID]
+
+# TLC data dictionary (code 0 = Flex Fare, added to the dictionary in 2025).
+payment_types:
+  0: Flex Fare
+  1: Credit card
+  2: Cash
+  3: No charge
+  4: Dispute
+  5: Unknown
+  6: Voided trip
+
+# Rows excluded from the summary (counted and reported, never silently dropped).
+exclusions:
+  - {id: outside_month, rule: "pickup_ts outside [first day of month, first day of next month)"}
+  - {id: null_key,      rule: "pickup_zone_id or payment_type is null"}
+  - {id: null_revenue,  rule: "any revenue component is null"}
+
+# Drift thresholds. A 'block' stops the run; a 'warn' is recorded and shipped with the output.
+thresholds:
+  min_rows: 10000
+  in_month_share_block: 0.90        # below this share of rows in-month -> refuse
+  in_month_share_warn: 0.995
+  null_rate_block_required: 0.01    # extra null rate above baseline on a required column
+  unknown_payment_share_block: 0.005
+  unknown_zone_share_block: 0.01
+  mean_ratio_block: {fare_amount: [0.6, 1.6], extra: [0.25, 4.0], tip_amount: [0.4, 2.5], total_amount: [0.6, 1.6]}
+  row_count_ratio_warn: [0.5, 1.6]
+  recon_mismatch_share_block: 0.10  # extra share of rows whose total != sum(components), above baseline max
+  revenue_adjustment_share_warn: 0.02  # extra share of revenue moved by the A/B reconciliation, above baseline max
+  new_column_shift_block: 0.10      # revenue-component mean shift that, together with a new column in total_amount, means "split"
+  rename_evidence_tolerance: 0.10   # candidate column stats must sit within 10% of baseline
+
+# Verifier tolerances.
+verification:
+  money_abs_tolerance: 0.01         # per cell, dollars
+  plausibility_revenue_per_trip: [8.0, 60.0]
+  max_reconciliation_adj_share: 0.06  # |sum(reconciliation_adj)| / sum(A) across the output

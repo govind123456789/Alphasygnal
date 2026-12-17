@@ -1,0 +1,86 @@
+{
+  "mapping": {
+    "pickup_ts": {
+      "physical": "tpep_pickup_datetime",
+      "method": "alias_exact",
+      "scale": 1,
+      "cast": "native"
+    },
+    "pickup_zone_id": {
+      "physical": "PULocationID",
+      "method": "alias_exact",
+      "scale": 1,
+      "cast": "native"
+    },
+    "payment_type": {
+      "physical": "payment_type",
+      "method": "alias_exact",
+      "scale": 1,
+      "cast": "native"
+    },
+    "fare_amount": {
+      "physical": "fare_amount",
+      "method": "alias_exact",
+      "scale": 1,
+      "cast": "native"
+    },
+    "extra": {
+      "physical": "extra",
+      "method": "alias_exact",
+      "scale": 1,
+      "cast": "native"
+    },
+    "tip_amount": {
+      "physical": "tip_amount",
+      "method": "alias_exact",
+      "scale": 1,
+      "cast": "native"
+    },
+    "total_amount": {
+      "physical": "total_amount",
+      "method": "alias_exact",
+      "scale": 1,
+      "cast": "native"
+    },
+    "mta_tax": {
+      "physical": "mta_tax",
+      "method": "alias_exact",
+      "scale": 1,
+      "cast": "native"
+    },
+    "tolls_amount": {
+      "physical": "tolls_amount",
+      "method": "alias_exact",
+      "scale": 1,
+      "cast": "native"
+    },
+    "improvement_surcharge": {
+      "physical": "improvement_surcharge",
+      "method": "alias_exact",
+      "scale": 1,
+      "cast": "native"
+    },
+    "congestion_surcharge": {
+      "physical": "congestion_surcharge",
+      "method": "alias_exact",
+      "scale": 1,
+      "cast": "native"
+    },
+    "airport_fee": {
+      "physical": "Airport_fee",
+      "method": "alias_exact",
+      "scale": 1,
+      "cast": "native"
+    }
+  },
+  "findings": [
+    {
+      "id": "optional_column_absent",
+      "severity": "info",
+      "summary": "cbd_congestion_fee absent; treated as 0 (pass-through, not revenue)",
+      "column": "cbd_congestion_fee"
+    }
+  ],
+  "decision": "proceed",
+  "contract_version": 1
+}
