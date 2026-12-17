@@ -20,7 +20,8 @@ pip install -r requirements.txt
 python -m squad run 2025-03
 ```
 
-- **Exit code:** `0` published, `2` refused (drift it would not absorb), `3` escalated (verifier kept rejecting).
+- **Exit code:** `0` published, `2` refused (drift it would not absorb), `3` escalated (verifier kept rejecting), `4` source unavailable (month not published by TLC or download failed; writes `REFUSED.md`), `5` the same run is already in progress (per-run lock).
+- **Month** must be `YYYY-MM`; anything else is rejected before any work starts.
 - **Output:** `outputs/<month>/`
   - `revenue_by_zone_payment.csv`
   - `summary.md`
@@ -36,7 +37,10 @@ python -m squad run 2025-03
 streamlit run ui/app.py      # opens http://localhost:8501
 ```
 
-The UI is a thin console over the same CLI. Pick a month, a drift scenario, a builder fault or a simulated crash, then press **Run squad**. It streams the agents live, then shows:
+The UI is a thin console over the same CLI, with two pages:
+
+- **Overview:** verified headline numbers for 2024-01 and 2025-01, an assignment scorecard computed from the committed traces (not hard-coded), and 2024 vs 2025 comparisons by payment type and borough.
+- **Inspect runs:** committed runs are labelled by what they demonstrate (from `runs/index.json`). Pick a month, a drift scenario, a builder fault or a simulated crash, then press **Run squad**; it streams the agents live, then opens the new run, showing:
 
 - the result (`summary.md` or `REFUSED.md`)
 - the revenue table, with filters and charts
@@ -85,6 +89,8 @@ Scenarios: `rename`, `new-fee`, `cents`, `drop-tip`, `fare-split`, `new-payment-
 | `runs/`, `outputs/` | committed traces and outputs (index below) |
 
 ## Committed runs
+
+`runs/index.json` lists the runs below with what each demonstrates; the UI and its scorecard read it.
 
 | run | what it shows | result |
 |---|---|---|

@@ -4,14 +4,17 @@
   python -m squad run 2025-01 --simulate rename    # inject a drift scenario
   python -m squad run 2024-01 --fault builder-once # prove the verifier + repair loop
   python -m squad baseline 2024-01 2025-01         # (re)build the reference profile
-Exit codes: 0 published, 2 refused, 3 escalated.
+Exit codes: 0 published, 2 refused, 3 escalated, 4 source unavailable, 5 already running.
 """
 from __future__ import annotations
 
 import argparse
+import fcntl
 import json
+import re
 import shutil
 import sys
+import urllib.error
 
 from . import config, simulate, tools
 from .trace import log, render_markdown
@@ -21,8 +24,11 @@ def cmd_run(a) -> int:
     from .graph import build_graph, checkpointer
 
     print(f"Fetching data for {a.month} ...", flush=True)
-    lookup = tools.zone_file()
-    source = tools.trip_file(a.month)
+    try:
+        lookup = tools.zone_file()
+        source = tools.trip_file(a.month)
+    except (urllib.error.URLError, OSError) as e:
+        return _source_unavailable(a.month, e)
     label = a.month
     if a.simulate:
         source = simulate.make(source, a.month, a.simulate)
@@ -33,6 +39,10 @@ def cmd_run(a) -> int:
     run_dir = config.RUNS_DIR / run_id
     print(f"Run dir: {run_dir}", flush=True)
     cfg = {"configurable": {"thread_id": run_id}, "recursion_limit": config.RECURSION_LIMIT}
+    lock = _lock(run_id)
+    if lock is None:
+        print(f"Another process is already running {run_id}; not starting a second copy.")
+        return 5
     saver = checkpointer()
     if a.fresh:
         saver.delete_thread(run_id)
@@ -61,6 +71,39 @@ def cmd_run(a) -> int:
     render_markdown(str(run_dir))
     print(f"\nStatus: {final.get('status', '?').upper()}  ->  {final.get('output_dir')}\nTrace: {run_dir}/trace.md")
     return _exit(final)
+
+
+def _lock(run_id: str):
+    """One live process per run id (the hosted UI can get two clicks for the same month)."""
+    config.STATE_DIR.mkdir(parents=True, exist_ok=True)
+    fh = open(config.STATE_DIR / f"{run_id}.lock", "w")
+    try:
+        fcntl.flock(fh, fcntl.LOCK_EX | fcntl.LOCK_NB)
+    except BlockingIOError:
+        fh.close()
+        return None
+    return fh  # held until the process exits
+
+
+def _source_unavailable(month: str, err: Exception) -> int:
+    """No file -> no number. Said plainly, in the same place a refusal would be."""
+    d = config.OUTPUTS_DIR / month
+    d.mkdir(parents=True, exist_ok=True)
+    for f in ("revenue_by_zone_payment.csv", "summary.md", "verification_evidence.json"):
+        (d / f).unlink(missing_ok=True)
+    reason = (f"The TLC trip file for {month} could not be downloaded ({err}). "
+              "It may not be published yet (TLC publishes with a ~2 month lag) or the network blocked it.")
+    (d / "REFUSED.md").write_text(f"# REFUSED - no revenue number shipped for {month}\n\n**Reason:** {reason}\n\n"
+                                  "## Decision needed from a human\n\n- Check the month and that "
+                                  f"{config.TRIP_URL.format(month=month)} is reachable, then re-run.\n")
+    print(f"\nStatus: SOURCE UNAVAILABLE  ->  {d}\n{reason}")
+    return 4
+
+
+def _month(value: str) -> str:
+    if not re.fullmatch(r"\d{4}-(0[1-9]|1[0-2])", value):
+        raise argparse.ArgumentTypeError("month must look like 2025-03")
+    return value
 
 
 def _exit(state) -> int:
@@ -117,12 +160,12 @@ def main(argv=None) -> int:
     p = argparse.ArgumentParser(prog="squad")
     sub = p.add_subparsers(dest="cmd", required=True)
     r = sub.add_parser("run", help="produce the verified revenue summary for a month (YYYY-MM)")
-    r.add_argument("month")
+    r.add_argument("month", type=_month)
     r.add_argument("--simulate", choices=sorted(simulate.SCENARIOS), help="inject a source-drift scenario")
     r.add_argument("--fault", choices=["builder-once", "builder-always"], help="inject a builder bug")
     r.add_argument("--fresh", action="store_true", help="discard this run's checkpoint and trace and start over")
     b = sub.add_parser("baseline", help="build baseline.json from approved months")
-    b.add_argument("months", nargs="+")
+    b.add_argument("months", nargs="+", type=_month)
     sub.add_parser("reset", help="delete all checkpoints")
     a = p.parse_args(argv)
     return {"run": cmd_run, "baseline": cmd_baseline, "reset": cmd_reset}[a.cmd](a)

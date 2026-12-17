@@ -1,0 +1,21 @@
+{
+  "_about": "Committed reference runs. The UI uses this to group and describe them; any other run directory is an ad-hoc run.",
+  "runs": [
+    {"run_id": "2024-01-a226cd26a1", "category": "Clean pass", "title": "2024-01, as published",
+     "shows": "2024 schema (no CBD fee). Verified 18/18 on the first attempt."},
+    {"run_id": "2025-01-6d9e0f5afe", "category": "Clean pass", "title": "2025-01, as published",
+     "shows": "2025 schema: adds cbd_congestion_fee, 4x more flex-fare trips. Verified 18/18."},
+    {"run_id": "2025-01__rename-baea8e60e1", "category": "Drift handled", "title": "2025-01, columns renamed and retyped, plus crash/resume",
+     "shows": "PULocationID -> pickup_location_id (as text), Airport_fee -> AIRPORT_FEE. Mapped on evidence, re-proven by the verifier. The process was killed before the verifier and resumed from the checkpoint."},
+    {"run_id": "2025-01__new-fee-293f59126c", "category": "Drift handled", "title": "2025-01, unknown fee added to total_amount",
+     "shows": "New bridge_fee column inside total_amount. Revenue columns unchanged, so it is treated as pass-through and shipped with a caveat."},
+    {"run_id": "2025-01__cents-3d6baaca30", "category": "Refusal", "title": "2025-01, fare_amount silently in cents",
+     "shows": "Same column name, new unit. Mean fare 1708 vs band 10-29: refused, nothing shipped."},
+    {"run_id": "2025-01__fare-split-a93cae0048", "category": "Refusal", "title": "2025-01, part of the fare moved to a new column",
+     "shows": "New column inside total_amount AND fare dropped 22%: a human must classify it. Refused."},
+    {"run_id": "2024-01__fault-builder-once-a226cd26a1", "category": "Repair loop", "title": "2024-01, builder drops refunds once",
+     "shows": "Verifier rejects attempt 1 (totals off by the dropped refunds), builder repairs, attempt 2 verified."},
+    {"run_id": "2024-01__fault-builder-always-a226cd26a1", "category": "Escalation", "title": "2024-01, builder cannot fix its bug",
+     "shows": "Rejected 3 times, repair budget exhausted, escalated to a human. No number shipped."}
+  ]
+}
