@@ -8,6 +8,7 @@ drift findings. The UI never computes a number itself.
 """
 from __future__ import annotations
 
+import hmac
 import json
 import os
 import re
@@ -76,25 +77,61 @@ def label_of(run_id: str) -> str:
     return re.sub(r"-[0-9a-f]{10}$", "", run_id)
 
 
+# ------------------------------------------------------------------ read-only mode for reviewers
+def _setting(name: str) -> str:
+    """Streamlit secret first (hosted app), then environment variable (local)."""
+    try:
+        if name in st.secrets:
+            return str(st.secrets[name])
+    except Exception:  # no secrets file locally
+        pass
+    return os.environ.get(name, "")
+
+
+READ_ONLY = _setting("READ_ONLY").strip().lower() in ("1", "true", "yes")
+ADMIN_PASSWORD = _setting("ADMIN_PASSWORD")
+if READ_ONLY and ADMIN_PASSWORD and not st.session_state.get("unlocked"):
+    with st.sidebar:
+        st.header("Reviewer view")
+        st.caption("This deployment is read-only: browse the committed runs below.")
+        with st.expander("Owner unlock"):
+            pw = st.text_input("Password", type="password")
+            if pw and hmac.compare_digest(pw, ADMIN_PASSWORD):
+                st.session_state["unlocked"] = True
+                st.rerun()
+            elif pw:
+                st.error("Wrong password")
+can_run = not READ_ONLY or st.session_state.get("unlocked", False)
+if READ_ONLY and not ADMIN_PASSWORD:
+    with st.sidebar:
+        st.header("Reviewer view")
+        st.caption("This deployment is read-only: browse the committed runs below.")
+if not can_run:
+    st.info("Read-only reviewer view. Pick a committed run under **Inspect a run**: clean passes, drift handled, "
+            "refusals, a repair loop and an escalation. To run the squad yourself: `python -m squad run 2025-03` "
+            "(see the README).")
+
 # ------------------------------------------------------------------ sidebar: start a run
-with st.sidebar:
-    st.header("Start a run")
-    month = st.text_input("Month (YYYY-MM)", "2025-01")
-    scenario = st.selectbox("Drift scenario", ["(none)"] + sorted(simulate.SCENARIOS),
-                            help="Rewrites the real month to simulate an upstream change.")
-    if scenario != "(none)":
-        st.caption(simulate.SCENARIOS[scenario][0])
-    fault = st.selectbox("Builder fault", ["(none)", "builder-once", "builder-always"],
-                         help="builder-once: verifier rejects, builder repairs. builder-always: escalates.")
-    kill_at = st.selectbox("Kill process before", ["(never)", "profiler", "drift", "builder", "verifier"],
-                           help="Simulates a crash. Run again without it to resume from the checkpoint.")
-    fresh = st.checkbox("Fresh (discard checkpoint)", value=False)
-    go = st.button("Run squad", type="primary", use_container_width=True)
-    st.divider()
-    st.caption("LLM: " + ("on" if os.environ.get("ANTHROPIC_API_KEY") else "off (deterministic path)"))
+go = False
+if can_run:
+    with st.sidebar:
+        st.header("Start a run")
+        month = st.text_input("Month (YYYY-MM)", "2025-01")
+        scenario = st.selectbox("Drift scenario", ["(none)"] + sorted(simulate.SCENARIOS),
+                                help="Rewrites the real month to simulate an upstream change.")
+        if scenario != "(none)":
+            st.caption(simulate.SCENARIOS[scenario][0])
+        fault = st.selectbox("Builder fault", ["(none)", "builder-once", "builder-always"],
+                             help="builder-once: verifier rejects, builder repairs. builder-always: escalates.")
+        kill_at = st.selectbox("Kill process before", ["(never)", "profiler", "drift", "builder", "verifier"],
+                               help="Simulates a crash. Run again without it to resume from the checkpoint.")
+        fresh = st.checkbox("Fresh (discard checkpoint)", value=False)
+        go = st.button("Run squad", type="primary", use_container_width=True)
+        st.divider()
+        st.caption("LLM: " + ("on" if os.environ.get("ANTHROPIC_API_KEY") else "off (deterministic path)"))
 
 # ------------------------------------------------------------------ run it
-if go:
+if go and can_run:
     if not re.fullmatch(r"\d{4}-(0[1-9]|1[0-2])", month):
         st.error("Month must look like 2025-03")
         st.stop()

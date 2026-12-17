@@ -46,6 +46,15 @@ The UI is a thin console over the same CLI. Pick a month, a drift scenario, a bu
 
 Committed runs can be browsed too. The UI computes no numbers itself.
 
+**Reviewer (read-only) mode.** On the hosted app, open **Settings → Secrets** and add:
+
+```toml
+READ_ONLY = "true"
+ADMIN_PASSWORD = "choose-a-password"   # optional
+```
+
+With `READ_ONLY` on, the run controls are hidden and reviewers can only browse runs. If you also set `ADMIN_PASSWORD`, the owner can re-enable runs from **Owner unlock** in the sidebar. Locally, set the same two names as environment variables.
+
 ### Other commands
 
 ```bash
