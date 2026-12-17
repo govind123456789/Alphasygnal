@@ -30,6 +30,22 @@ python -m squad run 2025-03
 - **Trace:** `runs/<run-id>/trace.md`, with the raw events in `trace.jsonl`.
 - **Optional LLM:** `export ANTHROPIC_API_KEY=...` turns on the LLM proposer for ambiguous column renames and LLM-driven builder repair. Without a key the squad runs fully deterministically and refuses anything it cannot evidence. The committed runs used no LLM.
 
+### Operator UI (optional)
+
+```bash
+streamlit run ui/app.py      # opens http://localhost:8501
+```
+
+The UI is a thin console over the same CLI. Pick a month, a drift scenario, a builder fault or a simulated crash, then press **Run squad**. It streams the agents live, then shows:
+
+- the result (`summary.md` or `REFUSED.md`)
+- the revenue table, with filters and charts
+- the verifier's checks, per attempt
+- drift findings and the column mapping
+- the full trace
+
+Committed runs can be browsed too. The UI computes no numbers itself.
+
 ### Other commands
 
 ```bash
@@ -54,6 +70,7 @@ Scenarios: `rename`, `new-fee`, `cents`, `drop-tip`, `fare-split`, `new-payment-
 | `squad/agents/verifier.py` | independent recompute (PyArrow) and acceptance checks |
 | `squad/agents/reporter.py` | publish or refuse; a refusal says what a human must decide |
 | `squad/contract.yaml` | the data contract: revenue definition, columns, codes, thresholds |
+| `ui/app.py` | optional Streamlit operator console |
 | `squad/baseline.json` | reference profile from the two approved months (2024-01, 2025-01) |
 | `NOTE.md` | the two-page design note |
 | `runs/`, `outputs/` | committed traces and outputs (index below) |

@@ -5,3 +5,4 @@ langgraph-checkpoint-sqlite>=2.0
 anthropic>=0.70
 pyyaml>=6
 pytest>=8
+streamlit>=1.40   # optional: operator UI (ui/app.py)

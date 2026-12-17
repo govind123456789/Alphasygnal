@@ -31,6 +31,7 @@ def cmd_run(a) -> int:
         label += f"__fault-{a.fault}"
     run_id = f"{label}-{tools.file_fingerprint(source)}"
     run_dir = config.RUNS_DIR / run_id
+    print(f"Run dir: {run_dir}", flush=True)
     cfg = {"configurable": {"thread_id": run_id}, "recursion_limit": config.RECURSION_LIMIT}
     saver = checkpointer()
     if a.fresh:
