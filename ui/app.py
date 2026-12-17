@@ -315,11 +315,13 @@ def inspect() -> None:
     committed = sorted([p.name for p in runs if p.name in index],
                        key=lambda r: (CATEGORY_ORDER.index(index[r]["category"]) if index[r]["category"] in CATEGORY_ORDER else 99, r))
     names = committed + [p.name for p in runs if p.name not in index]
-    sel = st.session_state.get("selected_run")
-    choice = st.selectbox("Run", names, index=names.index(sel) if sel in names else 0, format_func=run_title,
+    # The widget owns its value through the key; a live run pre-sets the key before this renders.
+    # (Passing a changing `index` instead makes Streamlit recreate the widget and drop the user's pick.)
+    if st.session_state.get("selected_run") not in names:
+        st.session_state["selected_run"] = names[0]
+    choice = st.selectbox("Run", names, key="selected_run", format_func=run_title,
                           help="Committed reference runs first. Ad-hoc runs started from this app are lost when "
                                "the hosted app restarts.")
-    st.session_state["selected_run"] = choice
     run_dir = RUNS / choice
     events = read_trace(run_dir)
     status = run_status(events)
